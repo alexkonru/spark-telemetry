@@ -1,0 +1,103 @@
+{
+  "id" : "worker-20261001154426-172.19.0.3-36285",
+  "masterurl" : "spark://88a67cfaffef:7077",
+  "masterwebuiurl" : "http://88a67cfaffef:8080",
+  "cores" : 2,
+  "coresused" : 0,
+  "memory" : 2048,
+  "memoryused" : 0,
+  "resources" : { },
+  "resourcesused" : { },
+  "executors" : [ ],
+  "finishedexecutors" : [ {
+    "id" : 2,
+    "memory" : 1024,
+    "resources" : { },
+    "appid" : "app-20261001154439-0000",
+    "appdesc" : {
+      "name" : "SportsTelemetryAnalytics-cluster-attempt1",
+      "cores" : 0,
+      "memoryperexecutor" : 1024,
+      "resourcesperexecutor" : [ ],
+      "memoryperslave" : 1024,
+      "resourcesperslave" : [ ],
+      "user" : "spark",
+      "command" : "Command(org.apache.spark.executor.CoarseGrainedExecutorBackend,List(--driver-url, spark://CoarseGrainedScheduler@f174a3578b5d:44399, --executor-id, {{EXECUTOR_ID}}, --hostname, {{HOSTNAME}}, --cores, {{CORES}}, --app-id, {{APP_ID}}, --worker-url, {{WORKER_URL}}, --resourceProfileId, {{RESOURCE_PROFILE_ID}}),Map(SPARK_USER -> spark, OMP_NUM_THREADS -> 1, SPARK_EXECUTOR_MEMORY -> 1024m),List(),List(),ArraySeq(-Dspark.driver.port=44399, -Djava.net.preferIPv6Addresses=false, -XX:+IgnoreUnrecognizedVMOptions, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.invoke=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.cs=ALL-UNNAMED, --add-opens=java.base/sun.security.action=ALL-UNNAMED, --add-opens=java.base/sun.util.calendar=ALL-UNNAMED, --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED, -Djdk.reflect.useDirectMethodHandle=false))"
+    }
+  }, {
+    "id" : 3,
+    "memory" : 1024,
+    "resources" : { },
+    "appid" : "app-20261001154439-0000",
+    "appdesc" : {
+      "name" : "SportsTelemetryAnalytics-cluster-attempt1",
+      "cores" : 0,
+      "memoryperexecutor" : 1024,
+      "resourcesperexecutor" : [ ],
+      "memoryperslave" : 1024,
+      "resourcesperslave" : [ ],
+      "user" : "spark",
+      "command" : "Command(org.apache.spark.executor.CoarseGrainedExecutorBackend,List(--driver-url, spark://CoarseGrainedScheduler@f174a3578b5d:44399, --executor-id, {{EXECUTOR_ID}}, --hostname, {{HOSTNAME}}, --cores, {{CORES}}, --app-id, {{APP_ID}}, --worker-url, {{WORKER_URL}}, --resourceProfileId, {{RESOURCE_PROFILE_ID}}),Map(SPARK_USER -> spark, OMP_NUM_THREADS -> 1, SPARK_EXECUTOR_MEMORY -> 1024m),List(),List(),ArraySeq(-Dspark.driver.port=44399, -Djava.net.preferIPv6Addresses=false, -XX:+IgnoreUnrecognizedVMOptions, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.invoke=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.cs=ALL-UNNAMED, --add-opens=java.base/sun.security.action=ALL-UNNAMED, --add-opens=java.base/sun.util.calendar=ALL-UNNAMED, --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED, -Djdk.reflect.useDirectMethodHandle=false))"
+    }
+  }, {
+    "id" : 2,
+    "memory" : 1024,
+    "resources" : { },
+    "appid" : "app-20261001154644-0001",
+    "appdesc" : {
+      "name" : "SportsTelemetryAnalytics-cluster-attempt2",
+      "cores" : 0,
+      "memoryperexecutor" : 1024,
+      "resourcesperexecutor" : [ ],
+      "memoryperslave" : 1024,
+      "resourcesperslave" : [ ],
+      "user" : "spark",
+      "command" : "Command(org.apache.spark.executor.CoarseGrainedExecutorBackend,List(--driver-url, spark://CoarseGrainedScheduler@4e668a51901c:44667, --executor-id, {{EXECUTOR_ID}}, --hostname, {{HOSTNAME}}, --cores, {{CORES}}, --app-id, {{APP_ID}}, --worker-url, {{WORKER_URL}}, --resourceProfileId, {{RESOURCE_PROFILE_ID}}),Map(SPARK_USER -> spark, OMP_NUM_THREADS -> 1, SPARK_EXECUTOR_MEMORY -> 1024m),List(),List(),ArraySeq(-Dspark.driver.port=44667, -Djava.net.preferIPv6Addresses=false, -XX:+IgnoreUnrecognizedVMOptions, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.invoke=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.cs=ALL-UNNAMED, --add-opens=java.base/sun.security.action=ALL-UNNAMED, --add-opens=java.base/sun.util.calendar=ALL-UNNAMED, --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED, -Djdk.reflect.useDirectMethodHandle=false))"
+    }
+  }, {
+    "id" : 3,
+    "memory" : 1024,
+    "resources" : { },
+    "appid" : "app-20261001154644-0001",
+    "appdesc" : {
+      "name" : "SportsTelemetryAnalytics-cluster-attempt2",
+      "cores" : 0,
+      "memoryperexecutor" : 1024,
+      "resourcesperexecutor" : [ ],
+      "memoryperslave" : 1024,
+      "resourcesperslave" : [ ],
+      "user" : "spark",
+      "command" : "Command(org.apache.spark.executor.CoarseGrainedExecutorBackend,List(--driver-url, spark://CoarseGrainedScheduler@4e668a51901c:44667, --executor-id, {{EXECUTOR_ID}}, --hostname, {{HOSTNAME}}, --cores, {{CORES}}, --app-id, {{APP_ID}}, --worker-url, {{WORKER_URL}}, --resourceProfileId, {{RESOURCE_PROFILE_ID}}),Map(SPARK_USER -> spark, OMP_NUM_THREADS -> 1, SPARK_EXECUTOR_MEMORY -> 1024m),List(),List(),ArraySeq(-Dspark.driver.port=44667, -Djava.net.preferIPv6Addresses=false, -XX:+IgnoreUnrecognizedVMOptions, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.invoke=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.cs=ALL-UNNAMED, --add-opens=java.base/sun.security.action=ALL-UNNAMED, --add-opens=java.base/sun.util.calendar=ALL-UNNAMED, --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED, -Djdk.reflect.useDirectMethodHandle=false))"
+    }
+  }, {
+    "id" : 2,
+    "memory" : 1024,
+    "resources" : { },
+    "appid" : "app-20261001154851-0002",
+    "appdesc" : {
+      "name" : "SportsTelemetryAnalytics-cluster-attempt3",
+      "cores" : 0,
+      "memoryperexecutor" : 1024,
+      "resourcesperexecutor" : [ ],
+      "memoryperslave" : 1024,
+      "resourcesperslave" : [ ],
+      "user" : "spark",
+      "command" : "Command(org.apache.spark.executor.CoarseGrainedExecutorBackend,List(--driver-url, spark://CoarseGrainedScheduler@064edf992fda:32803, --executor-id, {{EXECUTOR_ID}}, --hostname, {{HOSTNAME}}, --cores, {{CORES}}, --app-id, {{APP_ID}}, --worker-url, {{WORKER_URL}}, --resourceProfileId, {{RESOURCE_PROFILE_ID}}),Map(SPARK_USER -> spark, OMP_NUM_THREADS -> 1, SPARK_EXECUTOR_MEMORY -> 1024m),List(),List(),ArraySeq(-Dspark.driver.port=32803, -Djava.net.preferIPv6Addresses=false, -XX:+IgnoreUnrecognizedVMOptions, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.invoke=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.cs=ALL-UNNAMED, --add-opens=java.base/sun.security.action=ALL-UNNAMED, --add-opens=java.base/sun.util.calendar=ALL-UNNAMED, --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED, -Djdk.reflect.useDirectMethodHandle=false))"
+    }
+  }, {
+    "id" : 3,
+    "memory" : 1024,
+    "resources" : { },
+    "appid" : "app-20261001154851-0002",
+    "appdesc" : {
+      "name" : "SportsTelemetryAnalytics-cluster-attempt3",
+      "cores" : 0,
+      "memoryperexecutor" : 1024,
+      "resourcesperexecutor" : [ ],
+      "memoryperslave" : 1024,
+      "resourcesperslave" : [ ],
+      "user" : "spark",
+      "command" : "Command(org.apache.spark.executor.CoarseGrainedExecutorBackend,List(--driver-url, spark://CoarseGrainedScheduler@064edf992fda:32803, --executor-id, {{EXECUTOR_ID}}, --hostname, {{HOSTNAME}}, --cores, {{CORES}}, --app-id, {{APP_ID}}, --worker-url, {{WORKER_URL}}, --resourceProfileId, {{RESOURCE_PROFILE_ID}}),Map(SPARK_USER -> spark, OMP_NUM_THREADS -> 1, SPARK_EXECUTOR_MEMORY -> 1024m),List(),List(),ArraySeq(-Dspark.driver.port=32803, -Djava.net.preferIPv6Addresses=false, -XX:+IgnoreUnrecognizedVMOptions, --add-opens=java.base/java.lang=ALL-UNNAMED, --add-opens=java.base/java.lang.invoke=ALL-UNNAMED, --add-opens=java.base/java.lang.reflect=ALL-UNNAMED, --add-opens=java.base/java.io=ALL-UNNAMED, --add-opens=java.base/java.net=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.base/java.util=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent=ALL-UNNAMED, --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED, --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED, --add-opens=java.base/sun.nio.ch=ALL-UNNAMED, --add-opens=java.base/sun.nio.cs=ALL-UNNAMED, --add-opens=java.base/sun.security.action=ALL-UNNAMED, --add-opens=java.base/sun.util.calendar=ALL-UNNAMED, --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED, -Djdk.reflect.useDirectMethodHandle=false))"
+    }
+  } ]
+}

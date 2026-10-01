@@ -1,45 +1,82 @@
 {
-  "label": "cluster",
+  "label": "cluster-attempt2",
   "input": "/opt/bitnami/spark/data/telemetry.csv",
-  "output_dir": "/opt/bitnami/spark/out/cluster",
+  "output_dir": "/opt/bitnami/spark/out/attempt_cluster_2",
   "cluster": {
     "spark_version": "3.5.1",
     "master_url": "spark://spark-master:7077",
-    "app_id": "app-20261001071418-0000",
-    "app_name": "SportsTelemetryAnalytics-cluster",
-    "web_ui": "http://84cfd789211a:4040",
-    "default_parallelism": 2,
-    "shuffle_partitions": 8,
+    "app_id": "app-20261001154644-0001",
+    "app_name": "SportsTelemetryAnalytics-cluster-attempt2",
+    "web_ui": "http://4e668a51901c:4040",
+    "default_parallelism": 4,
+    "shuffle_partitions": 16,
     "adaptive_enabled": "true",
     "cluster_state": {
       "source": "master-rest-api",
       "master_web_ui": "http://spark-master:8080/json/",
-      "master_url_field": "spark://e72cc566f603:7077",
+      "master_url_field": "spark://88a67cfaffef:7077",
       "master_status": "ALIVE",
-      "alive_workers": 1,
-      "total_cores": 2,
-      "used_cores": 2,
-      "total_memory_mb": 2048,
+      "alive_workers": 2,
+      "total_cores": 4,
+      "used_cores": 4,
+      "total_memory_mb": 4096,
       "workers": [
         {
-          "id": "worker-20261001071405-172.19.0.3-37593",
+          "id": "worker-20261001154426-172.19.0.3-36285",
           "host": "172.19.0.3",
           "state": "ALIVE",
           "cores": 2,
           "cores_used": 2,
           "memory_mb": 2048,
-          "memory_used_mb": 1024,
+          "memory_used_mb": 2048,
           "web_ui": "http://172.19.0.3:8081"
+        },
+        {
+          "id": "worker-20261001154426-172.19.0.4-37497",
+          "host": "172.19.0.4",
+          "state": "ALIVE",
+          "cores": 2,
+          "cores_used": 2,
+          "memory_mb": 2048,
+          "memory_used_mb": 2048,
+          "web_ui": "http://172.19.0.4:8081"
         }
       ],
       "executors": [
         {
-          "id": "worker-20261001071405-172.19.0.3-37593/0",
+          "id": "worker-20261001154426-172.19.0.3-36285/3",
           "host": "172.19.0.3",
-          "cores": 0,
+          "cores": 1,
           "memory_mb": 1024,
-          "app_id": "app-20261001071418-0000",
-          "app_name": "SportsTelemetryAnalytics-cluster",
+          "app_id": "app-20261001154644-0001",
+          "app_name": "SportsTelemetryAnalytics-cluster-attempt2",
+          "running_tasks": 0
+        },
+        {
+          "id": "worker-20261001154426-172.19.0.3-36285/2",
+          "host": "172.19.0.3",
+          "cores": 1,
+          "memory_mb": 1024,
+          "app_id": "app-20261001154644-0001",
+          "app_name": "SportsTelemetryAnalytics-cluster-attempt2",
+          "running_tasks": 0
+        },
+        {
+          "id": "worker-20261001154426-172.19.0.4-37497/1",
+          "host": "172.19.0.4",
+          "cores": 1,
+          "memory_mb": 1024,
+          "app_id": "app-20261001154644-0001",
+          "app_name": "SportsTelemetryAnalytics-cluster-attempt2",
+          "running_tasks": 0
+        },
+        {
+          "id": "worker-20261001154426-172.19.0.4-37497/0",
+          "host": "172.19.0.4",
+          "cores": 1,
+          "memory_mb": 1024,
+          "app_id": "app-20261001154644-0001",
+          "app_name": "SportsTelemetryAnalytics-cluster-attempt2",
           "running_tasks": 0
         }
       ]
@@ -47,7 +84,7 @@
   },
   "read": {
     "total_rows": 5000000,
-    "read_seconds": 6.972
+    "read_seconds": 13.486
   },
   "quality": {
     "total_rows": 5000000,
@@ -59,11 +96,11 @@
     "empty_speed_kmh": 14996,
     "empty_gps_accuracy_m": 10060,
     "distinct_timestamps": 5000000,
-    "quality_seconds": 23.155
+    "quality_seconds": 27.899
   },
   "clean": {
     "clean_rows": 4749535,
-    "clean_seconds": 19.903,
+    "clean_seconds": 18.195,
     "min_heart_rate": 80,
     "max_heart_rate": 192,
     "avg_heart_rate": 136.23
@@ -207,21 +244,21 @@
       }
     ],
     "hourly_rows": 72,
-    "aggregate_seconds": 7.686,
-    "hourly_seconds": 2.123
+    "aggregate_seconds": 15.097,
+    "hourly_seconds": 4.841
   },
   "saved": {
-    "stats_parquet": "/opt/bitnami/spark/out/cluster/stats_parquet",
-    "hourly_parquet": "/opt/bitnami/spark/out/cluster/hourly_parquet",
-    "stats_csv": "/opt/bitnami/spark/out/cluster/stats_csv",
-    "save_seconds": 3.069
+    "stats_parquet": "/opt/bitnami/spark/out/attempt_cluster_2/stats_parquet",
+    "hourly_parquet": "/opt/bitnami/spark/out/attempt_cluster_2/hourly_parquet",
+    "stats_csv": "/opt/bitnami/spark/out/attempt_cluster_2/stats_csv",
+    "save_seconds": 5.947
   },
   "totals": {
     "total_rows": 5000000,
     "clean_rows": 4749535,
     "removed_rows": 250465,
     "removed_percent": 5.01,
-    "total_seconds": 75.815
+    "total_seconds": 114.97
   },
   "results": [
     {

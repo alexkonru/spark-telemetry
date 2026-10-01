@@ -77,6 +77,34 @@ def build_session(app_name: str) -> SparkSession:
     return spark
 
 
+def wait_for_executors(
+    spark: SparkSession, expected: int, timeout: int = 30
+) -> int:
+    """Ждёт, пока мастер выдаст все ожидаемые исполнители.
+
+    Зачем это нужно. `defaultParallelism` в standalone берётся из
+    `max(счётчик_ядер, 2)` (CoarseGrainedSchedulerBackend.defaultParallelism),
+    а счётчик ядер наполняется по мере регистрации исполнителей. Сразу после
+    создания сессии он ещё равен нулю, и Spark возвращает пол 2 — даже при
+    двух узлах по 2 ядра. Поэтому значение снимается после ожидания
+    регистрации, иначе в отчёт попадает 2 вместо реального числа ядер.
+    """
+    if expected <= 0:
+        return 0
+
+    context = spark.sparkContext
+    deadline = time.monotonic() + timeout
+    granted = 0
+    while time.monotonic() < deadline:
+        # defaultParallelism == 2 означает, что счётчик ядер всё ещё пуст
+        # и мастер не выдал ни одного исполнителя.
+        granted = int(context.defaultParallelism)
+        if granted >= expected:
+            return granted
+        time.sleep(1)
+    return granted
+
+
 def fetch_json(url: str, timeout: int = 15) -> Any:
     with urllib.request.urlopen(url, timeout=timeout) as response:
         return json.load(response)
@@ -156,11 +184,17 @@ def executors_report(spark: SparkSession) -> dict[str, Any]:
             continue
         for item in worker_state.get("executors", []):
             app_desc = item.get("appdesc") or {}
+            # В standalone поле appdesc.cores приходит нулём (дефект формата
+            # ответа узла в Spark 3.5), поэтому реальное число ядер
+            # исполнителя берём из spark.executor.cores.
+            cores = int(app_desc.get("cores") or 0) or int(
+                spark.conf.get("spark.executor.cores", "1")
+            )
             executors.append(
                 {
                     "id": f"{worker['id']}/{item.get('id')}",
                     "host": worker["host"],
-                    "cores": int(app_desc.get("cores") or 0),
+                    "cores": cores,
                     "memory_mb": int(item.get("memory") or 0),
                     "app_id": item.get("appid"),
                     "app_name": app_desc.get("name"),
@@ -184,6 +218,22 @@ def executors_report(spark: SparkSession) -> dict[str, Any]:
 
 def cluster_report(spark: SparkSession) -> dict[str, Any]:
     context = spark.sparkContext
+
+    # Ждём выдачу исполнителей, иначе defaultParallelism вернёт пол 2.
+    # Сколько ожидаем: в кластере — сумма ядер всех узлов из REST API мастера,
+    # локально — число ядер, доступное драйверу.
+    expected_cores = 0
+    host = master_webui_host(context.master)
+    if host is not None:
+        try:
+            master_state = fetch_json(f"http://{host}:{MASTER_WEBUI_PORT}/json/")
+            expected_cores = int(master_state.get("cores") or 0)
+        except Exception:  # noqa: BLE001 - отчёт не должен ронять задачу
+            expected_cores = 0
+    else:
+        expected_cores = int(context.defaultParallelism)
+    wait_for_executors(spark, expected_cores)
+
     report = {
         "spark_version": spark.version,
         "master_url": context.master,

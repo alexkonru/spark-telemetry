@@ -1,75 +1,194 @@
-spark-master  | 2026-10-01T07:13:57.072911916Z [38;5;6mspark [38;5;5m07:13:57.07 [0m[38;5;2mINFO [0m ==> 
-spark-master  | 2026-10-01T07:13:57.074521676Z [38;5;6mspark [38;5;5m07:13:57.07 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
-spark-master  | 2026-10-01T07:13:57.076350228Z [38;5;6mspark [38;5;5m07:13:57.07 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
-spark-master  | 2026-10-01T07:13:57.078003891Z [38;5;6mspark [38;5;5m07:13:57.07 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
-spark-master  | 2026-10-01T07:13:57.079579578Z [38;5;6mspark [38;5;5m07:13:57.07 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
-spark-master  | 2026-10-01T07:13:57.081836286Z [38;5;6mspark [38;5;5m07:13:57.08 [0m[38;5;2mINFO [0m ==> 
-spark-master  | 2026-10-01T07:13:57.097265472Z [38;5;6mspark [38;5;5m07:13:57.09 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
-spark-master  | 2026-10-01T07:13:57.115579929Z [38;5;6mspark [38;5;5m07:13:57.11 [0m[38;5;2mINFO [0m ==> Generating Spark configuration file...
-spark-master  | 2026-10-01T07:13:57.124036098Z find: '/docker-entrypoint-initdb.d/': No such file or directory
-spark-master  | 2026-10-01T07:13:57.126037135Z [38;5;6mspark [38;5;5m07:13:57.12 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
-spark-master  | 2026-10-01T07:13:57.127978881Z [38;5;6mspark [38;5;5m07:13:57.12 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
-spark-master  | 2026-10-01T07:13:57.128092635Z 
-spark-master  | 2026-10-01T07:13:57.143049822Z [38;5;6mspark [38;5;5m07:13:57.14 [0m[38;5;2mINFO [0m ==> ** Starting Spark in master mode **
-spark-master  | 2026-10-01T07:13:57.188844452Z starting org.apache.spark.deploy.master.Master, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.master.Master-1-e72cc566f603.out
-spark-master  | 2026-10-01T07:13:57.537129199Z Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.master.Master --host e72cc566f603 --port 7077 --webui-port 8080
-spark-master  | 2026-10-01T07:13:57.537174444Z ========================================
-spark-master  | 2026-10-01T07:13:58.937715146Z Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
-spark-master  | 2026-10-01T07:13:58.947070087Z 26/10/01 07:13:58 INFO Master: Started daemon with process name: 38@e72cc566f603
-spark-master  | 2026-10-01T07:13:58.955902324Z 26/10/01 07:13:58 INFO SignalUtils: Registering signal handler for TERM
-spark-master  | 2026-10-01T07:13:58.958779951Z 26/10/01 07:13:58 INFO SignalUtils: Registering signal handler for HUP
-spark-master  | 2026-10-01T07:13:58.958925505Z 26/10/01 07:13:58 INFO SignalUtils: Registering signal handler for INT
-spark-master  | 2026-10-01T07:13:59.209946069Z 26/10/01 07:13:59 INFO SecurityManager: Changing view acls to: spark
-spark-master  | 2026-10-01T07:13:59.210875499Z 26/10/01 07:13:59 INFO SecurityManager: Changing modify acls to: spark
-spark-master  | 2026-10-01T07:13:59.211733604Z 26/10/01 07:13:59 INFO SecurityManager: Changing view acls groups to: 
-spark-master  | 2026-10-01T07:13:59.212589866Z 26/10/01 07:13:59 INFO SecurityManager: Changing modify acls groups to: 
-spark-master  | 2026-10-01T07:13:59.213379553Z 26/10/01 07:13:59 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
-spark-master  | 2026-10-01T07:13:59.411760571Z 26/10/01 07:13:59 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-spark-master  | 2026-10-01T07:13:59.817471505Z 26/10/01 07:13:59 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
-spark-master  | 2026-10-01T07:13:59.850727610Z 26/10/01 07:13:59 INFO Master: Starting Spark master at spark://e72cc566f603:7077
-spark-master  | 2026-10-01T07:13:59.862261513Z 26/10/01 07:13:59 INFO Master: Running Spark version 3.5.1
-spark-master  | 2026-10-01T07:13:59.995926522Z 26/10/01 07:13:59 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
-spark-master  | 2026-10-01T07:14:00.089475431Z 26/10/01 07:14:00 INFO Utils: Successfully started service 'MasterUI' on port 8080.
-spark-master  | 2026-10-01T07:14:00.136119419Z 26/10/01 07:14:00 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://e72cc566f603:8080
-spark-master  | 2026-10-01T07:14:00.289655556Z 26/10/01 07:14:00 INFO Master: I have been elected leader! New state: ALIVE
-spark-master  | 2026-10-01T07:14:02.160222746Z 26/10/01 07:14:02 INFO Master: 172.19.0.2:50796 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:06.165350922Z 26/10/01 07:14:06 INFO Master: Registering worker 172.19.0.3:37593 with 2 cores, 2.0 GiB RAM
-spark-master  | 2026-10-01T07:14:07.159884761Z 26/10/01 07:14:07 INFO Master: 172.19.0.2:50806 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:12.209941362Z 26/10/01 07:14:12 INFO Master: 172.19.0.2:40280 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:17.260087667Z 26/10/01 07:14:17 INFO Master: 172.19.0.2:40294 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:18.768706845Z 26/10/01 07:14:18 INFO Master: Registering app SportsTelemetryAnalytics-cluster
-spark-master  | 2026-10-01T07:14:18.802768096Z 26/10/01 07:14:18 INFO Master: Registered app SportsTelemetryAnalytics-cluster with ID app-20261001071418-0000
-spark-master  | 2026-10-01T07:14:18.806685090Z 26/10/01 07:14:18 INFO Master: Start scheduling for app app-20261001071418-0000 with rpId: 0
-spark-master  | 2026-10-01T07:14:18.829728741Z 26/10/01 07:14:18 INFO Master: Launching executor app-20261001071418-0000/0 on worker worker-20261001071405-172.19.0.3-37593
-spark-master  | 2026-10-01T07:14:19.035942253Z 26/10/01 07:14:19 INFO Master: Start scheduling for app app-20261001071418-0000 with rpId: 0
-spark-master  | 2026-10-01T07:14:22.310234890Z 26/10/01 07:14:22 INFO Master: 172.19.0.2:51334 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:27.368623213Z 26/10/01 07:14:27 INFO Master: 172.19.0.2:51350 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:32.417535564Z 26/10/01 07:14:32 INFO Master: 172.19.0.2:46462 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:37.470777722Z 26/10/01 07:14:37 INFO Master: 172.19.0.2:46464 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:42.537752408Z 26/10/01 07:14:42 INFO Master: 172.19.0.2:33424 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:47.608620699Z 26/10/01 07:14:47 INFO Master: 172.19.0.2:33434 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:52.683713961Z 26/10/01 07:14:52 INFO Master: 172.19.0.2:59660 got disassociated, removing it.
-spark-master  | 2026-10-01T07:14:57.734655934Z 26/10/01 07:14:57 INFO Master: 172.19.0.2:59664 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:02.826120497Z 26/10/01 07:15:02 INFO Master: 172.19.0.2:60794 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:07.892679452Z 26/10/01 07:15:07 INFO Master: 172.19.0.2:60810 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:12.943524181Z 26/10/01 07:15:12 INFO Master: 172.19.0.2:57814 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:18.031759485Z 26/10/01 07:15:18 INFO Master: 172.19.0.2:57830 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:23.107170713Z 26/10/01 07:15:23 INFO Master: 172.19.0.2:51852 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:28.215464911Z 26/10/01 07:15:28 INFO Master: 172.19.0.2:51866 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:33.308571644Z 26/10/01 07:15:33 INFO Master: 172.19.0.2:55532 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:35.321286495Z 26/10/01 07:15:35 INFO Master: Received unregister request from application app-20261001071418-0000
-spark-master  | 2026-10-01T07:15:35.323662788Z 26/10/01 07:15:35 INFO Master: Removing app app-20261001071418-0000
-spark-master  | 2026-10-01T07:15:35.454436763Z 26/10/01 07:15:35 INFO Master: 172.19.0.4:32880 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:35.456523321Z 26/10/01 07:15:35 INFO Master: 84cfd789211a:33501 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:35.640168436Z 26/10/01 07:15:35 WARN Master: Got status update for unknown executor app-20261001071418-0000/0
-spark-master  | 2026-10-01T07:15:38.378759920Z 26/10/01 07:15:38 INFO Master: 172.19.0.2:55548 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:43.447451846Z 26/10/01 07:15:43 INFO Master: 172.19.0.2:36730 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:48.508756972Z 26/10/01 07:15:48 INFO Master: 172.19.0.2:36732 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:53.632519402Z 26/10/01 07:15:53 INFO Master: 172.19.0.2:55986 got disassociated, removing it.
-spark-master  | 2026-10-01T07:15:58.839476093Z 26/10/01 07:15:58 INFO Master: 172.19.0.2:56002 got disassociated, removing it.
-spark-master  | 2026-10-01T07:16:04.056753239Z 26/10/01 07:16:04 INFO Master: 172.19.0.2:40808 got disassociated, removing it.
-spark-master  | 2026-10-01T07:16:09.160603233Z 26/10/01 07:16:09 INFO Master: 172.19.0.2:40824 got disassociated, removing it.
-spark-master  | 2026-10-01T07:16:14.418341401Z 26/10/01 07:16:14 INFO Master: 172.19.0.2:43890 got disassociated, removing it.
-spark-master  | 2026-10-01T07:16:19.509781667Z 26/10/01 07:16:19 INFO Master: 172.19.0.2:43892 got disassociated, removing it.
-spark-master  | 2026-10-01T07:16:24.842577655Z 26/10/01 07:16:24 INFO Master: 172.19.0.2:48564 got disassociated, removing it.
-spark-master  | 2026-10-01T07:16:30.031617587Z 26/10/01 07:16:30 INFO Master: 172.19.0.2:59542 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:16.114346082Z [38;5;6mspark [38;5;5m15:44:16.11 [0m[38;5;2mINFO [0m ==> 
+spark-master  | 2026-10-01T15:44:16.116003740Z [38;5;6mspark [38;5;5m15:44:16.11 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-master  | 2026-10-01T15:44:16.118109454Z [38;5;6mspark [38;5;5m15:44:16.11 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-master  | 2026-10-01T15:44:16.120453497Z [38;5;6mspark [38;5;5m15:44:16.11 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-master  | 2026-10-01T15:44:16.122501012Z [38;5;6mspark [38;5;5m15:44:16.12 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-master  | 2026-10-01T15:44:16.124855385Z [38;5;6mspark [38;5;5m15:44:16.12 [0m[38;5;2mINFO [0m ==> 
+spark-master  | 2026-10-01T15:44:16.135784931Z [38;5;6mspark [38;5;5m15:44:16.13 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-master  | 2026-10-01T15:44:16.155220068Z [38;5;6mspark [38;5;5m15:44:16.15 [0m[38;5;2mINFO [0m ==> Generating Spark configuration file...
+spark-master  | 2026-10-01T15:44:16.163762029Z find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-master  | 2026-10-01T15:44:16.165995604Z [38;5;6mspark [38;5;5m15:44:16.16 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-master  | 2026-10-01T15:44:16.168414639Z [38;5;6mspark [38;5;5m15:44:16.16 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-master  | 2026-10-01T15:44:16.168572908Z 
+spark-master  | 2026-10-01T15:44:16.182983964Z [38;5;6mspark [38;5;5m15:44:16.18 [0m[38;5;2mINFO [0m ==> ** Starting Spark in master mode **
+spark-master  | 2026-10-01T15:44:16.216150115Z starting org.apache.spark.deploy.master.Master, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.master.Master-1-88a67cfaffef.out
+spark-master  | 2026-10-01T15:44:16.570556496Z Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.master.Master --host 88a67cfaffef --port 7077 --webui-port 8080
+spark-master  | 2026-10-01T15:44:16.570618603Z ========================================
+spark-master  | 2026-10-01T15:44:18.175557436Z Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-master  | 2026-10-01T15:44:18.187688059Z 26/10/01 15:44:18 INFO Master: Started daemon with process name: 38@88a67cfaffef
+spark-master  | 2026-10-01T15:44:18.199694947Z 26/10/01 15:44:18 INFO SignalUtils: Registering signal handler for TERM
+spark-master  | 2026-10-01T15:44:18.202318819Z 26/10/01 15:44:18 INFO SignalUtils: Registering signal handler for HUP
+spark-master  | 2026-10-01T15:44:18.202495122Z 26/10/01 15:44:18 INFO SignalUtils: Registering signal handler for INT
+spark-master  | 2026-10-01T15:44:18.502374203Z 26/10/01 15:44:18 INFO SecurityManager: Changing view acls to: spark
+spark-master  | 2026-10-01T15:44:18.503677783Z 26/10/01 15:44:18 INFO SecurityManager: Changing modify acls to: spark
+spark-master  | 2026-10-01T15:44:18.504808527Z 26/10/01 15:44:18 INFO SecurityManager: Changing view acls groups to: 
+spark-master  | 2026-10-01T15:44:18.505855512Z 26/10/01 15:44:18 INFO SecurityManager: Changing modify acls groups to: 
+spark-master  | 2026-10-01T15:44:18.506707651Z 26/10/01 15:44:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-master  | 2026-10-01T15:44:18.748881182Z 26/10/01 15:44:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-master  | 2026-10-01T15:44:19.169235797Z 26/10/01 15:44:19 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+spark-master  | 2026-10-01T15:44:19.199020065Z 26/10/01 15:44:19 INFO Master: Starting Spark master at spark://88a67cfaffef:7077
+spark-master  | 2026-10-01T15:44:19.206537061Z 26/10/01 15:44:19 INFO Master: Running Spark version 3.5.1
+spark-master  | 2026-10-01T15:44:19.303576599Z 26/10/01 15:44:19 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+spark-master  | 2026-10-01T15:44:19.411021854Z 26/10/01 15:44:19 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+spark-master  | 2026-10-01T15:44:19.478962709Z 26/10/01 15:44:19 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://88a67cfaffef:8080
+spark-master  | 2026-10-01T15:44:19.746111039Z 26/10/01 15:44:19 INFO Master: I have been elected leader! New state: ALIVE
+spark-master  | 2026-10-01T15:44:21.220958783Z 26/10/01 15:44:21 INFO Master: 172.19.0.2:56078 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:26.231366288Z 26/10/01 15:44:26 INFO Master: 172.19.0.2:41842 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:27.250823133Z 26/10/01 15:44:27 INFO Master: Registering worker 172.19.0.3:36285 with 2 cores, 2.0 GiB RAM
+spark-master  | 2026-10-01T15:44:27.473531878Z 26/10/01 15:44:27 INFO Master: Registering worker 172.19.0.4:37497 with 2 cores, 2.0 GiB RAM
+spark-master  | 2026-10-01T15:44:31.286700745Z 26/10/01 15:44:31 INFO Master: 172.19.0.2:41852 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:36.348507455Z 26/10/01 15:44:36 INFO Master: 172.19.0.2:47792 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:39.007418645Z 26/10/01 15:44:39 INFO Master: Registering app SportsTelemetryAnalytics-cluster-attempt1
+spark-master  | 2026-10-01T15:44:39.033682673Z 26/10/01 15:44:39 INFO Master: Registered app SportsTelemetryAnalytics-cluster-attempt1 with ID app-20261001154439-0000
+spark-master  | 2026-10-01T15:44:39.038099016Z 26/10/01 15:44:39 INFO Master: Start scheduling for app app-20261001154439-0000 with rpId: 0
+spark-master  | 2026-10-01T15:44:39.065168344Z 26/10/01 15:44:39 INFO Master: Launching executor app-20261001154439-0000/0 on worker worker-20261001154426-172.19.0.4-37497
+spark-master  | 2026-10-01T15:44:39.087799628Z 26/10/01 15:44:39 INFO Master: Launching executor app-20261001154439-0000/1 on worker worker-20261001154426-172.19.0.4-37497
+spark-master  | 2026-10-01T15:44:39.091602534Z 26/10/01 15:44:39 INFO Master: Launching executor app-20261001154439-0000/2 on worker worker-20261001154426-172.19.0.3-36285
+spark-master  | 2026-10-01T15:44:39.094401475Z 26/10/01 15:44:39 INFO Master: Launching executor app-20261001154439-0000/3 on worker worker-20261001154426-172.19.0.3-36285
+spark-master  | 2026-10-01T15:44:39.665460611Z 26/10/01 15:44:39 INFO Master: Start scheduling for app app-20261001154439-0000 with rpId: 0
+spark-master  | 2026-10-01T15:44:39.671506108Z 26/10/01 15:44:39 INFO Master: Start scheduling for app app-20261001154439-0000 with rpId: 0
+spark-master  | 2026-10-01T15:44:39.682697766Z 26/10/01 15:44:39 INFO Master: Start scheduling for app app-20261001154439-0000 with rpId: 0
+spark-master  | 2026-10-01T15:44:39.692990187Z 26/10/01 15:44:39 INFO Master: Start scheduling for app app-20261001154439-0000 with rpId: 0
+spark-master  | 2026-10-01T15:44:41.510564180Z 26/10/01 15:44:41 INFO Master: 172.19.0.2:47798 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:46.602689670Z 26/10/01 15:44:46 INFO Master: 172.19.0.2:58472 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:51.652770837Z 26/10/01 15:44:51 INFO Master: 172.19.0.2:58476 got disassociated, removing it.
+spark-master  | 2026-10-01T15:44:56.866690708Z 26/10/01 15:44:56 INFO Master: 172.19.0.2:58524 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:01.957055627Z 26/10/01 15:45:01 INFO Master: 172.19.0.2:58538 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:07.279956838Z 26/10/01 15:45:07 INFO Master: 172.19.0.2:55390 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:12.352780963Z 26/10/01 15:45:12 INFO Master: 172.19.0.2:55394 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:17.431901388Z 26/10/01 15:45:17 INFO Master: 172.19.0.2:37676 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:22.499076412Z 26/10/01 15:45:22 INFO Master: 172.19.0.2:37682 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:27.842048510Z 26/10/01 15:45:27 INFO Master: 172.19.0.2:52488 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:33.124061749Z 26/10/01 15:45:33 INFO Master: 172.19.0.2:58988 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:38.465403429Z 26/10/01 15:45:38 INFO Master: 172.19.0.2:58998 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:43.808832816Z 26/10/01 15:45:43 INFO Master: 172.19.0.2:45866 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:48.894921355Z 26/10/01 15:45:48 INFO Master: 172.19.0.2:45874 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:54.064860608Z 26/10/01 15:45:54 INFO Master: 172.19.0.2:53202 got disassociated, removing it.
+spark-master  | 2026-10-01T15:45:59.160072620Z 26/10/01 15:45:59 INFO Master: 172.19.0.2:53210 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:04.302121762Z 26/10/01 15:46:04 INFO Master: 172.19.0.2:42114 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:09.652084120Z 26/10/01 15:46:09 INFO Master: 172.19.0.2:42116 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:15.004255730Z 26/10/01 15:46:15 INFO Master: 172.19.0.2:52512 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:20.099521101Z 26/10/01 15:46:20 INFO Master: 172.19.0.2:52522 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:25.468450739Z 26/10/01 15:46:25 INFO Master: 172.19.0.2:38070 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:30.637594116Z 26/10/01 15:46:30 INFO Master: 172.19.0.2:38074 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:35.753193162Z 26/10/01 15:46:35 INFO Master: 172.19.0.2:46770 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:36.219571222Z 26/10/01 15:46:36 INFO Master: Received unregister request from application app-20261001154439-0000
+spark-master  | 2026-10-01T15:46:36.225468022Z 26/10/01 15:46:36 INFO Master: Removing app app-20261001154439-0000
+spark-master  | 2026-10-01T15:46:36.416164700Z 26/10/01 15:46:36 INFO Master: 172.19.0.5:60254 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:36.418457805Z 26/10/01 15:46:36 INFO Master: f174a3578b5d:44399 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:36.516920301Z 26/10/01 15:46:36 WARN Master: Got status update for unknown executor app-20261001154439-0000/2
+spark-master  | 2026-10-01T15:46:36.544424017Z 26/10/01 15:46:36 WARN Master: Got status update for unknown executor app-20261001154439-0000/0
+spark-master  | 2026-10-01T15:46:36.558170169Z 26/10/01 15:46:36 WARN Master: Got status update for unknown executor app-20261001154439-0000/3
+spark-master  | 2026-10-01T15:46:36.578102797Z 26/10/01 15:46:36 WARN Master: Got status update for unknown executor app-20261001154439-0000/1
+spark-master  | 2026-10-01T15:46:40.828749157Z 26/10/01 15:46:40 INFO Master: 172.19.0.2:46774 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:44.573206753Z 26/10/01 15:46:44 INFO Master: Registering app SportsTelemetryAnalytics-cluster-attempt2
+spark-master  | 2026-10-01T15:46:44.574987741Z 26/10/01 15:46:44 INFO Master: Registered app SportsTelemetryAnalytics-cluster-attempt2 with ID app-20261001154644-0001
+spark-master  | 2026-10-01T15:46:44.576305757Z 26/10/01 15:46:44 INFO Master: Start scheduling for app app-20261001154644-0001 with rpId: 0
+spark-master  | 2026-10-01T15:46:44.578382523Z 26/10/01 15:46:44 INFO Master: Launching executor app-20261001154644-0001/0 on worker worker-20261001154426-172.19.0.4-37497
+spark-master  | 2026-10-01T15:46:44.580519473Z 26/10/01 15:46:44 INFO Master: Launching executor app-20261001154644-0001/1 on worker worker-20261001154426-172.19.0.4-37497
+spark-master  | 2026-10-01T15:46:44.591736224Z 26/10/01 15:46:44 INFO Master: Launching executor app-20261001154644-0001/2 on worker worker-20261001154426-172.19.0.3-36285
+spark-master  | 2026-10-01T15:46:44.594014640Z 26/10/01 15:46:44 INFO Master: Launching executor app-20261001154644-0001/3 on worker worker-20261001154426-172.19.0.3-36285
+spark-master  | 2026-10-01T15:46:44.683884938Z 26/10/01 15:46:44 INFO Master: Start scheduling for app app-20261001154644-0001 with rpId: 0
+spark-master  | 2026-10-01T15:46:44.710882046Z 26/10/01 15:46:44 INFO Master: Start scheduling for app app-20261001154644-0001 with rpId: 0
+spark-master  | 2026-10-01T15:46:44.718011730Z 26/10/01 15:46:44 INFO Master: Start scheduling for app app-20261001154644-0001 with rpId: 0
+spark-master  | 2026-10-01T15:46:44.725949378Z 26/10/01 15:46:44 INFO Master: Start scheduling for app app-20261001154644-0001 with rpId: 0
+spark-master  | 2026-10-01T15:46:46.219090418Z 26/10/01 15:46:46 INFO Master: 172.19.0.2:47486 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:51.369525902Z 26/10/01 15:46:51 INFO Master: 172.19.0.2:47496 got disassociated, removing it.
+spark-master  | 2026-10-01T15:46:56.577923943Z 26/10/01 15:46:56 INFO Master: 172.19.0.2:37804 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:01.635737940Z 26/10/01 15:47:01 INFO Master: 172.19.0.2:37816 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:06.904033424Z 26/10/01 15:47:06 INFO Master: 172.19.0.2:36862 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:12.064739552Z 26/10/01 15:47:12 INFO Master: 172.19.0.2:36866 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:17.400050140Z 26/10/01 15:47:17 INFO Master: 172.19.0.2:42802 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:22.484010950Z 26/10/01 15:47:22 INFO Master: 172.19.0.2:42818 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:27.806877245Z 26/10/01 15:47:27 INFO Master: 172.19.0.2:58656 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:32.881523819Z 26/10/01 15:47:32 INFO Master: 172.19.0.2:36262 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:38.219439495Z 26/10/01 15:47:38 INFO Master: 172.19.0.2:36278 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:43.331317299Z 26/10/01 15:47:43 INFO Master: 172.19.0.2:35914 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:48.627696026Z 26/10/01 15:47:48 INFO Master: 172.19.0.2:35916 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:53.752951278Z 26/10/01 15:47:53 INFO Master: 172.19.0.2:58670 got disassociated, removing it.
+spark-master  | 2026-10-01T15:47:58.890511205Z 26/10/01 15:47:58 INFO Master: 172.19.0.2:58686 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:03.977894719Z 26/10/01 15:48:03 INFO Master: 172.19.0.2:37496 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:09.073004242Z 26/10/01 15:48:09 INFO Master: 172.19.0.2:37508 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:14.313316377Z 26/10/01 15:48:14 INFO Master: 172.19.0.2:59818 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:19.611109719Z 26/10/01 15:48:19 INFO Master: 172.19.0.2:59828 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:24.891005013Z 26/10/01 15:48:24 INFO Master: 172.19.0.2:58936 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:30.019931692Z 26/10/01 15:48:30 INFO Master: 172.19.0.2:58950 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:35.320514035Z 26/10/01 15:48:35 INFO Master: 172.19.0.2:33118 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:40.388810030Z 26/10/01 15:48:40 INFO Master: 172.19.0.2:33132 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:42.386772569Z 26/10/01 15:48:42 INFO Master: Received unregister request from application app-20261001154644-0001
+spark-master  | 2026-10-01T15:48:42.386812434Z 26/10/01 15:48:42 INFO Master: Removing app app-20261001154644-0001
+spark-master  | 2026-10-01T15:48:42.548597893Z 26/10/01 15:48:42 INFO Master: 172.19.0.5:54290 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:42.549056457Z 26/10/01 15:48:42 INFO Master: 4e668a51901c:44667 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:42.653845361Z 26/10/01 15:48:42 WARN Master: Got status update for unknown executor app-20261001154644-0001/2
+spark-master  | 2026-10-01T15:48:42.661247472Z 26/10/01 15:48:42 WARN Master: Got status update for unknown executor app-20261001154644-0001/3
+spark-master  | 2026-10-01T15:48:42.662119395Z 26/10/01 15:48:42 WARN Master: Got status update for unknown executor app-20261001154644-0001/0
+spark-master  | 2026-10-01T15:48:42.682356327Z 26/10/01 15:48:42 WARN Master: Got status update for unknown executor app-20261001154644-0001/1
+spark-master  | 2026-10-01T15:48:45.484709904Z 26/10/01 15:48:45 INFO Master: 172.19.0.2:34614 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:50.549208717Z 26/10/01 15:48:50 INFO Master: 172.19.0.2:34624 got disassociated, removing it.
+spark-master  | 2026-10-01T15:48:51.322680450Z 26/10/01 15:48:51 INFO Master: Registering app SportsTelemetryAnalytics-cluster-attempt3
+spark-master  | 2026-10-01T15:48:51.324164948Z 26/10/01 15:48:51 INFO Master: Registered app SportsTelemetryAnalytics-cluster-attempt3 with ID app-20261001154851-0002
+spark-master  | 2026-10-01T15:48:51.325971883Z 26/10/01 15:48:51 INFO Master: Start scheduling for app app-20261001154851-0002 with rpId: 0
+spark-master  | 2026-10-01T15:48:51.328054028Z 26/10/01 15:48:51 INFO Master: Launching executor app-20261001154851-0002/0 on worker worker-20261001154426-172.19.0.4-37497
+spark-master  | 2026-10-01T15:48:51.332091447Z 26/10/01 15:48:51 INFO Master: Launching executor app-20261001154851-0002/1 on worker worker-20261001154426-172.19.0.4-37497
+spark-master  | 2026-10-01T15:48:51.333870240Z 26/10/01 15:48:51 INFO Master: Launching executor app-20261001154851-0002/2 on worker worker-20261001154426-172.19.0.3-36285
+spark-master  | 2026-10-01T15:48:51.340451153Z 26/10/01 15:48:51 INFO Master: Launching executor app-20261001154851-0002/3 on worker worker-20261001154426-172.19.0.3-36285
+spark-master  | 2026-10-01T15:48:51.406398524Z 26/10/01 15:48:51 INFO Master: Start scheduling for app app-20261001154851-0002 with rpId: 0
+spark-master  | 2026-10-01T15:48:51.410120259Z 26/10/01 15:48:51 INFO Master: Start scheduling for app app-20261001154851-0002 with rpId: 0
+spark-master  | 2026-10-01T15:48:51.420111970Z 26/10/01 15:48:51 INFO Master: Start scheduling for app app-20261001154851-0002 with rpId: 0
+spark-master  | 2026-10-01T15:48:51.459628037Z 26/10/01 15:48:51 INFO Master: Start scheduling for app app-20261001154851-0002 with rpId: 0
+spark-master  | 2026-10-01T15:48:55.798479301Z 26/10/01 15:48:55 INFO Master: 172.19.0.2:40620 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:00.952709112Z 26/10/01 15:49:00 INFO Master: 172.19.0.2:40622 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:06.042071304Z 26/10/01 15:49:06 INFO Master: 172.19.0.2:57248 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:11.323231604Z 26/10/01 15:49:11 INFO Master: 172.19.0.2:57254 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:16.639446212Z 26/10/01 15:49:16 INFO Master: 172.19.0.2:47810 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:21.716275905Z 26/10/01 15:49:21 INFO Master: 172.19.0.2:47822 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:26.910453082Z 26/10/01 15:49:26 INFO Master: 172.19.0.2:55956 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:32.299512471Z 26/10/01 15:49:32 INFO Master: 172.19.0.2:55970 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:37.380930245Z 26/10/01 15:49:37 INFO Master: 172.19.0.2:34596 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:42.463902728Z 26/10/01 15:49:42 INFO Master: 172.19.0.2:34598 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:47.589229943Z 26/10/01 15:49:47 INFO Master: 172.19.0.2:57216 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:52.670938187Z 26/10/01 15:49:52 INFO Master: 172.19.0.2:57218 got disassociated, removing it.
+spark-master  | 2026-10-01T15:49:57.876125164Z 26/10/01 15:49:57 INFO Master: 172.19.0.2:35404 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:03.134579798Z 26/10/01 15:50:03 INFO Master: 172.19.0.2:43006 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:08.197539142Z 26/10/01 15:50:08 INFO Master: 172.19.0.2:43010 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:13.473870351Z 26/10/01 15:50:13 INFO Master: 172.19.0.2:49180 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:18.609377963Z 26/10/01 15:50:18 INFO Master: 172.19.0.2:49192 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:21.490999351Z 26/10/01 15:50:21 INFO Master: Received unregister request from application app-20261001154851-0002
+spark-master  | 2026-10-01T15:50:21.491985910Z 26/10/01 15:50:21 INFO Master: Removing app app-20261001154851-0002
+spark-master  | 2026-10-01T15:50:21.635144963Z 26/10/01 15:50:21 INFO Master: 172.19.0.5:46296 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:21.635186832Z 26/10/01 15:50:21 INFO Master: 064edf992fda:32803 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:21.693692986Z 26/10/01 15:50:21 WARN Master: Got status update for unknown executor app-20261001154851-0002/2
+spark-master  | 2026-10-01T15:50:21.710951033Z 26/10/01 15:50:21 WARN Master: Got status update for unknown executor app-20261001154851-0002/3
+spark-master  | 2026-10-01T15:50:21.711499276Z 26/10/01 15:50:21 WARN Master: Got status update for unknown executor app-20261001154851-0002/1
+spark-master  | 2026-10-01T15:50:21.723129950Z 26/10/01 15:50:21 WARN Master: Got status update for unknown executor app-20261001154851-0002/0
+spark-master  | 2026-10-01T15:50:23.664833435Z 26/10/01 15:50:23 INFO Master: 172.19.0.2:36960 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:28.724617117Z 26/10/01 15:50:28 INFO Master: 172.19.0.2:36976 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:33.793891356Z 26/10/01 15:50:33 INFO Master: 172.19.0.2:58306 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:38.908519220Z 26/10/01 15:50:38 INFO Master: 172.19.0.2:58308 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:44.119022501Z 26/10/01 15:50:44 INFO Master: 172.19.0.2:46826 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:49.348152777Z 26/10/01 15:50:49 INFO Master: 172.19.0.2:46840 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:54.590382986Z 26/10/01 15:50:54 INFO Master: 172.19.0.2:58044 got disassociated, removing it.
+spark-master  | 2026-10-01T15:50:59.794142211Z 26/10/01 15:50:59 INFO Master: 172.19.0.2:58060 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:04.948821340Z 26/10/01 15:51:04 INFO Master: 172.19.0.2:52960 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:10.147241242Z 26/10/01 15:51:10 INFO Master: 172.19.0.2:52976 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:15.204435495Z 26/10/01 15:51:15 INFO Master: 172.19.0.2:49006 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:20.253169268Z 26/10/01 15:51:20 INFO Master: 172.19.0.2:49010 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:25.413907066Z 26/10/01 15:51:25 INFO Master: 172.19.0.2:43286 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:30.536921938Z 26/10/01 15:51:30 INFO Master: 172.19.0.2:43294 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:35.710451267Z 26/10/01 15:51:35 INFO Master: 172.19.0.2:56764 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:40.933768140Z 26/10/01 15:51:40 INFO Master: 172.19.0.2:56768 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:46.084125966Z 26/10/01 15:51:46 INFO Master: 172.19.0.2:40422 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:51.319948762Z 26/10/01 15:51:51 INFO Master: 172.19.0.2:40430 got disassociated, removing it.
+spark-master  | 2026-10-01T15:51:56.456092746Z 26/10/01 15:51:56 INFO Master: 172.19.0.2:55088 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:01.512006662Z 26/10/01 15:52:01 INFO Master: 172.19.0.2:55092 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:06.584473317Z 26/10/01 15:52:06 INFO Master: 172.19.0.2:34570 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:11.665464620Z 26/10/01 15:52:11 INFO Master: 172.19.0.2:34586 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:16.719015578Z 26/10/01 15:52:16 INFO Master: 172.19.0.2:54148 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:21.923818629Z 26/10/01 15:52:21 INFO Master: 172.19.0.2:54156 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:27.046012232Z 26/10/01 15:52:27 INFO Master: 172.19.0.2:34884 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:32.234021160Z 26/10/01 15:52:32 INFO Master: 172.19.0.2:34898 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:37.296642496Z 26/10/01 15:52:37 INFO Master: 172.19.0.2:41130 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:42.535274756Z 26/10/01 15:52:42 INFO Master: 172.19.0.2:41134 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:47.693654409Z 26/10/01 15:52:47 INFO Master: 172.19.0.2:49610 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:52.789277922Z 26/10/01 15:52:52 INFO Master: 172.19.0.2:35362 got disassociated, removing it.
+spark-master  | 2026-10-01T15:52:57.885178297Z 26/10/01 15:52:57 INFO Master: 172.19.0.2:35374 got disassociated, removing it.

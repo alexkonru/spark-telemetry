@@ -1,65 +1,960 @@
-Usage:  docker compose [OPTIONS] COMMAND
-
-Define and run multi-container applications with Docker
-
-Options:
-      --all-resources              Include all resources, even those not
-                                   used by services
-      --ansi string                Control when to print ANSI control
-                                   characters ("never"|"always"|"auto")
-                                   (default "auto")
-      --compatibility              Run compose in backward compatibility mode
-      --dry-run                    Execute command in dry run mode
-      --env-file stringArray       Specify an alternate environment file
-  -f, --file stringArray           Compose configuration files
-      --parallel int               Control max parallelism, -1 for
-                                   unlimited (default -1)
-      --profile stringArray        Specify a profile to enable
-      --progress string            Set type of progress output (auto,
-                                   tty, plain, json, quiet)
-      --project-directory string   Specify an alternate working directory
-                                   (default: the path of the, first
-                                   specified, Compose file)
-  -p, --project-name string        Project name
-
-Management Commands:
-  bridge                  Convert compose files into another model
-
-Commands:
-  attach                  Attach local standard input, output, and error streams to a service's running container
-  build                   Build or rebuild services
-  commit                  Create a new image from a service container's changes
-  config                  Parse, resolve and render compose file in canonical format
-  cp                      Copy files/folders between a service container and the local filesystem
-  create                  Creates containers for a service
-  down                    Stop and remove containers, networks
-  events                  Receive real time events from containers
-  exec                    Execute a command in a running container
-  export                  Export a service container's filesystem as a tar archive
-  images                  List images used by the created containers
-  kill                    Force stop service containers
-  logs                    View output from containers
-  ls                      List running compose projects
-  pause                   Pause services
-  port                    Print the public port for a port binding
-  ps                      List containers
-  publish                 Publish compose application
-  pull                    Pull service images
-  push                    Push service images
-  restart                 Restart service containers
-  rm                      Removes stopped service containers
-  run                     Run a one-off command on a service
-  scale                   Scale services 
-  start                   Start services
-  stats                   Display a live stream of container(s) resource usage statistics
-  stop                    Stop services
-  top                     Display the running processes
-  unpause                 Unpause services
-  up                      Create and start containers
-  version                 Show the Docker Compose version information
-  volumes                 List volumes
-  wait                    Block until containers of all (or specified) services stop.
-  watch                   Watch build context for service and rebuild/refresh containers when files are updated
-
-Run 'docker compose COMMAND --help' for more information on a command.
-unknown docker command: "compose inspect"
+[
+    {
+        "Id": "88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c",
+        "Created": "2026-10-01T15:44:15.404163858Z",
+        "Path": "/opt/bitnami/scripts/spark/entrypoint.sh",
+        "Args": [
+            "/opt/bitnami/scripts/spark/run.sh"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 121268,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-10-01T15:44:15.888910531Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-10-01T20:52:37.23532689+05:00",
+                        "End": "2026-10-01T20:52:37.295916127+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:42.296805352+05:00",
+                        "End": "2026-10-01T20:52:42.534424204+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:47.53683989+05:00",
+                        "End": "2026-10-01T20:52:47.690349384+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:52.691321851+05:00",
+                        "End": "2026-10-01T20:52:52.788603251+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:57.790235523+05:00",
+                        "End": "2026-10-01T20:52:57.88477639+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
+        "ResolvConfPath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/hostname",
+        "HostsPath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/hosts",
+        "LogPath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c-json.log",
+        "Name": "/spark-master",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/alexandr/Документы/GitHub/spark-telemetry/jobs:/opt/bitnami/spark/jobs:rw",
+                "/home/alexandr/Документы/GitHub/spark-telemetry/data:/opt/bitnami/spark/data:rw",
+                "/home/alexandr/Документы/GitHub/spark-telemetry/out:/opt/bitnami/spark/out:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "spark-telemetry_default",
+            "PortBindings": {
+                "7077/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "7077"
+                    }
+                ],
+                "8080/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c",
+                "LowerDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a/merged",
+                "UpperDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a/diff",
+                "WorkDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/data",
+                "Destination": "/opt/bitnami/spark/data",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/jobs",
+                "Destination": "/opt/bitnami/spark/jobs",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/out",
+                "Destination": "/opt/bitnami/spark/out",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "88a67cfaffef",
+            "Domainname": "",
+            "User": "1001",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "7077/tcp": {},
+                "8080/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "SPARK_MODE=master",
+                "PATH=/opt/bitnami/python/bin:/opt/bitnami/java/bin:/opt/bitnami/spark/bin:/opt/bitnami/spark/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "HOME=/",
+                "OS_ARCH=amd64",
+                "OS_FLAVOUR=debian-12",
+                "OS_NAME=linux",
+                "APP_VERSION=3.5.1",
+                "BITNAMI_APP_NAME=spark",
+                "JAVA_HOME=/opt/bitnami/java",
+                "LD_LIBRARY_PATH=/opt/bitnami/python/lib:/opt/bitnami/spark/venv/lib/python3.8/site-packages/numpy.libs:",
+                "LIBNSS_WRAPPER_PATH=/opt/bitnami/common/lib/libnss_wrapper.so",
+                "NSS_WRAPPER_GROUP=/opt/bitnami/spark/tmp/nss_group",
+                "NSS_WRAPPER_PASSWD=/opt/bitnami/spark/tmp/nss_passwd",
+                "PYTHONPATH=/opt/bitnami/spark/python/:",
+                "SPARK_HOME=/opt/bitnami/spark",
+                "SPARK_USER=spark"
+            ],
+            "Cmd": [
+                "/opt/bitnami/scripts/spark/run.sh"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'exec 3<>/dev/tcp/$(hostname -f)/7077'"
+                ],
+                "Interval": 5000000000,
+                "Timeout": 5000000000,
+                "StartPeriod": 20000000000,
+                "Retries": 30
+            },
+            "Image": "bitnamilegacy/spark:3.5.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/bitnami/spark",
+            "Entrypoint": [
+                "/opt/bitnami/scripts/spark/entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "88f263f6081cfee1eb5f4352a8af2d4923da30a6583c235f9170b646bf2b7699",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "spark-telemetry",
+                "com.docker.compose.project.config_files": "/home/alexandr/Документы/GitHub/spark-telemetry/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/alexandr/Документы/GitHub/spark-telemetry",
+                "com.docker.compose.service": "spark-master",
+                "com.docker.compose.version": "5.5.1",
+                "com.vmware.cp.artifact.flavor": "sha256:c50c90cfd9d12b445b011e6ad529f1ad3daea45c26d20b00732fae3cd71f6a83",
+                "org.opencontainers.image.base.name": "docker.io/bitnami/minideb:bookworm",
+                "org.opencontainers.image.created": "2024-07-25T08:04:04Z",
+                "org.opencontainers.image.description": "Application packaged by Broadcom, Inc.",
+                "org.opencontainers.image.documentation": "https://github.com/bitnami/containers/tree/main/bitnami/spark/README.md",
+                "org.opencontainers.image.licenses": "Apache-2.0",
+                "org.opencontainers.image.ref.name": "3.5.1-debian-12-r12",
+                "org.opencontainers.image.source": "https://github.com/bitnami/containers/tree/main/bitnami/spark",
+                "org.opencontainers.image.title": "spark",
+                "org.opencontainers.image.vendor": "Broadcom, Inc.",
+                "org.opencontainers.image.version": "3.5.1"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "08fc427e2054930f712fbecfbb8965b5ca78b5ddffbb8c62d957bce5da5fab55",
+            "SandboxKey": "/var/run/docker/netns/08fc427e2054",
+            "Ports": {
+                "7077/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "7077"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "7077"
+                    }
+                ],
+                "8080/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "8080"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "Networks": {
+                "spark-telemetry_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "spark-master",
+                        "spark-master"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "265d2ef43afb469772b9bdd1063ea4ded2315841132bb4953e966b8a38756ce0",
+                    "EndpointID": "cf84e2e6576ec5df91701b32d82820e820c7390a083e22a993e6e4ddd4c980f4",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.2",
+                    "MacAddress": "7e:56:8e:a0:5f:a2",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "spark-master",
+                        "88a67cfaffef"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9",
+        "Created": "2026-10-01T15:44:15.83356844Z",
+        "Path": "/opt/bitnami/scripts/spark/entrypoint.sh",
+        "Args": [
+            "/opt/bitnami/scripts/spark/run.sh"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 121639,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-10-01T15:44:21.889255285Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-10-01T20:52:39.076717244+05:00",
+                        "End": "2026-10-01T20:52:39.265186759+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:44.266661063+05:00",
+                        "End": "2026-10-01T20:52:44.475715383+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:49.48191272+05:00",
+                        "End": "2026-10-01T20:52:49.565617281+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:54.566835491+05:00",
+                        "End": "2026-10-01T20:52:54.62638166+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:59.627052382+05:00",
+                        "End": "2026-10-01T20:52:59.763359499+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
+        "ResolvConfPath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/hostname",
+        "HostsPath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/hosts",
+        "LogPath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9-json.log",
+        "Name": "/spark-telemetry-spark-worker-1",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/alexandr/Документы/GitHub/spark-telemetry/data:/opt/bitnami/spark/data:rw",
+                "/home/alexandr/Документы/GitHub/spark-telemetry/out:/opt/bitnami/spark/out:rw",
+                "/home/alexandr/Документы/GitHub/spark-telemetry/jobs:/opt/bitnami/spark/jobs:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "spark-telemetry_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9",
+                "LowerDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9/merged",
+                "UpperDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9/diff",
+                "WorkDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/data",
+                "Destination": "/opt/bitnami/spark/data",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/jobs",
+                "Destination": "/opt/bitnami/spark/jobs",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/out",
+                "Destination": "/opt/bitnami/spark/out",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "50dce77d57b9",
+            "Domainname": "",
+            "User": "1001",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "SPARK_MODE=worker",
+                "SPARK_MASTER_URL=spark://spark-master:7077",
+                "SPARK_WORKER_CORES=2",
+                "SPARK_WORKER_MEMORY=2G",
+                "PATH=/opt/bitnami/python/bin:/opt/bitnami/java/bin:/opt/bitnami/spark/bin:/opt/bitnami/spark/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "HOME=/",
+                "OS_ARCH=amd64",
+                "OS_FLAVOUR=debian-12",
+                "OS_NAME=linux",
+                "APP_VERSION=3.5.1",
+                "BITNAMI_APP_NAME=spark",
+                "JAVA_HOME=/opt/bitnami/java",
+                "LD_LIBRARY_PATH=/opt/bitnami/python/lib:/opt/bitnami/spark/venv/lib/python3.8/site-packages/numpy.libs:",
+                "LIBNSS_WRAPPER_PATH=/opt/bitnami/common/lib/libnss_wrapper.so",
+                "NSS_WRAPPER_GROUP=/opt/bitnami/spark/tmp/nss_group",
+                "NSS_WRAPPER_PASSWD=/opt/bitnami/spark/tmp/nss_passwd",
+                "PYTHONPATH=/opt/bitnami/spark/python/:",
+                "SPARK_HOME=/opt/bitnami/spark",
+                "SPARK_USER=spark"
+            ],
+            "Cmd": [
+                "/opt/bitnami/scripts/spark/run.sh"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'exec 3<>/dev/tcp/$(hostname -f)/8081'"
+                ],
+                "Interval": 5000000000,
+                "Timeout": 5000000000,
+                "StartPeriod": 20000000000,
+                "Retries": 30
+            },
+            "Image": "bitnamilegacy/spark:3.5.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/bitnami/spark",
+            "Entrypoint": [
+                "/opt/bitnami/scripts/spark/entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "16c82578092d9dc85bc9910c093fc08f3c5dfd6948a89f396296c7d1a35ac048",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "spark-master:service_healthy:false",
+                "com.docker.compose.image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "spark-telemetry",
+                "com.docker.compose.project.config_files": "/home/alexandr/Документы/GitHub/spark-telemetry/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/alexandr/Документы/GitHub/spark-telemetry",
+                "com.docker.compose.service": "spark-worker",
+                "com.docker.compose.version": "5.5.1",
+                "com.vmware.cp.artifact.flavor": "sha256:c50c90cfd9d12b445b011e6ad529f1ad3daea45c26d20b00732fae3cd71f6a83",
+                "org.opencontainers.image.base.name": "docker.io/bitnami/minideb:bookworm",
+                "org.opencontainers.image.created": "2024-07-25T08:04:04Z",
+                "org.opencontainers.image.description": "Application packaged by Broadcom, Inc.",
+                "org.opencontainers.image.documentation": "https://github.com/bitnami/containers/tree/main/bitnami/spark/README.md",
+                "org.opencontainers.image.licenses": "Apache-2.0",
+                "org.opencontainers.image.ref.name": "3.5.1-debian-12-r12",
+                "org.opencontainers.image.source": "https://github.com/bitnami/containers/tree/main/bitnami/spark",
+                "org.opencontainers.image.title": "spark",
+                "org.opencontainers.image.vendor": "Broadcom, Inc.",
+                "org.opencontainers.image.version": "3.5.1"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "e120d8912ddfdf3d02c854adfa6d65a2b4791362518257bd82d00fd75b2f5921",
+            "SandboxKey": "/var/run/docker/netns/e120d8912ddf",
+            "Ports": {},
+            "Networks": {
+                "spark-telemetry_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "spark-telemetry-spark-worker-1",
+                        "spark-worker"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "265d2ef43afb469772b9bdd1063ea4ded2315841132bb4953e966b8a38756ce0",
+                    "EndpointID": "f521ffe71b09877295415015fbf52ba71309862d07f139a059bc5c540e46e551",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.4",
+                    "MacAddress": "9e:d5:ac:32:bc:ac",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "spark-telemetry-spark-worker-1",
+                        "spark-worker",
+                        "50dce77d57b9"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101",
+        "Created": "2026-10-01T15:44:15.833675091Z",
+        "Path": "/opt/bitnami/scripts/spark/entrypoint.sh",
+        "Args": [
+            "/opt/bitnami/scripts/spark/run.sh"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 121545,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-10-01T15:44:21.647762787Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-10-01T20:52:39.454427015+05:00",
+                        "End": "2026-10-01T20:52:39.685718503+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:44.687343331+05:00",
+                        "End": "2026-10-01T20:52:44.904467611+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:49.905560675+05:00",
+                        "End": "2026-10-01T20:52:50.079338421+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:52:55.080654455+05:00",
+                        "End": "2026-10-01T20:52:55.1338011+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-01T20:53:00.135364553+05:00",
+                        "End": "2026-10-01T20:53:00.206258994+05:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
+        "ResolvConfPath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/hostname",
+        "HostsPath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/hosts",
+        "LogPath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101-json.log",
+        "Name": "/spark-telemetry-spark-worker-2",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/alexandr/Документы/GitHub/spark-telemetry/out:/opt/bitnami/spark/out:rw",
+                "/home/alexandr/Документы/GitHub/spark-telemetry/jobs:/opt/bitnami/spark/jobs:rw",
+                "/home/alexandr/Документы/GitHub/spark-telemetry/data:/opt/bitnami/spark/data:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "spark-telemetry_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101",
+                "LowerDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269/merged",
+                "UpperDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269/diff",
+                "WorkDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/data",
+                "Destination": "/opt/bitnami/spark/data",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/jobs",
+                "Destination": "/opt/bitnami/spark/jobs",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/alexandr/Документы/GitHub/spark-telemetry/out",
+                "Destination": "/opt/bitnami/spark/out",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "534a8359803d",
+            "Domainname": "",
+            "User": "1001",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "SPARK_MASTER_URL=spark://spark-master:7077",
+                "SPARK_WORKER_CORES=2",
+                "SPARK_WORKER_MEMORY=2G",
+                "SPARK_MODE=worker",
+                "PATH=/opt/bitnami/python/bin:/opt/bitnami/java/bin:/opt/bitnami/spark/bin:/opt/bitnami/spark/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "HOME=/",
+                "OS_ARCH=amd64",
+                "OS_FLAVOUR=debian-12",
+                "OS_NAME=linux",
+                "APP_VERSION=3.5.1",
+                "BITNAMI_APP_NAME=spark",
+                "JAVA_HOME=/opt/bitnami/java",
+                "LD_LIBRARY_PATH=/opt/bitnami/python/lib:/opt/bitnami/spark/venv/lib/python3.8/site-packages/numpy.libs:",
+                "LIBNSS_WRAPPER_PATH=/opt/bitnami/common/lib/libnss_wrapper.so",
+                "NSS_WRAPPER_GROUP=/opt/bitnami/spark/tmp/nss_group",
+                "NSS_WRAPPER_PASSWD=/opt/bitnami/spark/tmp/nss_passwd",
+                "PYTHONPATH=/opt/bitnami/spark/python/:",
+                "SPARK_HOME=/opt/bitnami/spark",
+                "SPARK_USER=spark"
+            ],
+            "Cmd": [
+                "/opt/bitnami/scripts/spark/run.sh"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'exec 3<>/dev/tcp/$(hostname -f)/8081'"
+                ],
+                "Interval": 5000000000,
+                "Timeout": 5000000000,
+                "StartPeriod": 20000000000,
+                "Retries": 30
+            },
+            "Image": "bitnamilegacy/spark:3.5.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/bitnami/spark",
+            "Entrypoint": [
+                "/opt/bitnami/scripts/spark/entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "16c82578092d9dc85bc9910c093fc08f3c5dfd6948a89f396296c7d1a35ac048",
+                "com.docker.compose.container-number": "2",
+                "com.docker.compose.depends_on": "spark-master:service_healthy:false",
+                "com.docker.compose.image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "spark-telemetry",
+                "com.docker.compose.project.config_files": "/home/alexandr/Документы/GitHub/spark-telemetry/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/alexandr/Документы/GitHub/spark-telemetry",
+                "com.docker.compose.service": "spark-worker",
+                "com.docker.compose.version": "5.5.1",
+                "com.vmware.cp.artifact.flavor": "sha256:c50c90cfd9d12b445b011e6ad529f1ad3daea45c26d20b00732fae3cd71f6a83",
+                "org.opencontainers.image.base.name": "docker.io/bitnami/minideb:bookworm",
+                "org.opencontainers.image.created": "2024-07-25T08:04:04Z",
+                "org.opencontainers.image.description": "Application packaged by Broadcom, Inc.",
+                "org.opencontainers.image.documentation": "https://github.com/bitnami/containers/tree/main/bitnami/spark/README.md",
+                "org.opencontainers.image.licenses": "Apache-2.0",
+                "org.opencontainers.image.ref.name": "3.5.1-debian-12-r12",
+                "org.opencontainers.image.source": "https://github.com/bitnami/containers/tree/main/bitnami/spark",
+                "org.opencontainers.image.title": "spark",
+                "org.opencontainers.image.vendor": "Broadcom, Inc.",
+                "org.opencontainers.image.version": "3.5.1"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "d8af7beaa506e673d3ff6cfaf210a895168e000dac4dc3b9f1b2dc78e6ef563c",
+            "SandboxKey": "/var/run/docker/netns/d8af7beaa506",
+            "Ports": {},
+            "Networks": {
+                "spark-telemetry_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "spark-telemetry-spark-worker-2",
+                        "spark-worker"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "265d2ef43afb469772b9bdd1063ea4ded2315841132bb4953e966b8a38756ce0",
+                    "EndpointID": "86b9ad8cec7463c143a87c3ebf72a96700c2730af60e616235588a4ef1c53c1e",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.3",
+                    "MacAddress": "66:a2:2e:15:e3:9f",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "spark-telemetry-spark-worker-2",
+                        "spark-worker",
+                        "534a8359803d"
+                    ]
+                }
+            }
+        }
+    }
+]

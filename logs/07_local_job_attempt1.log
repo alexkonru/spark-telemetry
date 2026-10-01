@@ -1,0 +1,182 @@
+ Container spark-master Running 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-telemetry-spark-submit-run-1e0021b19853 Creating 
+ Container spark-telemetry-spark-submit-run-1e0021b19853 Created 
+[38;5;6mspark [38;5;5m15:50:23.35 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m15:50:23.35 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m15:50:23.36 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m15:50:23.36 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m15:50:23.36 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m15:50:23.36 [0m[38;5;2mINFO [0m ==> 
+
+26/10/01 15:50:26 INFO SparkContext: Running Spark version 3.5.1
+26/10/01 15:50:26 INFO SparkContext: OS info Linux, 7.2.8-1-cachyos, amd64
+26/10/01 15:50:26 INFO SparkContext: Java version 17.0.12
+26/10/01 15:50:26 INFO ResourceUtils: ==============================================================
+26/10/01 15:50:26 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/01 15:50:26 INFO ResourceUtils: ==============================================================
+26/10/01 15:50:26 INFO SparkContext: Submitted application: SportsTelemetryAnalytics-local-attempt1
+26/10/01 15:50:26 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/01 15:50:26 INFO ResourceProfile: Limiting resource is cpu
+26/10/01 15:50:26 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/01 15:50:26 INFO SecurityManager: Changing view acls to: spark
+26/10/01 15:50:26 INFO SecurityManager: Changing modify acls to: spark
+26/10/01 15:50:26 INFO SecurityManager: Changing view acls groups to: 
+26/10/01 15:50:26 INFO SecurityManager: Changing modify acls groups to: 
+26/10/01 15:50:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/01 15:50:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/01 15:50:27 INFO Utils: Successfully started service 'sparkDriver' on port 38613.
+26/10/01 15:50:27 INFO SparkEnv: Registering MapOutputTracker
+26/10/01 15:50:27 INFO SparkEnv: Registering BlockManagerMaster
+26/10/01 15:50:27 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/01 15:50:27 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/01 15:50:27 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/01 15:50:27 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-fbcea7c2-4238-436a-94e0-87b315374ca3
+26/10/01 15:50:27 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/10/01 15:50:27 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/01 15:50:27 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/01 15:50:27 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/01 15:50:27 INFO Executor: Starting executor ID driver on host 2dbd6b60dc44
+26/10/01 15:50:27 INFO Executor: OS info Linux, 7.2.8-1-cachyos, amd64
+26/10/01 15:50:27 INFO Executor: Java version 17.0.12
+26/10/01 15:50:27 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/10/01 15:50:27 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@2925515e for default.
+26/10/01 15:50:27 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33203.
+26/10/01 15:50:27 INFO NettyBlockTransferService: Server created on 2dbd6b60dc44:33203
+26/10/01 15:50:27 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/01 15:50:27 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 2dbd6b60dc44, 33203, None)
+26/10/01 15:50:27 INFO BlockManagerMasterEndpoint: Registering block manager 2dbd6b60dc44:33203 with 1048.8 MiB RAM, BlockManagerId(driver, 2dbd6b60dc44, 33203, None)
+26/10/01 15:50:27 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 2dbd6b60dc44, 33203, None)
+26/10/01 15:50:27 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 2dbd6b60dc44, 33203, None)
+
+==============================================================================
+ШАГ 1. ИНИЦИАЛИЗАЦИЯ SESSION И СВЕДЕНИЯ О КЛАСТЕРЕ
+==============================================================================
+  версия Spark            : 3.5.1
+  адрес master            : local[*]
+  имя приложения          : SportsTelemetryAnalytics-local-attempt1
+  applicationId           : local-1790869827723
+  Web UI драйвера         : http://2dbd6b60dc44:4040
+  defaultParallelism      : 8
+  shuffle-партиций        : 16
+  adaptive query exec     : true
+  состояние кластера (источник: local):
+    исполнитель driver                                             ядер=8 память=None МБ приложение=None
+
+==============================================================================
+ШАГ 2. ЧТЕНИЕ ДАННЫХ
+==============================================================================
+  источник                : /opt/bitnami/spark/data/telemetry.csv
+  режим чтения            : PERMISSIVE (явная StructType-схема)
+  прочитано строк         : 5,000,000
+  время чтения            : 4.69 с
+
+  схема данных:
+root
+ |-- timestamp: timestamp (nullable = true)
+ |-- device_id: string (nullable = true)
+ |-- activity_type: string (nullable = true)
+ |-- heart_rate: integer (nullable = true)
+ |-- speed_kmh: double (nullable = true)
+ |-- elevation_m: double (nullable = true)
+ |-- gps_accuracy_m: double (nullable = true)
+
+
+  первые 5 строк:
++-------------------+-----------------+-------------+----------+---------+-----------+--------------+
+|timestamp          |device_id        |activity_type|heart_rate|speed_kmh|elevation_m|gps_accuracy_m|
++-------------------+-----------------+-------------+----------+---------+-----------+--------------+
+|2026-09-18 10:00:00|Garmin_Forerunner|XC_Skiing    |124       |20.16    |179.2      |0.5           |
+|2026-09-18 10:00:01|Garmin_Forerunner|MTB_Cycling  |131       |24.07    |181.66     |10.59         |
+|2026-09-18 10:00:02|Galaxy_Watch_4   |Trail_Running|144       |9.47     |170.98     |9.5           |
+|2026-09-18 10:00:03|Galaxy_Watch_4   |Trail_Running|134       |7.88     |182.18     |4.12          |
+|2026-09-18 10:00:04|Galaxy_Watch_4   |XC_Skiing    |134       |15.16    |181.05     |7.94          |
++-------------------+-----------------+-------------+----------+---------+-----------+--------------+
+only showing top 5 rows
+
+
+==============================================================================
+ШАГ 3. ОЦЕНКА КАЧЕСТВА ДАННЫХ
+==============================================================================
+  распределение показаний пульсометра:
+    в пределах нормы        4,749,535  (94.99 %)
+    ниже нормы (< 50)         225,407  ( 4.51 %)
+    выше нормы (> 220)         25,058  ( 0.50 %)
+    нет значения                    0  ( 0.00 %)
+    ИТОГО                   5,000,000
+
+  пропуски в остальных колонках:
+    speed_kmh = NULL             14,996
+    gps_accuracy_m = NULL        10,060
+    уникальных отметок времени 5,000,000 из 5,000,000 строк
+  время проверки             12.66 с
+
+==============================================================================
+ШАГ 4. ОЧИСТКА ДАННЫХ
+==============================================================================
+  правило                     heart_rate BETWEEN 50 AND 220
+  осталось строк              4,749,535
+  время очистки               9.77 с
+  пульс после очистки         мин=80, среднее=136.2, макс=192
+
+==============================================================================
+ШАГ 5. АГРЕГАЦИЯ ПО ТИПУ АКТИВНОСТИ И УСТРОЙСТВУ
+==============================================================================
++-------------+-----------------+------------+--------------+-----------------+-----------------+--------------+--------------+-------------+-------------+---------------+---------------+------------------+
+|activity_type|device_id        |measurements|avg_heart_rate|median_heart_rate|stddev_heart_rate|min_heart_rate|max_heart_rate|avg_speed_kmh|max_speed_kmh|min_elevation_m|max_elevation_m|avg_gps_accuracy_m|
++-------------+-----------------+------------+--------------+-----------------+-----------------+--------------+--------------+-------------+-------------+---------------+---------------+------------------+
+|MTB_Cycling  |Galaxy_Watch_4   |527433      |125.9         |126              |13.5             |83            |171           |22.99        |34.0         |114.5          |245.0          |6.01              |
+|MTB_Cycling  |Garmin_Forerunner|526639      |125.9         |126              |13.5             |83            |172           |23.0         |34.0         |114.8          |246.7          |6.01              |
+|MTB_Cycling  |Smartphone_GPS   |528425      |125.9         |126              |13.5             |80            |169           |22.99        |34.0         |114.1          |244.2          |6.01              |
+|Trail_Running|Galaxy_Watch_4   |528295      |149.4         |149              |10.2             |113           |192           |12.0         |18.0         |115.2          |245.5          |6.01              |
+|Trail_Running|Garmin_Forerunner|527926      |149.4         |149              |10.2             |112           |187           |12.0         |18.0         |113.4          |245.7          |6.0               |
+|Trail_Running|Smartphone_GPS   |527931      |149.4         |149              |10.3             |112           |192           |12.0         |18.0         |113.5          |244.2          |6.01              |
+|XC_Skiing    |Galaxy_Watch_4   |528711      |133.4         |133              |7.7              |100           |166           |15.01        |22.0         |115.2          |245.0          |6.01              |
+|XC_Skiing    |Garmin_Forerunner|526974      |133.4         |133              |7.7              |99            |167           |14.99        |22.0         |114.8          |244.4          |6.01              |
+|XC_Skiing    |Smartphone_GPS   |527201      |133.4         |133              |7.7              |99            |167           |15.0         |22.0         |114.1          |245.4          |6.01              |
++-------------+-----------------+------------+--------------+-----------------+-----------------+--------------+--------------+-------------+-------------+---------------+---------------+------------------+
+
+
+  почасовой профиль нагрузки (первые 12 строк):
++-------------+----+------------+--------------+-------------+
+|activity_type|hour|measurements|avg_heart_rate|avg_speed_kmh|
++-------------+----+------------+--------------+-------------+
+|MTB_Cycling  |0   |66157       |125.8         |22.98        |
+|MTB_Cycling  |1   |65789       |125.8         |22.96        |
+|MTB_Cycling  |2   |66031       |126.0         |23.05        |
+|MTB_Cycling  |3   |65665       |125.9         |23.02        |
+|MTB_Cycling  |4   |66092       |125.9         |22.99        |
+|MTB_Cycling  |5   |66297       |125.9         |22.97        |
+|MTB_Cycling  |6   |65938       |125.9         |23.0         |
+|MTB_Cycling  |7   |64585       |125.8         |22.99        |
+|MTB_Cycling  |8   |64943       |125.9         |22.98        |
+|MTB_Cycling  |9   |65024       |125.9         |23.01        |
+|MTB_Cycling  |10  |66272       |125.9         |23.0         |
+|MTB_Cycling  |11  |66510       |125.8         |22.99        |
++-------------+----+------------+--------------+-------------+
+only showing top 12 rows
+
+  строк в почасовом профиле: 72
+  время агрегации           : 6.36 с
+  время почасовой сводки   : 1.94 с
+
+==============================================================================
+ШАГ 6. СОХРАНЕНИЕ РЕЗУЛЬТАТОВ
+==============================================================================
+  Parquet (агрегаты)   -> /opt/bitnami/spark/out/attempt_local_1/stats_parquet
+  Parquet (по часам)   -> /opt/bitnami/spark/out/attempt_local_1/hourly_parquet
+  CSV (один файл)      -> /opt/bitnami/spark/out/attempt_local_1/stats_csv
+  время записи         2.00 с
+
+==============================================================================
+ИТОГ ПРОГОНА [LOCAL-ATTEMPT1]
+==============================================================================
+  прочитано строк          5,000,000
+  после очистки            4,749,535
+  отброшено аномалий       250,465 (5.01 %)
+  строк в результате        9
+  суммарное время джоба    45.39 с
+  каталог результата       /opt/bitnami/spark/out/attempt_local_1
+  сводка в JSON            /opt/bitnami/spark/out/attempt_local_1/summary.json
+

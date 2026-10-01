@@ -72,24 +72,32 @@ services:
     image: bitnamilegacy/spark:3.5.1
     profiles:
       - tools
+    # Настройки подачи вынесены в переменные окружения, чтобы их можно было
+    # менять без правки этого файла:
+    #   EXECUTOR_CORES=2 SHUFFLE_PARTITIONS=8 docker compose --profile tools run --rm spark-submit
+    environment:
+      - EXECUTOR_CORES=${EXECUTOR_CORES:-1}
+      - EXECUTOR_MEMORY=${EXECUTOR_MEMORY:-1g}
+      - SHUFFLE_PARTITIONS=${SHUFFLE_PARTITIONS:-16}
     command:
       - /opt/bitnami/spark/bin/spark-submit
       - --master
       - spark://spark-master:7077
       - --conf
       - spark.driver.memory=2g
-      # Два исполнителя по одному ядру на каждый узел: параллелизм равен
-      # сумме ядер всех узлов. При одном исполнителе на узел (по умолчанию)
-      # executor.cores равен SPARK_WORKER_CORES и параллелизм не растёт.
+      # По одному ядру на исполнителя: каждый узел поднимает столько
+      # исполнителей, сколько ядер, и параллелизм равен сумме ядер всех узлов.
+      # При одном исполнителе на узел executor.cores по умолчанию равен
+      # SPARK_WORKER_CORES, и добавление узлов параллелизм не увеличивает.
       - --conf
-      - spark.executor.cores=1
-      # Память на исполнителя = 2 ГБ узла / 2 исполнителя.
+      - spark.executor.cores=${EXECUTOR_CORES:-1}
+      # Память на исполнителя: 2 ГБ узла делятся между его исполнителями.
       - --conf
-      - spark.executor.memory=1g
-      # Партиций чуть больше, чем задач, чтобы AQE могла их укрупнить или
+      - spark.executor.memory=${EXECUTOR_MEMORY:-1g}
+      # Партиций больше, чем задач, чтобы AQE могла их укрупнить или
       # довести число задач до числа слотов.
       - --conf
-      - spark.sql.shuffle.partitions=16
+      - spark.sql.shuffle.partitions=${SHUFFLE_PARTITIONS:-16}
       - --conf
       - spark.sql.adaptive.enabled=true
       - /opt/bitnami/spark/jobs/main.py

@@ -1,70 +1,65 @@
  Container spark-master Running 
- Container spark-worker Running 
  Container spark-master Waiting 
  Container spark-master Healthy 
- Container spark-worker Waiting 
- Container spark-master Waiting 
- Container spark-master Healthy 
- Container spark-worker Healthy 
- Container spark-telemetry-spark-submit-run-82a02ad33ee9 Creating 
- Container spark-telemetry-spark-submit-run-82a02ad33ee9 Created 
-[38;5;6mspark [38;5;5m07:15:37.77 [0m[38;5;2mINFO [0m ==> 
-[38;5;6mspark [38;5;5m07:15:37.77 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
-[38;5;6mspark [38;5;5m07:15:37.77 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
-[38;5;6mspark [38;5;5m07:15:37.78 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
-[38;5;6mspark [38;5;5m07:15:37.78 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
-[38;5;6mspark [38;5;5m07:15:37.78 [0m[38;5;2mINFO [0m ==> 
+ Container spark-telemetry-spark-submit-run-b0be457288a3 Creating 
+ Container spark-telemetry-spark-submit-run-b0be457288a3 Created 
+[38;5;6mspark [38;5;5m15:51:15.40 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> 
 
-26/10/01 07:15:42 INFO SparkContext: Running Spark version 3.5.1
-26/10/01 07:15:42 INFO SparkContext: OS info Linux, 7.2.8-1-cachyos, amd64
-26/10/01 07:15:42 INFO SparkContext: Java version 17.0.12
-26/10/01 07:15:42 INFO ResourceUtils: ==============================================================
-26/10/01 07:15:42 INFO ResourceUtils: No custom resources configured for spark.driver.
-26/10/01 07:15:42 INFO ResourceUtils: ==============================================================
-26/10/01 07:15:42 INFO SparkContext: Submitted application: SportsTelemetryAnalytics-local
-26/10/01 07:15:42 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
-26/10/01 07:15:42 INFO ResourceProfile: Limiting resource is cpu
-26/10/01 07:15:42 INFO ResourceProfileManager: Added ResourceProfile id: 0
-26/10/01 07:15:42 INFO SecurityManager: Changing view acls to: spark
-26/10/01 07:15:42 INFO SecurityManager: Changing modify acls to: spark
-26/10/01 07:15:42 INFO SecurityManager: Changing view acls groups to: 
-26/10/01 07:15:42 INFO SecurityManager: Changing modify acls groups to: 
-26/10/01 07:15:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
-26/10/01 07:15:42 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-26/10/01 07:15:42 INFO Utils: Successfully started service 'sparkDriver' on port 33313.
-26/10/01 07:15:42 INFO SparkEnv: Registering MapOutputTracker
-26/10/01 07:15:42 INFO SparkEnv: Registering BlockManagerMaster
-26/10/01 07:15:42 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
-26/10/01 07:15:42 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
-26/10/01 07:15:42 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
-26/10/01 07:15:42 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-678640d5-c8b2-4f8b-85ca-41d490d6cb36
-26/10/01 07:15:42 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
-26/10/01 07:15:43 INFO SparkEnv: Registering OutputCommitCoordinator
-26/10/01 07:15:43 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
-26/10/01 07:15:43 INFO Utils: Successfully started service 'SparkUI' on port 4040.
-26/10/01 07:15:43 INFO Executor: Starting executor ID driver on host 32acd9d3fbdd
-26/10/01 07:15:43 INFO Executor: OS info Linux, 7.2.8-1-cachyos, amd64
-26/10/01 07:15:43 INFO Executor: Java version 17.0.12
-26/10/01 07:15:43 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
-26/10/01 07:15:43 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@32a04504 for default.
-26/10/01 07:15:43 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33095.
-26/10/01 07:15:43 INFO NettyBlockTransferService: Server created on 32acd9d3fbdd:33095
-26/10/01 07:15:43 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
-26/10/01 07:15:43 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 32acd9d3fbdd, 33095, None)
-26/10/01 07:15:43 INFO BlockManagerMasterEndpoint: Registering block manager 32acd9d3fbdd:33095 with 1048.8 MiB RAM, BlockManagerId(driver, 32acd9d3fbdd, 33095, None)
-26/10/01 07:15:43 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 32acd9d3fbdd, 33095, None)
-26/10/01 07:15:43 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 32acd9d3fbdd, 33095, None)
+26/10/01 15:51:18 INFO SparkContext: Running Spark version 3.5.1
+26/10/01 15:51:18 INFO SparkContext: OS info Linux, 7.2.8-1-cachyos, amd64
+26/10/01 15:51:18 INFO SparkContext: Java version 17.0.12
+26/10/01 15:51:18 INFO ResourceUtils: ==============================================================
+26/10/01 15:51:18 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/01 15:51:18 INFO ResourceUtils: ==============================================================
+26/10/01 15:51:18 INFO SparkContext: Submitted application: SportsTelemetryAnalytics-local-attempt2
+26/10/01 15:51:18 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/01 15:51:18 INFO ResourceProfile: Limiting resource is cpu
+26/10/01 15:51:18 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/01 15:51:18 INFO SecurityManager: Changing view acls to: spark
+26/10/01 15:51:18 INFO SecurityManager: Changing modify acls to: spark
+26/10/01 15:51:18 INFO SecurityManager: Changing view acls groups to: 
+26/10/01 15:51:18 INFO SecurityManager: Changing modify acls groups to: 
+26/10/01 15:51:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/01 15:51:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/01 15:51:19 INFO Utils: Successfully started service 'sparkDriver' on port 34727.
+26/10/01 15:51:19 INFO SparkEnv: Registering MapOutputTracker
+26/10/01 15:51:19 INFO SparkEnv: Registering BlockManagerMaster
+26/10/01 15:51:19 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/01 15:51:19 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/01 15:51:19 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/01 15:51:19 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-7e3dbed4-895a-4346-8ea6-dcba69078642
+26/10/01 15:51:19 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/10/01 15:51:19 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/01 15:51:19 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/01 15:51:19 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/01 15:51:19 INFO Executor: Starting executor ID driver on host eb22cfab612b
+26/10/01 15:51:19 INFO Executor: OS info Linux, 7.2.8-1-cachyos, amd64
+26/10/01 15:51:19 INFO Executor: Java version 17.0.12
+26/10/01 15:51:19 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/10/01 15:51:19 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@2925515e for default.
+26/10/01 15:51:19 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44409.
+26/10/01 15:51:19 INFO NettyBlockTransferService: Server created on eb22cfab612b:44409
+26/10/01 15:51:19 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/01 15:51:19 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, eb22cfab612b, 44409, None)
+26/10/01 15:51:19 INFO BlockManagerMasterEndpoint: Registering block manager eb22cfab612b:44409 with 1048.8 MiB RAM, BlockManagerId(driver, eb22cfab612b, 44409, None)
+26/10/01 15:51:19 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, eb22cfab612b, 44409, None)
+26/10/01 15:51:19 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, eb22cfab612b, 44409, None)
 
 ==============================================================================
 ШАГ 1. ИНИЦИАЛИЗАЦИЯ SESSION И СВЕДЕНИЯ О КЛАСТЕРЕ
 ==============================================================================
   версия Spark            : 3.5.1
   адрес master            : local[*]
-  имя приложения          : SportsTelemetryAnalytics-local
-  applicationId           : local-1790838943436
-  Web UI драйвера         : http://32acd9d3fbdd:4040
+  имя приложения          : SportsTelemetryAnalytics-local-attempt2
+  applicationId           : local-1790869879619
+  Web UI драйвера         : http://eb22cfab612b:4040
   defaultParallelism      : 8
-  shuffle-партиций        : 8
+  shuffle-партиций        : 16
   adaptive query exec     : true
   состояние кластера (источник: local):
     исполнитель driver                                             ядер=8 память=None МБ приложение=None
@@ -75,7 +70,7 @@
   источник                : /opt/bitnami/spark/data/telemetry.csv
   режим чтения            : PERMISSIVE (явная StructType-схема)
   прочитано строк         : 5,000,000
-  время чтения            : 4.79 с
+  время чтения            : 4.68 с
 
   схема данных:
 root
@@ -115,14 +110,14 @@ only showing top 5 rows
     speed_kmh = NULL             14,996
     gps_accuracy_m = NULL        10,060
     уникальных отметок времени 5,000,000 из 5,000,000 строк
-  время проверки             12.53 с
+  время проверки             12.76 с
 
 ==============================================================================
 ШАГ 4. ОЧИСТКА ДАННЫХ
 ==============================================================================
   правило                     heart_rate BETWEEN 50 AND 220
   осталось строк              4,749,535
-  время очистки               11.59 с
+  время очистки               10.71 с
   пульс после очистки         мин=80, среднее=136.2, макс=192
 
 ==============================================================================
@@ -163,25 +158,25 @@ only showing top 5 rows
 only showing top 12 rows
 
   строк в почасовом профиле: 72
-  время агрегации           : 7.94 с
-  время почасовой сводки   : 1.60 с
+  время агрегации           : 6.41 с
+  время почасовой сводки   : 1.66 с
 
 ==============================================================================
 ШАГ 6. СОХРАНЕНИЕ РЕЗУЛЬТАТОВ
 ==============================================================================
-  Parquet (агрегаты)   -> /opt/bitnami/spark/out/local/stats_parquet
-  Parquet (по часам)   -> /opt/bitnami/spark/out/local/hourly_parquet
-  CSV (один файл)      -> /opt/bitnami/spark/out/local/stats_csv
-  время записи         1.60 с
+  Parquet (агрегаты)   -> /opt/bitnami/spark/out/attempt_local_2/stats_parquet
+  Parquet (по часам)   -> /opt/bitnami/spark/out/attempt_local_2/hourly_parquet
+  CSV (один файл)      -> /opt/bitnami/spark/out/attempt_local_2/stats_csv
+  время записи         2.16 с
 
 ==============================================================================
-ИТОГ ПРОГОНА [LOCAL]
+ИТОГ ПРОГОНА [LOCAL-ATTEMPT2]
 ==============================================================================
   прочитано строк          5,000,000
   после очистки            4,749,535
   отброшено аномалий       250,465 (5.01 %)
   строк в результате        9
-  суммарное время джоба    48.44 с
-  каталог результата       /opt/bitnami/spark/out/local
-  сводка в JSON            /opt/bitnami/spark/out/local/summary.json
+  суммарное время джоба    46.49 с
+  каталог результата       /opt/bitnami/spark/out/attempt_local_2
+  сводка в JSON            /opt/bitnami/spark/out/attempt_local_2/summary.json
 
