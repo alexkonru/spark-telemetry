@@ -1,0 +1,109 @@
+# Тестовая инсталляция Apache Spark в режиме standalone.
+#
+# Состав:
+#   spark-master  — координатор (master), Web UI 8080, RPC 7077;
+#   spark-worker  — вычислительный узел; количество задаётся при запуске:
+#                   docker compose up -d --scale spark-worker=2
+#                   (container_name и ports здесь не фиксируются, иначе вторая
+#                   реплика не поднимется: имя и порт будут заняты);
+#   spark-submit  — одноразовый клиент для подачи джоба в кластер
+#                   (профиль tools: docker compose --profile tools run --rm spark-submit).
+#
+# Ресурсы воркера читает сам Spark из переменных окружения SPARK_WORKER_CORES
+# и SPARK_WORKER_MEMORY при старте узла; в логе воркера это видно как
+# "Starting Spark worker ... with 2 cores, 2.0 GiB RAM".
+#
+# Распределение задач задаёт spark-submit:
+#   spark.executor.cores=1  — каждый узел поднимает 2 исполнителя по 1 ядру,
+#                             поэтому число параллельных задач равно сумме ядер
+#                             всех узлов, а не числу узлов;
+#   spark.executor.memory=1g — столько же памяти на исполнителя, сколько было
+#                             при одном воркере: суммарная память не растёт,
+#                             растёт только число параллельных задач.
+
+name: spark-telemetry
+
+services:
+  spark-master:
+    image: bitnamilegacy/spark:3.5.1
+    container_name: spark-master
+    environment:
+      - SPARK_MODE=master
+    ports:
+      - "8080:8080"
+      - "7077:7077"
+    volumes:
+      - ./data:/opt/bitnami/spark/data
+      - ./out:/opt/bitnami/spark/out
+      - ./jobs:/opt/bitnami/spark/jobs
+    healthcheck:
+      # В образе нет nc/curl/wget, поэтому проверяем порт через /dev/tcp.
+      # Мастер слушает на имени хоста контейнера, а не на 127.0.0.1.
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/$$(hostname -f)/7077'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+    restart: unless-stopped
+
+  spark-worker:
+    image: bitnamilegacy/spark:3.5.1
+    environment:
+      - SPARK_MODE=worker
+      - SPARK_MASTER_URL=spark://spark-master:7077
+      - SPARK_WORKER_CORES=${WORKER_CORES:-2}
+      - SPARK_WORKER_MEMORY=${WORKER_MEMORY:-2G}
+    depends_on:
+      spark-master:
+        condition: service_healthy
+    volumes:
+      - ./data:/opt/bitnami/spark/data
+      - ./out:/opt/bitnami/spark/out
+      - ./jobs:/opt/bitnami/spark/jobs
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/$$(hostname -f)/8081'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+    restart: unless-stopped
+
+  spark-submit:
+    image: bitnamilegacy/spark:3.5.1
+    profiles:
+      - tools
+    command:
+      - /opt/bitnami/spark/bin/spark-submit
+      - --master
+      - spark://spark-master:7077
+      - --conf
+      - spark.driver.memory=2g
+      # Два исполнителя по одному ядру на каждый узел: параллелизм равен
+      # сумме ядер всех узлов. При одном исполнителе на узел (по умолчанию)
+      # executor.cores равен SPARK_WORKER_CORES и параллелизм не растёт.
+      - --conf
+      - spark.executor.cores=1
+      # Память на исполнителя = 2 ГБ узла / 2 исполнителя.
+      - --conf
+      - spark.executor.memory=1g
+      # Партиций чуть больше, чем задач, чтобы AQE могла их укрупнить или
+      # довести число задач до числа слотов.
+      - --conf
+      - spark.sql.shuffle.partitions=16
+      - --conf
+      - spark.sql.adaptive.enabled=true
+      - /opt/bitnami/spark/jobs/main.py
+      - --input
+      - /opt/bitnami/spark/data/telemetry.csv
+      - --out
+      - /opt/bitnami/spark/out/cluster
+      - --label
+      - cluster
+      - --explain
+    depends_on:
+      spark-master:
+        condition: service_healthy
+    volumes:
+      - ./data:/opt/bitnami/spark/data
+      - ./out:/opt/bitnami/spark/out
+      - ./jobs:/opt/bitnami/spark/jobs

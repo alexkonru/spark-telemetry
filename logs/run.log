@@ -1,0 +1,80 @@
+
+┌─ ШАГ 01. ПРОВЕРКА ОКРУЖЕНИЯ ────────────────────────────────────────────
+│ ✔ Docker-демон доступен
+│ версия Docker        29.8.1
+│ версия Compose       5.5.1
+│ версия Python        Python 3.14.7
+│ версия Java (хост) openjdk version "21.0.12.1" 2026-08-18
+│ ✔ порты 7077, 8080 свободны
+│ свободно на диске 49 ГБ
+│ доступно памяти 5570 МБ
+│ требуется примерно 6596 МБ (2 × 2 + мастер и драйвер)
+│ ! доступно меньше расчётного минимума — узлы могут не подняться, уменьшите --workers
+│ образ                 bitnamilegacy/spark:3.5.1 (уже скачан)
+│ версия Spark в образе Spark 3.5.1 (git revision fd86f85e181) built for Hadoop 3.3.4
+└─
+
+┌─ ШАГ 02. ПОДГОТОВКА КАТАЛОГОВ ──────────────────────────────────────────
+│ ✔ каталоги data/ и out/ пересозданы (джоб пишет от uid 1001, права 777)
+│ владелец data/     alexandr:alexandr 777
+│ владелец out/      alexandr:alexandr 777
+└─
+
+┌─ ШАГ 03. ГЕНЕРАЦИЯ ДАННЫХ ──────────────────────────────────────────────
+│ python3 generate_data.py --rows 200000 --seed 20260918
+==============================================================================
+ГЕНЕРАЦИЯ ДАННЫХ
+==============================================================================
+  seed              : 20260918
+  строк             : 200,000
+  устройств         : Galaxy_Watch_4, Smartphone_GPS, Garmin_Forerunner
+  активностей       : MTB_Cycling, XC_Skiing, Trail_Running
+
+  готово за         : 2.8 с
+  строк в файле     : 200,000
+  размер файла      : 13.4 МБ
+  пульс вне 50..220 : 9,914 (4.96 %)
+    обрыв датчика   : 8,911 (0..40 уд/мин)
+    выброс          : 1,003 (225..255 уд/мин)
+  пустых speed_kmh  : 602
+  пустых gps        : 440
+  sha256            : 1091324fb4ae5969291b2d458d519b146f102a67e582d4cccf8e1126927b4a11
+
+  первые строки файла:
+    timestamp,device_id,activity_type,heart_rate,speed_kmh,elevation_m,gps_accuracy_m
+    2026-09-18T10:00:00,Garmin_Forerunner,XC_Skiing,124,20.16,179.2,0.5
+    2026-09-18T10:00:01,Garmin_Forerunner,MTB_Cycling,131,24.07,181.66,10.59
+    2026-09-18T10:00:02,Galaxy_Watch_4,Trail_Running,144,9.47,170.98,9.5
+│ ✔ файл data/telemetry.csv создан (14M)
+└─
+
+┌─ ШАГ 04. ЗАПУСК КЛАСТЕРА ───────────────────────────────────────────────
+│ вычислительных узлов 2
+│ ресурсы узла    2 ядра, 2G
+│ docker compose up -d --scale spark-worker=2 spark-master spark-worker
+ Network spark-telemetry_default Creating 
+ Network spark-telemetry_default Creating 
+ Network spark-telemetry_default Created 
+ Network spark-telemetry_default Created 
+ Container spark-master Creating 
+ Container spark-master Created 
+ Container spark-telemetry-spark-worker-2 Creating 
+ Container spark-telemetry-spark-worker-1 Creating 
+ Container spark-telemetry-spark-worker-1 Created 
+ Container spark-telemetry-spark-worker-2 Created 
+ Container spark-master Starting 
+ Container spark-master Started 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-telemetry-spark-worker-2 Starting 
+ Container spark-telemetry-spark-worker-2 Started 
+ Container spark-telemetry-spark-worker-1 Starting 
+ Container spark-telemetry-spark-worker-1 Started 
+NAME                             IMAGE                       COMMAND                  SERVICE        CREATED         STATUS                                     PORTS
+spark-master                     bitnamilegacy/spark:3.5.1   "/opt/bitnami/script…"   spark-master   7 seconds ago   Up 6 seconds (healthy)                     0.0.0.0:7077->7077/tcp, [::]:7077->7077/tcp, 0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+spark-telemetry-spark-worker-1   bitnamilegacy/spark:3.5.1   "/opt/bitnami/script…"   spark-worker   6 seconds ago   Up Less than a second (health: starting)   
+spark-telemetry-spark-worker-2   bitnamilegacy/spark:3.5.1   "/opt/bitnami/script…"   spark-worker   6 seconds ago   Up Less than a second (health: starting)   
+└─
+
+┌─ ШАГ 05. ОЖИДАНИЕ РЕГИСТРАЦИИ ВОРКЕРОВ ─────────────────────────────────
+│ жду healthy от мастера и всех 2 реплик воркера (таймаут 240 с)...
