@@ -4,22 +4,13 @@
 #   spark-master  — координатор (master), Web UI 8080, RPC 7077;
 #   spark-worker  — вычислительный узел; количество задаётся при запуске:
 #                   docker compose up -d --scale spark-worker=2
-#                   (container_name и ports здесь не фиксируются, иначе вторая
-#                   реплика не поднимется: имя и порт будут заняты);
 #   spark-submit  — одноразовый клиент для подачи джоба в кластер
 #                   (профиль tools: docker compose --profile tools run --rm spark-submit).
 #
 # Ресурсы воркера читает сам Spark из переменных окружения SPARK_WORKER_CORES
-# и SPARK_WORKER_MEMORY при старте узла; в логе воркера это видно как
-# "Starting Spark worker ... with 2 cores, 2.0 GiB RAM".
-#
-# Распределение задач задаёт spark-submit:
-#   spark.executor.cores=1  — каждый узел поднимает 2 исполнителя по 1 ядру,
-#                             поэтому число параллельных задач равно сумме ядер
-#                             всех узлов, а не числу узлов;
-#   spark.executor.memory=1g — столько же памяти на исполнителя, сколько было
-#                             при одном воркере: суммарная память не растёт,
-#                             растёт только число параллельных задач.
+# и SPARK_WORKER_MEMORY при старте узла.
+# По умолчанию каждый исполнитель (executor) занимает все ядра и память своего
+# воркера (2 ядра, 2 ГБ), чтобы не плодить лишние JVM-процессы на одном узле.
 
 name: spark-telemetry
 
@@ -37,8 +28,6 @@ services:
       - ./out:/opt/bitnami/spark/out
       - ./jobs:/opt/bitnami/spark/jobs
     healthcheck:
-      # В образе нет nc/curl/wget, поэтому проверяем порт через /dev/tcp.
-      # Мастер слушает на имени хоста контейнера, а не на 127.0.0.1.
       test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/$$(hostname -f)/7077'"]
       interval: 5s
       timeout: 5s
@@ -72,12 +61,9 @@ services:
     image: bitnamilegacy/spark:3.5.1
     profiles:
       - tools
-    # Настройки подачи вынесены в переменные окружения, чтобы их можно было
-    # менять без правки этого файла:
-    #   EXECUTOR_CORES=2 SHUFFLE_PARTITIONS=8 docker compose --profile tools run --rm spark-submit
     environment:
-      - EXECUTOR_CORES=${EXECUTOR_CORES:-1}
-      - EXECUTOR_MEMORY=${EXECUTOR_MEMORY:-1g}
+      - EXECUTOR_CORES=${EXECUTOR_CORES:-2}
+      - EXECUTOR_MEMORY=${EXECUTOR_MEMORY:-2g}
       - SHUFFLE_PARTITIONS=${SHUFFLE_PARTITIONS:-16}
     command:
       - /opt/bitnami/spark/bin/spark-submit
@@ -85,17 +71,10 @@ services:
       - spark://spark-master:7077
       - --conf
       - spark.driver.memory=2g
-      # По одному ядру на исполнителя: каждый узел поднимает столько
-      # исполнителей, сколько ядер, и параллелизм равен сумме ядер всех узлов.
-      # При одном исполнителе на узел executor.cores по умолчанию равен
-      # SPARK_WORKER_CORES, и добавление узлов параллелизм не увеличивает.
       - --conf
-      - spark.executor.cores=${EXECUTOR_CORES:-1}
-      # Память на исполнителя: 2 ГБ узла делятся между его исполнителями.
+      - spark.executor.cores=${EXECUTOR_CORES:-2}
       - --conf
-      - spark.executor.memory=${EXECUTOR_MEMORY:-1g}
-      # Партиций больше, чем задач, чтобы AQE могла их укрупнить или
-      # довести число задач до числа слотов.
+      - spark.executor.memory=${EXECUTOR_MEMORY:-2g}
       - --conf
       - spark.sql.shuffle.partitions=${SHUFFLE_PARTITIONS:-16}
       - --conf

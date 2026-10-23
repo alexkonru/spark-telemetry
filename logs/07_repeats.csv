@@ -1,4 +1,0 @@
-run,total_seconds,read_seconds,clean_seconds,aggregate_seconds,save_seconds,clean_rows,loadavg_1m
-1,45.395,4.686,9.772,6.358,1.998,4749535,12.13
-2,46.49,4.683,10.707,6.406,2.163,4749535,10.38
-3,46.969,4.498,9.823,6.759,1.927,4749535,11.08

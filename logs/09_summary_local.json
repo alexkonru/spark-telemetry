@@ -1,13 +1,13 @@
 {
-  "label": "local-attempt2",
+  "label": "local",
   "input": "/opt/bitnami/spark/data/telemetry.csv",
-  "output_dir": "/opt/bitnami/spark/out/attempt_local_2",
+  "output_dir": "/opt/bitnami/spark/out/local",
   "cluster": {
     "spark_version": "3.5.1",
     "master_url": "local[*]",
-    "app_id": "local-1790869879619",
-    "app_name": "SportsTelemetryAnalytics-local-attempt2",
-    "web_ui": "http://eb22cfab612b:4040",
+    "app_id": "local-1792757931143",
+    "app_name": "SportsTelemetryAnalytics-local",
+    "web_ui": "http://7f56bf11a0bf:4040",
     "default_parallelism": 8,
     "shuffle_partitions": 16,
     "adaptive_enabled": "true",
@@ -21,31 +21,31 @@
           "host": "local",
           "cores": 8,
           "memory_mb": null,
-          "app_id": "local-1790869879619",
-          "running_tasks": 0
+          "app_id": "local-1792757931143"
         }
       ]
     }
   },
   "read": {
     "total_rows": 5000000,
-    "read_seconds": 4.683
+    "read_seconds": 7.997
   },
   "quality": {
     "total_rows": 5000000,
     "heart_rate_status": {
-      "above_max": 25058,
+      "ok": 4749535,
       "below_min": 225407,
-      "ok": 4749535
+      "above_max": 25058,
+      "null": 0
     },
     "empty_speed_kmh": 14996,
     "empty_gps_accuracy_m": 10060,
     "distinct_timestamps": 5000000,
-    "quality_seconds": 12.762
+    "quality_seconds": 14.002
   },
   "clean": {
     "clean_rows": 4749535,
-    "clean_seconds": 10.707,
+    "clean_seconds": 14.662,
     "min_heart_rate": 80,
     "max_heart_rate": 192,
     "avg_heart_rate": 136.23
@@ -189,21 +189,21 @@
       }
     ],
     "hourly_rows": 72,
-    "aggregate_seconds": 6.406,
-    "hourly_seconds": 1.655
+    "aggregate_seconds": 8.772,
+    "hourly_seconds": 2.794
   },
   "saved": {
-    "stats_parquet": "/opt/bitnami/spark/out/attempt_local_2/stats_parquet",
-    "hourly_parquet": "/opt/bitnami/spark/out/attempt_local_2/hourly_parquet",
-    "stats_csv": "/opt/bitnami/spark/out/attempt_local_2/stats_csv",
-    "save_seconds": 2.163
+    "stats_parquet": "/opt/bitnami/spark/out/local/stats_parquet",
+    "hourly_parquet": "/opt/bitnami/spark/out/local/hourly_parquet",
+    "stats_csv": "/opt/bitnami/spark/out/local/stats_csv",
+    "save_seconds": 2.894
   },
   "totals": {
     "total_rows": 5000000,
     "clean_rows": 4749535,
     "removed_rows": 250465,
     "removed_percent": 5.01,
-    "total_seconds": 46.49
+    "total_seconds": 56.793
   },
   "results": [
     {

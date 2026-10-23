@@ -1,7 +1,7 @@
 [
     {
-        "Id": "88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c",
-        "Created": "2026-10-01T15:44:15.404163858Z",
+        "Id": "a2e149f21b5113451223b062c0b8ed6497127f1d5314c9a7bb66a28ad355eadd",
+        "Created": "2026-10-23T12:16:45.663711024Z",
         "Path": "/opt/bitnami/scripts/spark/entrypoint.sh",
         "Args": [
             "/opt/bitnami/scripts/spark/run.sh"
@@ -13,42 +13,42 @@
             "Restarting": false,
             "OOMKilled": false,
             "Dead": false,
-            "Pid": 121268,
+            "Pid": 10413,
             "ExitCode": 0,
             "Error": "",
-            "StartedAt": "2026-10-01T15:44:15.888910531Z",
+            "StartedAt": "2026-10-23T12:16:46.48114115Z",
             "FinishedAt": "0001-01-01T00:00:00Z",
             "Health": {
                 "Status": "healthy",
                 "FailingStreak": 0,
                 "Log": [
                     {
-                        "Start": "2026-10-01T20:52:37.23532689+05:00",
-                        "End": "2026-10-01T20:52:37.295916127+05:00",
+                        "Start": "2026-10-23T17:19:26.44122728+05:00",
+                        "End": "2026-10-23T17:19:26.629462888+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:42.296805352+05:00",
-                        "End": "2026-10-01T20:52:42.534424204+05:00",
+                        "Start": "2026-10-23T17:19:31.631086277+05:00",
+                        "End": "2026-10-23T17:19:32.458686602+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:47.53683989+05:00",
-                        "End": "2026-10-01T20:52:47.690349384+05:00",
+                        "Start": "2026-10-23T17:19:37.461148324+05:00",
+                        "End": "2026-10-23T17:19:37.592523271+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:52.691321851+05:00",
-                        "End": "2026-10-01T20:52:52.788603251+05:00",
+                        "Start": "2026-10-23T17:19:42.59420273+05:00",
+                        "End": "2026-10-23T17:19:42.72211059+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:57.790235523+05:00",
-                        "End": "2026-10-01T20:52:57.88477639+05:00",
+                        "Start": "2026-10-23T17:19:47.724285206+05:00",
+                        "End": "2026-10-23T17:19:47.838053944+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     }
@@ -56,10 +56,10 @@
             }
         },
         "Image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
-        "ResolvConfPath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/resolv.conf",
-        "HostnamePath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/hostname",
-        "HostsPath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/hosts",
-        "LogPath": "/var/lib/docker/containers/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c/88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c-json.log",
+        "ResolvConfPath": "/var/lib/docker/containers/a2e149f21b5113451223b062c0b8ed6497127f1d5314c9a7bb66a28ad355eadd/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/a2e149f21b5113451223b062c0b8ed6497127f1d5314c9a7bb66a28ad355eadd/hostname",
+        "HostsPath": "/var/lib/docker/containers/a2e149f21b5113451223b062c0b8ed6497127f1d5314c9a7bb66a28ad355eadd/hosts",
+        "LogPath": "/var/lib/docker/containers/a2e149f21b5113451223b062c0b8ed6497127f1d5314c9a7bb66a28ad355eadd/a2e149f21b5113451223b062c0b8ed6497127f1d5314c9a7bb66a28ad355eadd-json.log",
         "Name": "/spark-master",
         "RestartCount": 0,
         "Driver": "overlay2",
@@ -70,9 +70,9 @@
         "ExecIDs": null,
         "HostConfig": {
             "Binds": [
-                "/home/alexandr/Документы/GitHub/spark-telemetry/jobs:/opt/bitnami/spark/jobs:rw",
                 "/home/alexandr/Документы/GitHub/spark-telemetry/data:/opt/bitnami/spark/data:rw",
-                "/home/alexandr/Документы/GitHub/spark-telemetry/out:/opt/bitnami/spark/out:rw"
+                "/home/alexandr/Документы/GitHub/spark-telemetry/out:/opt/bitnami/spark/out:rw",
+                "/home/alexandr/Документы/GitHub/spark-telemetry/jobs:/opt/bitnami/spark/jobs:rw"
             ],
             "ContainerIDFile": "",
             "LogConfig": {
@@ -180,11 +180,11 @@
         },
         "GraphDriver": {
             "Data": {
-                "ID": "88a67cfaffef988e32064f46da420bd6fbf2e78dad92cf117e0773eb7a07228c",
-                "LowerDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
-                "MergedDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a/merged",
-                "UpperDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a/diff",
-                "WorkDir": "/var/lib/docker/overlay2/ec37c9b20d978623f137f54bf1d6e5c1d73f299c8455e21e8724fdc095fbb67a/work"
+                "ID": "a2e149f21b5113451223b062c0b8ed6497127f1d5314c9a7bb66a28ad355eadd",
+                "LowerDir": "/var/lib/docker/overlay2/faa5a2fa8f0fa38541b639fb65fa43a4453ac4f266c690d485f7c7f27ba4edc0-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/faa5a2fa8f0fa38541b639fb65fa43a4453ac4f266c690d485f7c7f27ba4edc0/merged",
+                "UpperDir": "/var/lib/docker/overlay2/faa5a2fa8f0fa38541b639fb65fa43a4453ac4f266c690d485f7c7f27ba4edc0/diff",
+                "WorkDir": "/var/lib/docker/overlay2/faa5a2fa8f0fa38541b639fb65fa43a4453ac4f266c690d485f7c7f27ba4edc0/work"
             },
             "Name": "overlay2"
         },
@@ -215,7 +215,7 @@
             }
         ],
         "Config": {
-            "Hostname": "88a67cfaffef",
+            "Hostname": "a2e149f21b51",
             "Domainname": "",
             "User": "1001",
             "AttachStdin": false,
@@ -275,7 +275,7 @@
                 "com.docker.compose.project.config_files": "/home/alexandr/Документы/GitHub/spark-telemetry/docker-compose.yml",
                 "com.docker.compose.project.working_dir": "/home/alexandr/Документы/GitHub/spark-telemetry",
                 "com.docker.compose.service": "spark-master",
-                "com.docker.compose.version": "5.5.1",
+                "com.docker.compose.version": "5.6.0",
                 "com.vmware.cp.artifact.flavor": "sha256:c50c90cfd9d12b445b011e6ad529f1ad3daea45c26d20b00732fae3cd71f6a83",
                 "org.opencontainers.image.base.name": "docker.io/bitnami/minideb:bookworm",
                 "org.opencontainers.image.created": "2024-07-25T08:04:04Z",
@@ -290,8 +290,8 @@
             }
         },
         "NetworkSettings": {
-            "SandboxID": "08fc427e2054930f712fbecfbb8965b5ca78b5ddffbb8c62d957bce5da5fab55",
-            "SandboxKey": "/var/run/docker/netns/08fc427e2054",
+            "SandboxID": "5ad7aa650106b7e0ff1fe3243d0841861451538127ade82d0ffb324e1e06feb2",
+            "SandboxKey": "/var/run/docker/netns/5ad7aa650106",
             "Ports": {
                 "7077/tcp": [
                     {
@@ -324,26 +324,26 @@
                     ],
                     "DriverOpts": null,
                     "GwPriority": 0,
-                    "NetworkID": "265d2ef43afb469772b9bdd1063ea4ded2315841132bb4953e966b8a38756ce0",
-                    "EndpointID": "cf84e2e6576ec5df91701b32d82820e820c7390a083e22a993e6e4ddd4c980f4",
-                    "Gateway": "172.19.0.1",
-                    "IPAddress": "172.19.0.2",
-                    "MacAddress": "7e:56:8e:a0:5f:a2",
+                    "NetworkID": "088a8e5918d2d184b8101c529375d2c6b2b42a698aa11018bd7427b6009197d5",
+                    "EndpointID": "57decd0670cc8951d0eb66ac9ac9eb490301cb04273b643c321ade041d2622a5",
+                    "Gateway": "172.20.0.1",
+                    "IPAddress": "172.20.0.2",
+                    "MacAddress": "c2:71:ef:40:36:99",
                     "IPPrefixLen": 16,
                     "IPv6Gateway": "",
                     "GlobalIPv6Address": "",
                     "GlobalIPv6PrefixLen": 0,
                     "DNSNames": [
                         "spark-master",
-                        "88a67cfaffef"
+                        "a2e149f21b51"
                     ]
                 }
             }
         }
     },
     {
-        "Id": "50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9",
-        "Created": "2026-10-01T15:44:15.83356844Z",
+        "Id": "631136e95eb8eb23487edcf9c0309cb0c2c5fe7b8801d0188db13a30948c6ac8",
+        "Created": "2026-10-23T12:16:46.312489276Z",
         "Path": "/opt/bitnami/scripts/spark/entrypoint.sh",
         "Args": [
             "/opt/bitnami/scripts/spark/run.sh"
@@ -355,42 +355,42 @@
             "Restarting": false,
             "OOMKilled": false,
             "Dead": false,
-            "Pid": 121639,
+            "Pid": 10659,
             "ExitCode": 0,
             "Error": "",
-            "StartedAt": "2026-10-01T15:44:21.889255285Z",
+            "StartedAt": "2026-10-23T12:16:52.364523688Z",
             "FinishedAt": "0001-01-01T00:00:00Z",
             "Health": {
                 "Status": "healthy",
                 "FailingStreak": 0,
                 "Log": [
                     {
-                        "Start": "2026-10-01T20:52:39.076717244+05:00",
-                        "End": "2026-10-01T20:52:39.265186759+05:00",
+                        "Start": "2026-10-23T17:19:26.773204487+05:00",
+                        "End": "2026-10-23T17:19:26.926181469+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:44.266661063+05:00",
-                        "End": "2026-10-01T20:52:44.475715383+05:00",
+                        "Start": "2026-10-23T17:19:31.928686106+05:00",
+                        "End": "2026-10-23T17:19:32.49192965+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:49.48191272+05:00",
-                        "End": "2026-10-01T20:52:49.565617281+05:00",
+                        "Start": "2026-10-23T17:19:37.492995028+05:00",
+                        "End": "2026-10-23T17:19:37.774018225+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:54.566835491+05:00",
-                        "End": "2026-10-01T20:52:54.62638166+05:00",
+                        "Start": "2026-10-23T17:19:42.776267358+05:00",
+                        "End": "2026-10-23T17:19:42.908633339+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:59.627052382+05:00",
-                        "End": "2026-10-01T20:52:59.763359499+05:00",
+                        "Start": "2026-10-23T17:19:47.910054447+05:00",
+                        "End": "2026-10-23T17:19:48.037024036+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     }
@@ -398,10 +398,10 @@
             }
         },
         "Image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
-        "ResolvConfPath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/resolv.conf",
-        "HostnamePath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/hostname",
-        "HostsPath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/hosts",
-        "LogPath": "/var/lib/docker/containers/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9/50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9-json.log",
+        "ResolvConfPath": "/var/lib/docker/containers/631136e95eb8eb23487edcf9c0309cb0c2c5fe7b8801d0188db13a30948c6ac8/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/631136e95eb8eb23487edcf9c0309cb0c2c5fe7b8801d0188db13a30948c6ac8/hostname",
+        "HostsPath": "/var/lib/docker/containers/631136e95eb8eb23487edcf9c0309cb0c2c5fe7b8801d0188db13a30948c6ac8/hosts",
+        "LogPath": "/var/lib/docker/containers/631136e95eb8eb23487edcf9c0309cb0c2c5fe7b8801d0188db13a30948c6ac8/631136e95eb8eb23487edcf9c0309cb0c2c5fe7b8801d0188db13a30948c6ac8-json.log",
         "Name": "/spark-telemetry-spark-worker-1",
         "RestartCount": 0,
         "Driver": "overlay2",
@@ -509,11 +509,11 @@
         },
         "GraphDriver": {
             "Data": {
-                "ID": "50dce77d57b9f2e2c8025e7a58c5a08b2f08499c67bcd08c0027427fcccd62b9",
-                "LowerDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
-                "MergedDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9/merged",
-                "UpperDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9/diff",
-                "WorkDir": "/var/lib/docker/overlay2/a9dce56b3b3c41f1743179e91fc167a445153c90215d54f1a630cbb45c72f7f9/work"
+                "ID": "631136e95eb8eb23487edcf9c0309cb0c2c5fe7b8801d0188db13a30948c6ac8",
+                "LowerDir": "/var/lib/docker/overlay2/801e0bac65b8b8c791835552b5970109ae63beb41eeab730ac41875c567f195c-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/801e0bac65b8b8c791835552b5970109ae63beb41eeab730ac41875c567f195c/merged",
+                "UpperDir": "/var/lib/docker/overlay2/801e0bac65b8b8c791835552b5970109ae63beb41eeab730ac41875c567f195c/diff",
+                "WorkDir": "/var/lib/docker/overlay2/801e0bac65b8b8c791835552b5970109ae63beb41eeab730ac41875c567f195c/work"
             },
             "Name": "overlay2"
         },
@@ -544,7 +544,7 @@
             }
         ],
         "Config": {
-            "Hostname": "50dce77d57b9",
+            "Hostname": "631136e95eb8",
             "Domainname": "",
             "User": "1001",
             "AttachStdin": false,
@@ -603,7 +603,7 @@
                 "com.docker.compose.project.config_files": "/home/alexandr/Документы/GitHub/spark-telemetry/docker-compose.yml",
                 "com.docker.compose.project.working_dir": "/home/alexandr/Документы/GitHub/spark-telemetry",
                 "com.docker.compose.service": "spark-worker",
-                "com.docker.compose.version": "5.5.1",
+                "com.docker.compose.version": "5.6.0",
                 "com.vmware.cp.artifact.flavor": "sha256:c50c90cfd9d12b445b011e6ad529f1ad3daea45c26d20b00732fae3cd71f6a83",
                 "org.opencontainers.image.base.name": "docker.io/bitnami/minideb:bookworm",
                 "org.opencontainers.image.created": "2024-07-25T08:04:04Z",
@@ -618,8 +618,8 @@
             }
         },
         "NetworkSettings": {
-            "SandboxID": "e120d8912ddfdf3d02c854adfa6d65a2b4791362518257bd82d00fd75b2f5921",
-            "SandboxKey": "/var/run/docker/netns/e120d8912ddf",
+            "SandboxID": "a44da9e9244f3460a0be045adcc727e0a93672c842efead016bb2f94e7dc18f0",
+            "SandboxKey": "/var/run/docker/netns/a44da9e9244f",
             "Ports": {},
             "Networks": {
                 "spark-telemetry_default": {
@@ -631,11 +631,11 @@
                     ],
                     "DriverOpts": null,
                     "GwPriority": 0,
-                    "NetworkID": "265d2ef43afb469772b9bdd1063ea4ded2315841132bb4953e966b8a38756ce0",
-                    "EndpointID": "f521ffe71b09877295415015fbf52ba71309862d07f139a059bc5c540e46e551",
-                    "Gateway": "172.19.0.1",
-                    "IPAddress": "172.19.0.4",
-                    "MacAddress": "9e:d5:ac:32:bc:ac",
+                    "NetworkID": "088a8e5918d2d184b8101c529375d2c6b2b42a698aa11018bd7427b6009197d5",
+                    "EndpointID": "194ba800c8b628bb35a5f11f3e45b727af621431ecc6ece1513d95cba8e56df5",
+                    "Gateway": "172.20.0.1",
+                    "IPAddress": "172.20.0.3",
+                    "MacAddress": "62:9a:58:79:ef:66",
                     "IPPrefixLen": 16,
                     "IPv6Gateway": "",
                     "GlobalIPv6Address": "",
@@ -643,15 +643,15 @@
                     "DNSNames": [
                         "spark-telemetry-spark-worker-1",
                         "spark-worker",
-                        "50dce77d57b9"
+                        "631136e95eb8"
                     ]
                 }
             }
         }
     },
     {
-        "Id": "534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101",
-        "Created": "2026-10-01T15:44:15.833675091Z",
+        "Id": "103f1b2c72741f52dd84993849a7074bfa12edaef542c1f05699a73824e4cb41",
+        "Created": "2026-10-23T12:16:46.309109529Z",
         "Path": "/opt/bitnami/scripts/spark/entrypoint.sh",
         "Args": [
             "/opt/bitnami/scripts/spark/run.sh"
@@ -663,42 +663,42 @@
             "Restarting": false,
             "OOMKilled": false,
             "Dead": false,
-            "Pid": 121545,
+            "Pid": 10744,
             "ExitCode": 0,
             "Error": "",
-            "StartedAt": "2026-10-01T15:44:21.647762787Z",
+            "StartedAt": "2026-10-23T12:16:52.638119906Z",
             "FinishedAt": "0001-01-01T00:00:00Z",
             "Health": {
                 "Status": "healthy",
                 "FailingStreak": 0,
                 "Log": [
                     {
-                        "Start": "2026-10-01T20:52:39.454427015+05:00",
-                        "End": "2026-10-01T20:52:39.685718503+05:00",
+                        "Start": "2026-10-23T17:19:26.902177609+05:00",
+                        "End": "2026-10-23T17:19:27.002652262+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:44.687343331+05:00",
-                        "End": "2026-10-01T20:52:44.904467611+05:00",
+                        "Start": "2026-10-23T17:19:32.005399385+05:00",
+                        "End": "2026-10-23T17:19:32.507662773+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:49.905560675+05:00",
-                        "End": "2026-10-01T20:52:50.079338421+05:00",
+                        "Start": "2026-10-23T17:19:37.5088757+05:00",
+                        "End": "2026-10-23T17:19:37.734839642+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:52:55.080654455+05:00",
-                        "End": "2026-10-01T20:52:55.1338011+05:00",
+                        "Start": "2026-10-23T17:19:42.735868218+05:00",
+                        "End": "2026-10-23T17:19:42.894022307+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     },
                     {
-                        "Start": "2026-10-01T20:53:00.135364553+05:00",
-                        "End": "2026-10-01T20:53:00.206258994+05:00",
+                        "Start": "2026-10-23T17:19:47.896187553+05:00",
+                        "End": "2026-10-23T17:19:48.03701582+05:00",
                         "ExitCode": 0,
                         "Output": ""
                     }
@@ -706,10 +706,10 @@
             }
         },
         "Image": "sha256:0152e43d5e08114a140f4d0fa420ff429f04be8d47ce76ab2a83a9bab2282baa",
-        "ResolvConfPath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/resolv.conf",
-        "HostnamePath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/hostname",
-        "HostsPath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/hosts",
-        "LogPath": "/var/lib/docker/containers/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101/534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101-json.log",
+        "ResolvConfPath": "/var/lib/docker/containers/103f1b2c72741f52dd84993849a7074bfa12edaef542c1f05699a73824e4cb41/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/103f1b2c72741f52dd84993849a7074bfa12edaef542c1f05699a73824e4cb41/hostname",
+        "HostsPath": "/var/lib/docker/containers/103f1b2c72741f52dd84993849a7074bfa12edaef542c1f05699a73824e4cb41/hosts",
+        "LogPath": "/var/lib/docker/containers/103f1b2c72741f52dd84993849a7074bfa12edaef542c1f05699a73824e4cb41/103f1b2c72741f52dd84993849a7074bfa12edaef542c1f05699a73824e4cb41-json.log",
         "Name": "/spark-telemetry-spark-worker-2",
         "RestartCount": 0,
         "Driver": "overlay2",
@@ -817,11 +817,11 @@
         },
         "GraphDriver": {
             "Data": {
-                "ID": "534a8359803d0c68c6c17dace8b83ed21e8f757a84049e19ef75f23a1db69101",
-                "LowerDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
-                "MergedDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269/merged",
-                "UpperDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269/diff",
-                "WorkDir": "/var/lib/docker/overlay2/b97092fdcd3d21394b4223e71e9fff99d58f5c3df76771e8ddbe3047bf14d269/work"
+                "ID": "103f1b2c72741f52dd84993849a7074bfa12edaef542c1f05699a73824e4cb41",
+                "LowerDir": "/var/lib/docker/overlay2/a3b5de04633820759ee2e764a2b7a359b3bcb6fc3bc267aabf7db9520255ec55-init/diff:/var/lib/docker/overlay2/0ad3f42ec9b93207f29d2007f556ba8cbc33bd3bf41cd8781b5648f78c1a6d5e/diff",
+                "MergedDir": "/var/lib/docker/overlay2/a3b5de04633820759ee2e764a2b7a359b3bcb6fc3bc267aabf7db9520255ec55/merged",
+                "UpperDir": "/var/lib/docker/overlay2/a3b5de04633820759ee2e764a2b7a359b3bcb6fc3bc267aabf7db9520255ec55/diff",
+                "WorkDir": "/var/lib/docker/overlay2/a3b5de04633820759ee2e764a2b7a359b3bcb6fc3bc267aabf7db9520255ec55/work"
             },
             "Name": "overlay2"
         },
@@ -852,7 +852,7 @@
             }
         ],
         "Config": {
-            "Hostname": "534a8359803d",
+            "Hostname": "103f1b2c7274",
             "Domainname": "",
             "User": "1001",
             "AttachStdin": false,
@@ -862,10 +862,10 @@
             "OpenStdin": false,
             "StdinOnce": false,
             "Env": [
-                "SPARK_MASTER_URL=spark://spark-master:7077",
-                "SPARK_WORKER_CORES=2",
                 "SPARK_WORKER_MEMORY=2G",
                 "SPARK_MODE=worker",
+                "SPARK_MASTER_URL=spark://spark-master:7077",
+                "SPARK_WORKER_CORES=2",
                 "PATH=/opt/bitnami/python/bin:/opt/bitnami/java/bin:/opt/bitnami/spark/bin:/opt/bitnami/spark/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
                 "HOME=/",
                 "OS_ARCH=amd64",
@@ -911,7 +911,7 @@
                 "com.docker.compose.project.config_files": "/home/alexandr/Документы/GitHub/spark-telemetry/docker-compose.yml",
                 "com.docker.compose.project.working_dir": "/home/alexandr/Документы/GitHub/spark-telemetry",
                 "com.docker.compose.service": "spark-worker",
-                "com.docker.compose.version": "5.5.1",
+                "com.docker.compose.version": "5.6.0",
                 "com.vmware.cp.artifact.flavor": "sha256:c50c90cfd9d12b445b011e6ad529f1ad3daea45c26d20b00732fae3cd71f6a83",
                 "org.opencontainers.image.base.name": "docker.io/bitnami/minideb:bookworm",
                 "org.opencontainers.image.created": "2024-07-25T08:04:04Z",
@@ -926,8 +926,8 @@
             }
         },
         "NetworkSettings": {
-            "SandboxID": "d8af7beaa506e673d3ff6cfaf210a895168e000dac4dc3b9f1b2dc78e6ef563c",
-            "SandboxKey": "/var/run/docker/netns/d8af7beaa506",
+            "SandboxID": "444c234c887413a55ada51b26b1c3715d42f105154798bbe33848d03cf10c077",
+            "SandboxKey": "/var/run/docker/netns/444c234c8874",
             "Ports": {},
             "Networks": {
                 "spark-telemetry_default": {
@@ -939,11 +939,11 @@
                     ],
                     "DriverOpts": null,
                     "GwPriority": 0,
-                    "NetworkID": "265d2ef43afb469772b9bdd1063ea4ded2315841132bb4953e966b8a38756ce0",
-                    "EndpointID": "86b9ad8cec7463c143a87c3ebf72a96700c2730af60e616235588a4ef1c53c1e",
-                    "Gateway": "172.19.0.1",
-                    "IPAddress": "172.19.0.3",
-                    "MacAddress": "66:a2:2e:15:e3:9f",
+                    "NetworkID": "088a8e5918d2d184b8101c529375d2c6b2b42a698aa11018bd7427b6009197d5",
+                    "EndpointID": "2bad61693f6923f077ddaabe26b076c0d80afda8406e0c83b1c1189ee4ff800b",
+                    "Gateway": "172.20.0.1",
+                    "IPAddress": "172.20.0.4",
+                    "MacAddress": "ae:5c:a9:64:34:f6",
                     "IPPrefixLen": 16,
                     "IPv6Gateway": "",
                     "GlobalIPv6Address": "",
@@ -951,7 +951,7 @@
                     "DNSNames": [
                         "spark-telemetry-spark-worker-2",
                         "spark-worker",
-                        "534a8359803d"
+                        "103f1b2c7274"
                     ]
                 }
             }

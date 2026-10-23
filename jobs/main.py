@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
 """Точка входа джоба обработки телеметрии.
 
-Запускается один и тот же файл в двух режимах — это и есть основа сравнения
-в отчёте:
+Запускается один и тот же файл в двух режимах:
 
     # кластер
     spark-submit --master spark://spark-master:7077 jobs/main.py \
-        --out /opt/bitnami/spark/out/cluster --label cluster
+        --out /opt/bitnami/spark/out/cluster --label cluster --explain
 
     # локально
     spark-submit --master 'local[*]' jobs/main.py \
-        --out /opt/bitnami/spark/out/local --label local
+        --out /opt/bitnami/spark/out/local --label local --explain
 """
 
 from __future__ import annotations
@@ -58,8 +57,13 @@ def main(argv: list[str] | None = None) -> int:
         clean, clean_stats = step_clean(raw, explain=args.explain)
         aggregation = step_aggregate(clean, explain=args.explain)
         saved = step_save(aggregation, args.out)
-        total_seconds = time.perf_counter() - started
 
+        # Освобождаем кешированные DataFrame после сохранения
+        aggregation["stats"].unpersist()
+        aggregation["hourly"].unpersist()
+        clean.unpersist()
+
+        total_seconds = time.perf_counter() - started
         removed = quality["total_rows"] - clean_stats["clean_rows"]
 
         summary = {
@@ -98,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
             f"  отброшено аномалий       {removed:,} "
             f"({summary['totals']['removed_percent']} %)"
         )
-        print(f"  строк в результате        {len(aggregation['stats_rows'])}")
+        print(f"  строк в результате       {len(aggregation['stats_rows'])}")
         print(f"  суммарное время джоба    {total_seconds:.2f} с")
         print(f"  каталог результата       {args.out}")
 

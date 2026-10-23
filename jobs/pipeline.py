@@ -2,9 +2,8 @@
 """Конвейер обработки телеметрии на PySpark.
 
 Модуль содержит всю логику задачи и не зависит от способа запуска: его можно
-вызвать как из кластера (`spark-submit --master spark://spark-master:7077`),
-так и в локальном режиме (`--master local[*]`). Это нужно, чтобы честно
-сравнить два режима работы на одном и том же коде.
+вызвать как в кластере (`spark-submit --master spark://spark-master:7077`),
+так и в локальном режиме (`--master local[*]`).
 """
 
 from __future__ import annotations
@@ -30,8 +29,6 @@ from pyspark.sql.types import (
 HR_MIN = 50
 HR_MAX = 220
 
-# Порт Web UI мастера: spark-defaults не переопределяет его, поэтому берём
-# из окружения с запасным значением по умолчанию.
 MASTER_WEBUI_PORT = int(os.environ.get("SPARK_MASTER_WEBUI_PORT", "8080"))
 
 TELEMETRY_SCHEMA = StructType(
@@ -80,14 +77,11 @@ def build_session(app_name: str) -> SparkSession:
 def wait_for_executors(
     spark: SparkSession, expected: int, timeout: int = 30
 ) -> int:
-    """Ждёт, пока мастер выдаст все ожидаемые исполнители.
+    """Ждёт, пока мастер зарегистрирует исполнители на все ожидаемые ядра.
 
-    Зачем это нужно. `defaultParallelism` в standalone берётся из
-    `max(счётчик_ядер, 2)` (CoarseGrainedSchedulerBackend.defaultParallelism),
-    а счётчик ядер наполняется по мере регистрации исполнителей. Сразу после
-    создания сессии он ещё равен нулю, и Spark возвращает пол 2 — даже при
-    двух узлах по 2 ядра. Поэтому значение снимается после ожидания
-    регистрации, иначе в отчёт попадает 2 вместо реального числа ядер.
+    `defaultParallelism` в standalone вычисляется как `max(totalCoreCount, 2)`.
+    Сразу после старта сессии счётчик ядер ещё равен 0, и Spark возвращает 2.
+    Ожидание гарантирует, что задачи и отчёт стартуют при полной готовности узлов.
     """
     if expected <= 0:
         return 0
@@ -96,40 +90,30 @@ def wait_for_executors(
     deadline = time.monotonic() + timeout
     granted = 0
     while time.monotonic() < deadline:
-        # defaultParallelism == 2 означает, что счётчик ядер всё ещё пуст
-        # и мастер не выдал ни одного исполнителя.
         granted = int(context.defaultParallelism)
         if granted >= expected:
             return granted
-        time.sleep(1)
+        time.sleep(0.5)
     return granted
 
 
-def fetch_json(url: str, timeout: int = 15) -> Any:
+def fetch_json(url: str, timeout: int = 10) -> Any:
     with urllib.request.urlopen(url, timeout=timeout) as response:
         return json.load(response)
 
 
 def master_webui_host(master_url: str) -> str | None:
-    """Из spark://host:7077 достаёт имя узла мастера."""
     if not master_url.startswith("spark://"):
         return None
     return master_url[len("spark://"):].split(":")[0]
 
 
 def executors_report(spark: SparkSession) -> dict[str, Any]:
-    """Состояние вычислительных узлов и исполнителей.
-
-    В кластерном режире берём его из REST API мастера (`/json/`) и каждого
-    воркера. Через py4j до списка исполнителей в Spark 3.5 не добраться:
-    `getExecutorIds()` возвращает Scala Seq, который не преобразуется
-    в Python-объект, а метода `toArray()` у него нет.
-    """
+    """Состояние вычислительных узлов по данным REST API мастера."""
     context = spark.sparkContext
     host = master_webui_host(context.master)
 
     if host is None:
-        # Локальный режим: вычислительных узлов нет, всё внутри драйвера.
         return {
             "source": "local",
             "master_web_ui": None,
@@ -141,7 +125,6 @@ def executors_report(spark: SparkSession) -> dict[str, Any]:
                     "cores": int(context.defaultParallelism),
                     "memory_mb": None,
                     "app_id": context.applicationId,
-                    "running_tasks": 0,
                 }
             ],
         }
@@ -149,7 +132,7 @@ def executors_report(spark: SparkSession) -> dict[str, Any]:
     master_url = f"http://{host}:{MASTER_WEBUI_PORT}/json/"
     try:
         master = fetch_json(master_url)
-    except Exception as error:  # noqa: BLE001 - отчёт не должен ронять задачу
+    except Exception as error:  # noqa: BLE001
         return {
             "source": "error",
             "master_web_ui": master_url,
@@ -172,63 +155,28 @@ def executors_report(spark: SparkSession) -> dict[str, Any]:
         for item in master.get("workers", [])
     ]
 
-    # Исполнителей показывает Web UI самого узла: в мастере в списке workers их нет.
-    executors: list[dict[str, Any]] = []
-    for worker in workers:
-        web_ui = worker.get("web_ui")
-        if not web_ui:
-            continue
-        try:
-            worker_state = fetch_json(f"{web_ui}/json/")
-        except Exception:  # noqa: BLE001
-            continue
-        for item in worker_state.get("executors", []):
-            app_desc = item.get("appdesc") or {}
-            # В standalone поле appdesc.cores приходит нулём (дефект формата
-            # ответа узла в Spark 3.5), поэтому реальное число ядер
-            # исполнителя берём из spark.executor.cores.
-            cores = int(app_desc.get("cores") or 0) or int(
-                spark.conf.get("spark.executor.cores", "1")
-            )
-            executors.append(
-                {
-                    "id": f"{worker['id']}/{item.get('id')}",
-                    "host": worker["host"],
-                    "cores": cores,
-                    "memory_mb": int(item.get("memory") or 0),
-                    "app_id": item.get("appid"),
-                    "app_name": app_desc.get("name"),
-                    "running_tasks": 0,
-                }
-            )
-
     return {
         "source": "master-rest-api",
         "master_web_ui": master_url,
-        "master_url_field": master.get("url"),
         "master_status": master.get("status"),
         "alive_workers": master.get("aliveworkers"),
         "total_cores": master.get("cores"),
         "used_cores": master.get("coresused"),
         "total_memory_mb": master.get("memory"),
         "workers": workers,
-        "executors": executors,
     }
 
 
 def cluster_report(spark: SparkSession) -> dict[str, Any]:
     context = spark.sparkContext
 
-    # Ждём выдачу исполнителей, иначе defaultParallelism вернёт пол 2.
-    # Сколько ожидаем: в кластере — сумма ядер всех узлов из REST API мастера,
-    # локально — число ядер, доступное драйверу.
     expected_cores = 0
     host = master_webui_host(context.master)
     if host is not None:
         try:
             master_state = fetch_json(f"http://{host}:{MASTER_WEBUI_PORT}/json/")
             expected_cores = int(master_state.get("cores") or 0)
-        except Exception:  # noqa: BLE001 - отчёт не должен ронять задачу
+        except Exception:  # noqa: BLE001
             expected_cores = 0
     else:
         expected_cores = int(context.defaultParallelism)
@@ -273,14 +221,7 @@ def cluster_report(spark: SparkSession) -> dict[str, Any]:
                 f"хост={worker['host']} ядер={worker['cores']} "
                 f"память={worker['memory_mb']} МБ"
             )
-        if not cluster["executors"]:
-            print("    исполнителей пока нет (запросили до старта задач)")
-    for executor in cluster["executors"]:
-        print(
-            f"    исполнитель {executor['id']:<50} ядер={executor['cores']} "
-            f"память={executor['memory_mb']} МБ приложение={executor.get('app_name')}"
-        )
-    if cluster.get("error"):
+    elif cluster.get("error"):
         print(f"    ошибка опроса: {cluster['error']}")
     return report
 
@@ -322,69 +263,62 @@ def step_read(spark: SparkSession, path: str) -> tuple[DataFrame, dict[str, Any]
 
 
 # --------------------------------------------------------------------------- #
-# Этап 3. Оценка качества
+# Этап 3. Оценка качества (за один проход по данным)
 # --------------------------------------------------------------------------- #
-def classify_heart_rate(frame: DataFrame) -> DataFrame:
-    return frame.withColumn(
-        "hr_status",
-        F.when(F.col("heart_rate").isNull(), F.lit("null"))
-        .when(F.col("heart_rate") < HR_MIN, F.lit("below_min"))
-        .when(F.col("heart_rate") > HR_MAX, F.lit("above_max"))
-        .otherwise(F.lit("ok")),
-    )
-
-
 def step_quality(raw: DataFrame) -> dict[str, Any]:
     section("ШАГ 3. ОЦЕНКА КАЧЕСТВА ДАННЫХ")
 
-    classified = classify_heart_rate(raw)
-    status_rows = (
-        classified.groupBy("hr_status")
-        .count()
-        .orderBy("hr_status")
-        .collect()
-    )
-    by_status = {row["hr_status"]: int(row["count"]) for row in status_rows}
-    total = sum(by_status.values())
+    started = time.perf_counter()
+    hr = F.col("heart_rate")
+    metrics = raw.select(
+        F.count("*").alias("total"),
+        F.sum(F.when(hr.isNull(), 1).otherwise(0)).alias("null"),
+        F.sum(F.when(hr < HR_MIN, 1).otherwise(0)).alias("below_min"),
+        F.sum(F.when(hr > HR_MAX, 1).otherwise(0)).alias("above_max"),
+        F.sum(F.when((hr >= HR_MIN) & (hr <= HR_MAX), 1).otherwise(0)).alias("ok"),
+        F.sum(F.when(F.col("speed_kmh").isNull(), 1).otherwise(0)).alias("empty_speed"),
+        F.sum(F.when(F.col("gps_accuracy_m").isNull(), 1).otherwise(0)).alias("empty_gps"),
+        F.countDistinct("timestamp").alias("distinct_ts"),
+    ).first()
+    quality_seconds = time.perf_counter() - started
+
+    total = int(metrics["total"] or 0)
+    by_status = {
+        "ok": int(metrics["ok"] or 0),
+        "below_min": int(metrics["below_min"] or 0),
+        "above_max": int(metrics["above_max"] or 0),
+        "null": int(metrics["null"] or 0),
+    }
+    empty_speed = int(metrics["empty_speed"] or 0)
+    empty_gps = int(metrics["empty_gps"] or 0)
+    distinct_ts = int(metrics["distinct_ts"] or 0)
 
     print("  распределение показаний пульсометра:")
     for status in ("ok", "below_min", "above_max", "null"):
-        count = by_status.get(status, 0)
+        count = by_status[status]
         share = count / total * 100 if total else 0.0
         print(f"    {HR_STATUS_LABELS[status]:<22} {count:>10,}  ({share:5.2f} %)")
     print(f"    {'ИТОГО':<22} {total:>10,}")
 
-    started = time.perf_counter()
-    empty_speed = raw.filter(F.col("speed_kmh").isNull()).count()
-    empty_gps = raw.filter(F.col("gps_accuracy_m").isNull()).count()
-    missing_seconds = (
-        raw.select(F.count("*").alias("n"), F.countDistinct("timestamp").alias("t"))
-        .first()
-    )
-    quality_seconds = time.perf_counter() - started
-
     print()
     print("  пропуски в остальных колонках:")
-    print(f"    speed_kmh = NULL         {empty_speed:>10,}")
-    print(f"    gps_accuracy_m = NULL    {empty_gps:>10,}")
-    print(
-        f"    уникальных отметок времени {int(missing_seconds['t']):>9,} "
-        f"из {int(missing_seconds['n']):,} строк"
-    )
-    print(f"  время проверки             {quality_seconds:.2f} с")
+    print(f"    speed_kmh = NULL           {empty_speed:>10,}")
+    print(f"    gps_accuracy_m = NULL      {empty_gps:>10,}")
+    print(f"    уникальных отметок времени {distinct_ts:>10,} из {total:,} строк")
+    print(f"  время проверки               {quality_seconds:.2f} с")
 
     return {
         "total_rows": total,
         "heart_rate_status": by_status,
         "empty_speed_kmh": empty_speed,
         "empty_gps_accuracy_m": empty_gps,
-        "distinct_timestamps": int(missing_seconds["t"]),
+        "distinct_timestamps": distinct_ts,
         "quality_seconds": round(quality_seconds, 3),
     }
 
 
 # --------------------------------------------------------------------------- #
-# Этап 4. Очистка
+# Этап 4. Очистка (материализация кеша и статистика за один action)
 # --------------------------------------------------------------------------- #
 def step_clean(raw: DataFrame, explain: bool) -> tuple[DataFrame, dict[str, Any]]:
     section("ШАГ 4. ОЧИСТКА ДАННЫХ")
@@ -393,20 +327,20 @@ def step_clean(raw: DataFrame, explain: bool) -> tuple[DataFrame, dict[str, Any]
     clean = (
         raw.filter(F.col("heart_rate").isNotNull())
         .filter((F.col("heart_rate") >= HR_MIN) & (F.col("heart_rate") <= HR_MAX))
-        .drop("hr_status")
         .persist()
     )
-    clean_count = clean.count()
+    stats_row = clean.agg(
+        F.count("*").alias("cnt"),
+        F.min("heart_rate").alias("lo"),
+        F.max("heart_rate").alias("hi"),
+        F.avg("heart_rate").alias("avg_hr"),
+    ).first()
     clean_seconds = time.perf_counter() - started
 
-    removed = None
-    if clean_count:
-        min_hr, max_hr = clean.agg(
-            F.min("heart_rate").alias("lo"), F.max("heart_rate").alias("hi")
-        ).first()
-        avg_hr = clean.agg(F.avg("heart_rate")).first()[0]
-    else:  # pragma: no cover - защитная ветка, на тестовых данных не срабатывает
-        min_hr = max_hr = avg_hr = None
+    clean_count = int(stats_row["cnt"] or 0)
+    min_hr = stats_row["lo"]
+    max_hr = stats_row["hi"]
+    avg_hr = stats_row["avg_hr"]
 
     print(f"  правило                     heart_rate BETWEEN {HR_MIN} AND {HR_MAX}")
     print(f"  осталось строк              {clean_count:,}")
@@ -488,7 +422,7 @@ def step_aggregate(clean: DataFrame, explain: bool) -> dict[str, Any]:
     print("  почасовой профиль нагрузки (первые 12 строк):")
     hourly.show(12, truncate=False)
     print(f"  строк в почасовом профиле: {hourly_count}")
-    print(f"  время агрегации           : {aggregate_seconds:.2f} с")
+    print(f"  время агрегации          : {aggregate_seconds:.2f} с")
     print(f"  время почасовой сводки   : {hourly_seconds:.2f} с")
 
     return {
@@ -505,15 +439,9 @@ def step_aggregate(clean: DataFrame, explain: bool) -> dict[str, Any]:
 # Этап 6. Сохранение результатов
 # --------------------------------------------------------------------------- #
 def open_for_host_user(path: str) -> None:
-    """Открывает каталог и всё его содержимое для пользователя хоста.
-
-    Джоб пишет результаты от uid 1001 (пользователь spark в контейнере), а
-    каталоги при этом создаются с правами 755. Владелец на хосте — обычный
-    пользователь без прав root, поэтому без снятия битов на каталоги он не
-    сможет ни прочитать результаты, ни удалить их при следующем прогоне.
-    """
-    for root, directories, files in os.walk(path):
-        for name in directories + files:
+    """Открывает каталог и его содержимое (права 0777) для пользователя хоста."""
+    for root, directories, files_list in os.walk(path):
+        for name in directories + files_list:
             try:
                 os.chmod(os.path.join(root, name), 0o777)
             except OSError:
@@ -534,8 +462,8 @@ def step_save(result: dict[str, Any], out_dir: str) -> dict[str, Any]:
     hourly_parquet = os.path.join(out_dir, "hourly_parquet")
     stats_csv = os.path.join(out_dir, "stats_csv")
 
-    (result["stats"].write.mode("overwrite").parquet(stats_parquet))
-    (result["hourly"].write.mode("overwrite").parquet(hourly_parquet))
+    result["stats"].write.mode("overwrite").parquet(stats_parquet)
+    result["hourly"].write.mode("overwrite").parquet(hourly_parquet)
     (
         result["stats"]
         .coalesce(1)

@@ -1,68 +1,67 @@
  Container spark-master Running 
  Container spark-master Waiting 
  Container spark-master Healthy 
- Container spark-telemetry-spark-submit-run-b0be457288a3 Creating 
- Container spark-telemetry-spark-submit-run-b0be457288a3 Created 
-[38;5;6mspark [38;5;5m15:51:15.40 [0m[38;5;2mINFO [0m ==> 
-[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
-[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
-[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
-[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
-[38;5;6mspark [38;5;5m15:51:15.41 [0m[38;5;2mINFO [0m ==> 
+ Container spark-telemetry-spark-submit-run-989c50fbf912 Creating 
+ Container spark-telemetry-spark-submit-run-989c50fbf912 Created 
+[38;5;6mspark [38;5;5m12:18:43.24 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m12:18:43.25 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m12:18:43.25 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m12:18:43.26 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m12:18:43.26 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m12:18:43.26 [0m[38;5;2mINFO [0m ==> 
 
-26/10/01 15:51:18 INFO SparkContext: Running Spark version 3.5.1
-26/10/01 15:51:18 INFO SparkContext: OS info Linux, 7.2.8-1-cachyos, amd64
-26/10/01 15:51:18 INFO SparkContext: Java version 17.0.12
-26/10/01 15:51:18 INFO ResourceUtils: ==============================================================
-26/10/01 15:51:18 INFO ResourceUtils: No custom resources configured for spark.driver.
-26/10/01 15:51:18 INFO ResourceUtils: ==============================================================
-26/10/01 15:51:18 INFO SparkContext: Submitted application: SportsTelemetryAnalytics-local-attempt2
-26/10/01 15:51:18 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
-26/10/01 15:51:18 INFO ResourceProfile: Limiting resource is cpu
-26/10/01 15:51:18 INFO ResourceProfileManager: Added ResourceProfile id: 0
-26/10/01 15:51:18 INFO SecurityManager: Changing view acls to: spark
-26/10/01 15:51:18 INFO SecurityManager: Changing modify acls to: spark
-26/10/01 15:51:18 INFO SecurityManager: Changing view acls groups to: 
-26/10/01 15:51:18 INFO SecurityManager: Changing modify acls groups to: 
-26/10/01 15:51:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
-26/10/01 15:51:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-26/10/01 15:51:19 INFO Utils: Successfully started service 'sparkDriver' on port 34727.
-26/10/01 15:51:19 INFO SparkEnv: Registering MapOutputTracker
-26/10/01 15:51:19 INFO SparkEnv: Registering BlockManagerMaster
-26/10/01 15:51:19 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
-26/10/01 15:51:19 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
-26/10/01 15:51:19 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
-26/10/01 15:51:19 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-7e3dbed4-895a-4346-8ea6-dcba69078642
-26/10/01 15:51:19 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
-26/10/01 15:51:19 INFO SparkEnv: Registering OutputCommitCoordinator
-26/10/01 15:51:19 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
-26/10/01 15:51:19 INFO Utils: Successfully started service 'SparkUI' on port 4040.
-26/10/01 15:51:19 INFO Executor: Starting executor ID driver on host eb22cfab612b
-26/10/01 15:51:19 INFO Executor: OS info Linux, 7.2.8-1-cachyos, amd64
-26/10/01 15:51:19 INFO Executor: Java version 17.0.12
-26/10/01 15:51:19 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
-26/10/01 15:51:19 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@2925515e for default.
-26/10/01 15:51:19 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44409.
-26/10/01 15:51:19 INFO NettyBlockTransferService: Server created on eb22cfab612b:44409
-26/10/01 15:51:19 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
-26/10/01 15:51:19 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, eb22cfab612b, 44409, None)
-26/10/01 15:51:19 INFO BlockManagerMasterEndpoint: Registering block manager eb22cfab612b:44409 with 1048.8 MiB RAM, BlockManagerId(driver, eb22cfab612b, 44409, None)
-26/10/01 15:51:19 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, eb22cfab612b, 44409, None)
-26/10/01 15:51:19 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, eb22cfab612b, 44409, None)
+26/10/23 12:18:49 INFO SparkContext: Running Spark version 3.5.1
+26/10/23 12:18:49 INFO SparkContext: OS info Linux, 7.2.11-1-cachyos-eevdf-lto, amd64
+26/10/23 12:18:49 INFO SparkContext: Java version 17.0.12
+26/10/23 12:18:49 INFO ResourceUtils: ==============================================================
+26/10/23 12:18:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/23 12:18:49 INFO ResourceUtils: ==============================================================
+26/10/23 12:18:49 INFO SparkContext: Submitted application: SportsTelemetryAnalytics-local
+26/10/23 12:18:49 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/23 12:18:49 INFO ResourceProfile: Limiting resource is cpu
+26/10/23 12:18:49 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/23 12:18:49 INFO SecurityManager: Changing view acls to: spark
+26/10/23 12:18:49 INFO SecurityManager: Changing modify acls to: spark
+26/10/23 12:18:49 INFO SecurityManager: Changing view acls groups to: 
+26/10/23 12:18:49 INFO SecurityManager: Changing modify acls groups to: 
+26/10/23 12:18:49 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/23 12:18:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/23 12:18:50 INFO Utils: Successfully started service 'sparkDriver' on port 40121.
+26/10/23 12:18:50 INFO SparkEnv: Registering MapOutputTracker
+26/10/23 12:18:50 INFO SparkEnv: Registering BlockManagerMaster
+26/10/23 12:18:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/23 12:18:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/23 12:18:50 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/23 12:18:50 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-fc5a0383-7952-4c3a-8ba9-c7a29611fe55
+26/10/23 12:18:50 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/10/23 12:18:50 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/23 12:18:50 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/23 12:18:51 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/23 12:18:51 INFO Executor: Starting executor ID driver on host 7f56bf11a0bf
+26/10/23 12:18:51 INFO Executor: OS info Linux, 7.2.11-1-cachyos-eevdf-lto, amd64
+26/10/23 12:18:51 INFO Executor: Java version 17.0.12
+26/10/23 12:18:51 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/10/23 12:18:51 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@32a04504 for default.
+26/10/23 12:18:51 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40307.
+26/10/23 12:18:51 INFO NettyBlockTransferService: Server created on 7f56bf11a0bf:40307
+26/10/23 12:18:51 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/23 12:18:51 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 7f56bf11a0bf, 40307, None)
+26/10/23 12:18:51 INFO BlockManagerMasterEndpoint: Registering block manager 7f56bf11a0bf:40307 with 1048.8 MiB RAM, BlockManagerId(driver, 7f56bf11a0bf, 40307, None)
+26/10/23 12:18:51 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 7f56bf11a0bf, 40307, None)
+26/10/23 12:18:51 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 7f56bf11a0bf, 40307, None)
 
 ==============================================================================
 ШАГ 1. ИНИЦИАЛИЗАЦИЯ SESSION И СВЕДЕНИЯ О КЛАСТЕРЕ
 ==============================================================================
   версия Spark            : 3.5.1
   адрес master            : local[*]
-  имя приложения          : SportsTelemetryAnalytics-local-attempt2
-  applicationId           : local-1790869879619
-  Web UI драйвера         : http://eb22cfab612b:4040
+  имя приложения          : SportsTelemetryAnalytics-local
+  applicationId           : local-1792757931143
+  Web UI драйвера         : http://7f56bf11a0bf:4040
   defaultParallelism      : 8
   shuffle-партиций        : 16
   adaptive query exec     : true
   состояние кластера (источник: local):
-    исполнитель driver                                             ядер=8 память=None МБ приложение=None
 
 ==============================================================================
 ШАГ 2. ЧТЕНИЕ ДАННЫХ
@@ -70,7 +69,7 @@
   источник                : /opt/bitnami/spark/data/telemetry.csv
   режим чтения            : PERMISSIVE (явная StructType-схема)
   прочитано строк         : 5,000,000
-  время чтения            : 4.68 с
+  время чтения            : 8.00 с
 
   схема данных:
 root
@@ -107,22 +106,181 @@ only showing top 5 rows
     ИТОГО                   5,000,000
 
   пропуски в остальных колонках:
-    speed_kmh = NULL             14,996
-    gps_accuracy_m = NULL        10,060
-    уникальных отметок времени 5,000,000 из 5,000,000 строк
-  время проверки             12.76 с
+    speed_kmh = NULL               14,996
+    gps_accuracy_m = NULL          10,060
+    уникальных отметок времени  5,000,000 из 5,000,000 строк
+  время проверки               14.00 с
 
 ==============================================================================
 ШАГ 4. ОЧИСТКА ДАННЫХ
 ==============================================================================
   правило                     heart_rate BETWEEN 50 AND 220
   осталось строк              4,749,535
-  время очистки               10.71 с
+  время очистки               14.66 с
   пульс после очистки         мин=80, среднее=136.2, макс=192
+
+  физический план выполнения (df.explain):
+== Physical Plan ==
+AdaptiveSparkPlan (5)
++- InMemoryTableScan (1)
+      +- InMemoryRelation (2)
+            +- * Filter (4)
+               +- Scan csv  (3)
+
+
+(1) InMemoryTableScan
+Output [7]: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Arguments: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+
+(2) InMemoryRelation
+Arguments: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6], CachedRDDBuilder(org.apache.spark.sql.execution.columnar.DefaultCachedBatchSerializer@484ebe6b,StorageLevel(disk, memory, deserialized, 1 replicas),*(1) Filter ((isnotnull(heart_rate#3) AND (heart_rate#3 >= 50)) AND (heart_rate#3 <= 220))
++- FileScan csv [timestamp#0,device_id#1,activity_type#2,heart_rate#3,speed_kmh#4,elevation_m#5,gps_accuracy_m#6] Batched: false, DataFilters: [isnotnull(heart_rate#3), (heart_rate#3 >= 50), (heart_rate#3 <= 220)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/opt/bitnami/spark/data/telemetry.csv], PartitionFilters: [], PushedFilters: [IsNotNull(heart_rate), GreaterThanOrEqual(heart_rate,50), LessThanOrEqual(heart_rate,220)], ReadSchema: struct<timestamp:timestamp,device_id:string,activity_type:string,heart_rate:int,speed_kmh:double,...
+,None)
+
+(3) Scan csv 
+Output [7]: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Batched: false
+Location: InMemoryFileIndex [file:/opt/bitnami/spark/data/telemetry.csv]
+PushedFilters: [IsNotNull(heart_rate), GreaterThanOrEqual(heart_rate,50), LessThanOrEqual(heart_rate,220)]
+ReadSchema: struct<timestamp:timestamp,device_id:string,activity_type:string,heart_rate:int,speed_kmh:double,elevation_m:double,gps_accuracy_m:double>
+
+(4) Filter [codegen id : 1]
+Input [7]: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Condition : ((isnotnull(heart_rate#3) AND (heart_rate#3 >= 50)) AND (heart_rate#3 <= 220))
+
+(5) AdaptiveSparkPlan
+Output [7]: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Arguments: isFinalPlan=false
+
+
 
 ==============================================================================
 ШАГ 5. АГРЕГАЦИЯ ПО ТИПУ АКТИВНОСТИ И УСТРОЙСТВУ
 ==============================================================================
+  физический план выполнения:
+== Physical Plan ==
+AdaptiveSparkPlan (14)
++- == Final Plan ==
+   TableCacheQueryStage (13), Statistics(sizeInBytes=990.0 B, rowCount=9)
+   +- InMemoryTableScan (1)
+         +- InMemoryRelation (2)
+               +- AdaptiveSparkPlan (12)
+                  +- Sort (11)
+                     +- Exchange (10)
+                        +- ObjectHashAggregate (9)
+                           +- Exchange (8)
+                              +- ObjectHashAggregate (7)
+                                 +- InMemoryTableScan (3)
+                                       +- InMemoryRelation (4)
+                                             +- * Filter (6)
+                                                +- Scan csv  (5)
++- == Initial Plan ==
+   InMemoryTableScan (1)
+      +- InMemoryRelation (2)
+            +- AdaptiveSparkPlan (12)
+               +- Sort (11)
+                  +- Exchange (10)
+                     +- ObjectHashAggregate (9)
+                        +- Exchange (8)
+                           +- ObjectHashAggregate (7)
+                              +- InMemoryTableScan (3)
+                                    +- InMemoryRelation (4)
+                                          +- * Filter (6)
+                                             +- Scan csv  (5)
+
+
+(1) InMemoryTableScan
+Output [13]: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535]
+Arguments: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535]
+
+(2) InMemoryRelation
+Arguments: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535], CachedRDDBuilder(org.apache.spark.sql.execution.columnar.DefaultCachedBatchSerializer@484ebe6b,StorageLevel(disk, memory, deserialized, 1 replicas),AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   *(1) Sort [activity_type#2 ASC NULLS FIRST, device_id#1 ASC NULLS FIRST], true, 0
+   +- ShuffleQueryStage 2
+      +- Exchange rangepartitioning(activity_type#2 ASC NULLS FIRST, device_id#1 ASC NULLS FIRST, 16), ENSURE_REQUIREMENTS, [plan_id=275]
+         +- ObjectHashAggregate(keys=[activity_type#2, device_id#1], functions=[count(1), avg(heart_rate#3), percentile_approx(heart_rate#3, 0.5, 10000, 0, 0), stddev(cast(heart_rate#3 as double)), min(heart_rate#3), max(heart_rate#3), avg(speed_kmh#4), max(speed_kmh#4), min(elevation_m#5), max(elevation_m#5), avg(gps_accuracy_m#6)], output=[activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535])
+            +- AQEShuffleRead coalesced
+               +- ShuffleQueryStage 1
+                  +- Exchange hashpartitioning(activity_type#2, device_id#1, 16), ENSURE_REQUIREMENTS, [plan_id=233]
+                     +- ObjectHashAggregate(keys=[activity_type#2, device_id#1], functions=[partial_count(1), partial_avg(heart_rate#3), partial_percentile_approx(heart_rate#3, 0.5, 10000, 0, 0), partial_stddev(cast(heart_rate#3 as double)), partial_min(heart_rate#3), partial_max(heart_rate#3), partial_avg(speed_kmh#4), partial_max(speed_kmh#4), partial_min(elevation_m#5), partial_max(elevation_m#5), partial_avg(gps_accuracy_m#6)], output=[activity_type#2, device_id#1, count#701L, sum#702, count#703L, buf#704, n#559, avg#560, m2#561, min#705, max#706, sum#707, count#708L, max#709, min#710, max#711, sum#712, count#713L])
+                        +- TableCacheQueryStage 0
+                           +- InMemoryTableScan [device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+                                 +- InMemoryRelation [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6], StorageLevel(disk, memory, deserialized, 1 replicas)
+                                       +- *(1) Filter ((isnotnull(heart_rate#3) AND (heart_rate#3 >= 50)) AND (heart_rate#3 <= 220))
+                                          +- FileScan csv [timestamp#0,device_id#1,activity_type#2,heart_rate#3,speed_kmh#4,elevation_m#5,gps_accuracy_m#6] Batched: false, DataFilters: [isnotnull(heart_rate#3), (heart_rate#3 >= 50), (heart_rate#3 <= 220)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/opt/bitnami/spark/data/telemetry.csv], PartitionFilters: [], PushedFilters: [IsNotNull(heart_rate), GreaterThanOrEqual(heart_rate,50), LessThanOrEqual(heart_rate,220)], ReadSchema: struct<timestamp:timestamp,device_id:string,activity_type:string,heart_rate:int,speed_kmh:double,...
++- == Initial Plan ==
+   Sort [activity_type#2 ASC NULLS FIRST, device_id#1 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(activity_type#2 ASC NULLS FIRST, device_id#1 ASC NULLS FIRST, 16), ENSURE_REQUIREMENTS, [plan_id=205]
+      +- ObjectHashAggregate(keys=[activity_type#2, device_id#1], functions=[count(1), avg(heart_rate#3), percentile_approx(heart_rate#3, 0.5, 10000, 0, 0), stddev(cast(heart_rate#3 as double)), min(heart_rate#3), max(heart_rate#3), avg(speed_kmh#4), max(speed_kmh#4), min(elevation_m#5), max(elevation_m#5), avg(gps_accuracy_m#6)], output=[activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535])
+         +- Exchange hashpartitioning(activity_type#2, device_id#1, 16), ENSURE_REQUIREMENTS, [plan_id=202]
+            +- ObjectHashAggregate(keys=[activity_type#2, device_id#1], functions=[partial_count(1), partial_avg(heart_rate#3), partial_percentile_approx(heart_rate#3, 0.5, 10000, 0, 0), partial_stddev(cast(heart_rate#3 as double)), partial_min(heart_rate#3), partial_max(heart_rate#3), partial_avg(speed_kmh#4), partial_max(speed_kmh#4), partial_min(elevation_m#5), partial_max(elevation_m#5), partial_avg(gps_accuracy_m#6)], output=[activity_type#2, device_id#1, count#701L, sum#702, count#703L, buf#704, n#559, avg#560, m2#561, min#705, max#706, sum#707, count#708L, max#709, min#710, max#711, sum#712, count#713L])
+               +- InMemoryTableScan [device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+                     +- InMemoryRelation [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6], StorageLevel(disk, memory, deserialized, 1 replicas)
+                           +- *(1) Filter ((isnotnull(heart_rate#3) AND (heart_rate#3 >= 50)) AND (heart_rate#3 <= 220))
+                              +- FileScan csv [timestamp#0,device_id#1,activity_type#2,heart_rate#3,speed_kmh#4,elevation_m#5,gps_accuracy_m#6] Batched: false, DataFilters: [isnotnull(heart_rate#3), (heart_rate#3 >= 50), (heart_rate#3 <= 220)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/opt/bitnami/spark/data/telemetry.csv], PartitionFilters: [], PushedFilters: [IsNotNull(heart_rate), GreaterThanOrEqual(heart_rate,50), LessThanOrEqual(heart_rate,220)], ReadSchema: struct<timestamp:timestamp,device_id:string,activity_type:string,heart_rate:int,speed_kmh:double,...
+,None), [activity_type#2 ASC NULLS FIRST, device_id#1 ASC NULLS FIRST]
+
+(3) InMemoryTableScan
+Output [6]: [device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Arguments: [device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+
+(4) InMemoryRelation
+Arguments: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6], CachedRDDBuilder(org.apache.spark.sql.execution.columnar.DefaultCachedBatchSerializer@484ebe6b,StorageLevel(disk, memory, deserialized, 1 replicas),*(1) Filter ((isnotnull(heart_rate#3) AND (heart_rate#3 >= 50)) AND (heart_rate#3 <= 220))
++- FileScan csv [timestamp#0,device_id#1,activity_type#2,heart_rate#3,speed_kmh#4,elevation_m#5,gps_accuracy_m#6] Batched: false, DataFilters: [isnotnull(heart_rate#3), (heart_rate#3 >= 50), (heart_rate#3 <= 220)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/opt/bitnami/spark/data/telemetry.csv], PartitionFilters: [], PushedFilters: [IsNotNull(heart_rate), GreaterThanOrEqual(heart_rate,50), LessThanOrEqual(heart_rate,220)], ReadSchema: struct<timestamp:timestamp,device_id:string,activity_type:string,heart_rate:int,speed_kmh:double,...
+,None)
+
+(5) Scan csv 
+Output [7]: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Batched: false
+Location: InMemoryFileIndex [file:/opt/bitnami/spark/data/telemetry.csv]
+PushedFilters: [IsNotNull(heart_rate), GreaterThanOrEqual(heart_rate,50), LessThanOrEqual(heart_rate,220)]
+ReadSchema: struct<timestamp:timestamp,device_id:string,activity_type:string,heart_rate:int,speed_kmh:double,elevation_m:double,gps_accuracy_m:double>
+
+(6) Filter [codegen id : 1]
+Input [7]: [timestamp#0, device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Condition : ((isnotnull(heart_rate#3) AND (heart_rate#3 >= 50)) AND (heart_rate#3 <= 220))
+
+(7) ObjectHashAggregate
+Input [6]: [device_id#1, activity_type#2, heart_rate#3, speed_kmh#4, elevation_m#5, gps_accuracy_m#6]
+Keys [2]: [activity_type#2, device_id#1]
+Functions [11]: [partial_count(1), partial_avg(heart_rate#3), partial_percentile_approx(heart_rate#3, 0.5, 10000, 0, 0), partial_stddev(cast(heart_rate#3 as double)), partial_min(heart_rate#3), partial_max(heart_rate#3), partial_avg(speed_kmh#4), partial_max(speed_kmh#4), partial_min(elevation_m#5), partial_max(elevation_m#5), partial_avg(gps_accuracy_m#6)]
+Aggregate Attributes [16]: [count#688L, sum#689, count#690L, buf#691, n#554, avg#555, m2#556, min#692, max#693, sum#694, count#695L, max#696, min#697, max#698, sum#699, count#700L]
+Results [18]: [activity_type#2, device_id#1, count#701L, sum#702, count#703L, buf#704, n#559, avg#560, m2#561, min#705, max#706, sum#707, count#708L, max#709, min#710, max#711, sum#712, count#713L]
+
+(8) Exchange
+Input [18]: [activity_type#2, device_id#1, count#701L, sum#702, count#703L, buf#704, n#559, avg#560, m2#561, min#705, max#706, sum#707, count#708L, max#709, min#710, max#711, sum#712, count#713L]
+Arguments: hashpartitioning(activity_type#2, device_id#1, 16), ENSURE_REQUIREMENTS, [plan_id=216]
+
+(9) ObjectHashAggregate
+Input [18]: [activity_type#2, device_id#1, count#701L, sum#702, count#703L, buf#704, n#559, avg#560, m2#561, min#705, max#706, sum#707, count#708L, max#709, min#710, max#711, sum#712, count#713L]
+Keys [2]: [activity_type#2, device_id#1]
+Functions [11]: [count(1), avg(heart_rate#3), percentile_approx(heart_rate#3, 0.5, 10000, 0, 0), stddev(cast(heart_rate#3 as double)), min(heart_rate#3), max(heart_rate#3), avg(speed_kmh#4), max(speed_kmh#4), min(elevation_m#5), max(elevation_m#5), avg(gps_accuracy_m#6)]
+Aggregate Attributes [11]: [count(1)#516L, avg(heart_rate#3)#518, percentile_approx(heart_rate#3, 0.5, 10000, 0, 0)#536, stddev(cast(heart_rate#3 as double))#545, min(heart_rate#3)#522, max(heart_rate#3)#524, avg(speed_kmh#4)#526, max(speed_kmh#4)#528, min(elevation_m#5)#530, max(elevation_m#5)#532, avg(gps_accuracy_m#6)#534]
+Results [13]: [activity_type#2, device_id#1, count(1)#516L AS measurements#517L, round(avg(heart_rate#3)#518, 1) AS avg_heart_rate#519, percentile_approx(heart_rate#3, 0.5, 10000, 0, 0)#536 AS median_heart_rate#520, round(stddev(cast(heart_rate#3 as double))#545, 1) AS stddev_heart_rate#521, min(heart_rate#3)#522 AS min_heart_rate#523, max(heart_rate#3)#524 AS max_heart_rate#525, round(avg(speed_kmh#4)#526, 2) AS avg_speed_kmh#527, round(max(speed_kmh#4)#528, 2) AS max_speed_kmh#529, round(min(elevation_m#5)#530, 1) AS min_elevation_m#531, round(max(elevation_m#5)#532, 1) AS max_elevation_m#533, round(avg(gps_accuracy_m#6)#534, 2) AS avg_gps_accuracy_m#535]
+
+(10) Exchange
+Input [13]: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535]
+Arguments: rangepartitioning(activity_type#2 ASC NULLS FIRST, device_id#1 ASC NULLS FIRST, 16), ENSURE_REQUIREMENTS, [plan_id=219]
+
+(11) Sort
+Input [13]: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535]
+Arguments: [activity_type#2 ASC NULLS FIRST, device_id#1 ASC NULLS FIRST], true, 0
+
+(12) AdaptiveSparkPlan
+Output [13]: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535]
+Arguments: isFinalPlan=false
+
+(13) TableCacheQueryStage
+Output [13]: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535]
+Arguments: 0
+
+(14) AdaptiveSparkPlan
+Output [13]: [activity_type#2, device_id#1, measurements#517L, avg_heart_rate#519, median_heart_rate#520, stddev_heart_rate#521, min_heart_rate#523, max_heart_rate#525, avg_speed_kmh#527, max_speed_kmh#529, min_elevation_m#531, max_elevation_m#533, avg_gps_accuracy_m#535]
+Arguments: isFinalPlan=true
+
+
+
 +-------------+-----------------+------------+--------------+-----------------+-----------------+--------------+--------------+-------------+-------------+---------------+---------------+------------------+
 |activity_type|device_id        |measurements|avg_heart_rate|median_heart_rate|stddev_heart_rate|min_heart_rate|max_heart_rate|avg_speed_kmh|max_speed_kmh|min_elevation_m|max_elevation_m|avg_gps_accuracy_m|
 +-------------+-----------------+------------+--------------+-----------------+-----------------+--------------+--------------+-------------+-------------+---------------+---------------+------------------+
@@ -158,25 +316,25 @@ only showing top 5 rows
 only showing top 12 rows
 
   строк в почасовом профиле: 72
-  время агрегации           : 6.41 с
-  время почасовой сводки   : 1.66 с
+  время агрегации          : 8.77 с
+  время почасовой сводки   : 2.79 с
 
 ==============================================================================
 ШАГ 6. СОХРАНЕНИЕ РЕЗУЛЬТАТОВ
 ==============================================================================
-  Parquet (агрегаты)   -> /opt/bitnami/spark/out/attempt_local_2/stats_parquet
-  Parquet (по часам)   -> /opt/bitnami/spark/out/attempt_local_2/hourly_parquet
-  CSV (один файл)      -> /opt/bitnami/spark/out/attempt_local_2/stats_csv
-  время записи         2.16 с
+  Parquet (агрегаты)   -> /opt/bitnami/spark/out/local/stats_parquet
+  Parquet (по часам)   -> /opt/bitnami/spark/out/local/hourly_parquet
+  CSV (один файл)      -> /opt/bitnami/spark/out/local/stats_csv
+  время записи         2.89 с
 
 ==============================================================================
-ИТОГ ПРОГОНА [LOCAL-ATTEMPT2]
+ИТОГ ПРОГОНА [LOCAL]
 ==============================================================================
   прочитано строк          5,000,000
   после очистки            4,749,535
   отброшено аномалий       250,465 (5.01 %)
-  строк в результате        9
-  суммарное время джоба    46.49 с
-  каталог результата       /opt/bitnami/spark/out/attempt_local_2
-  сводка в JSON            /opt/bitnami/spark/out/attempt_local_2/summary.json
+  строк в результате       9
+  суммарное время джоба    56.79 с
+  каталог результата       /opt/bitnami/spark/out/local
+  сводка в JSON            /opt/bitnami/spark/out/local/summary.json
 
