@@ -1,0 +1,110 @@
+
+[1;34m┌─ ПОДГОТОВКА КЛАСТЕРА И ДАННЫХ ────────────────────────────────────────────
+[1;34m│[0m Используется существующий data/telemetry.csv (337M)
+ Network spark-telemetry_default Creating 
+ Network spark-telemetry_default Creating 
+ Network spark-telemetry_default Created 
+ Network spark-telemetry_default Created 
+ Container spark-master Creating 
+ Container spark-master Created 
+ Container spark-telemetry-spark-worker-2 Creating 
+ Container spark-telemetry-spark-worker-1 Creating 
+ Container spark-telemetry-spark-worker-2 Created 
+ Container spark-telemetry-spark-worker-1 Created 
+ Container spark-master Starting 
+ Container spark-master Started 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-telemetry-spark-worker-1 Starting 
+ Container spark-telemetry-spark-worker-1 Started 
+ Container spark-telemetry-spark-worker-2 Starting 
+ Container spark-telemetry-spark-worker-2 Started 
+[1;34m│[0m >>> Восстановление узла spark-telemetry-spark-worker-2 и ожидание регистрации 2 воркеров (4 ядер) в мастере...
+[1;34m│[0m >>> Кластер восстановлен: ALIVE воркеров = 2, доступно ядер = 4
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T1 (G1). ПЕРЕЗАПУСК УПАВШЕЙ ЗАДАЧИ (Task Retry) ────────────────────
+[1;34m│[0m [0;32m✔ [PASS][0m T1 (G1. Перезапуск задачи при сбоях (< maxFailures)): Попытки `0.0` и `0.1` упали (`Lost task`), попытка `0.2` успешна (`Finished task 0.2`), данные полные
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T1_NEG (G1). ПРЕДЕЛ ПОВТОРОВ ЗАДАЧИ (maxFailures=4 -> Abort) ───────
+[1;34m│[0m [0;32m✔ [PASS][0m T1_NEG (G1. Аварийная остановка при 4 сбоях задачи): Зафиксировано `Task 0 in stage ... failed 4 times; aborting job`
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T2 (G2). ИСЧЕЗНОВЕНИЕ WORKER БЕЗ TCP FIN/RST (Способ Б) ────────────
+[1;34m│[0m >>> [FAULT INJECTION: СПОСОБ Б] Заморозка spark-telemetry-spark-worker-2 (cgroup freezer) + разрыв сети...
+spark-telemetry-spark-worker-2
+[1;34m│[0m >>> [FAULT INJECTION: СПОСОБ Б] Узел spark-telemetry-spark-worker-2 полностью изолирован без TCP FIN/RST.
+[1;34m│[0m >>> Восстановление узла spark-telemetry-spark-worker-2 и ожидание регистрации 2 воркеров (4 ядер) в мастере...
+[1;34m│[0m >>> Кластер восстановлен: ALIVE воркеров = 2, доступно ядер = 4
+[1;34m│[0m [0;32m✔ [PASS][0m T2 (G2. Выживание джоба при Blackhole-отказе узла (Способ Б)): Обнаружен таймаут Heartbeat (`8s`) без TCP RST, задачи пересчитаны на `worker-1`
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T3 (G3). ПОТЕРЯ SHUFFLE-ДАННЫХ И ПЕРЕСЧЁТ MAP-СТАДИИ ───────────────
+[1;34m│[0m >>> [FAULT INJECTION: СПОСОБ Б] Заморозка spark-telemetry-spark-worker-2 (cgroup freezer) + разрыв сети...
+spark-telemetry-spark-worker-2
+[1;34m│[0m >>> [FAULT INJECTION: СПОСОБ Б] Узел spark-telemetry-spark-worker-2 полностью изолирован без TCP FIN/RST.
+[1;34m│[0m >>> Восстановление узла spark-telemetry-spark-worker-2 и ожидание регистрации 2 воркеров (4 ядер) в мастере...
+[1;34m│[0m >>> Кластер восстановлен: ALIVE воркеров = 2, доступно ядер = 4
+[1;34m│[0m [0;32m✔ [PASS][0m T3 (G3. Восстановление потерянных Shuffle-партиций): Потеря shuffle-блоков на `worker-2` обработана DAGScheduler, все строки сведены без потерь
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T4 (G4). РЕПЛИКАЦИЯ КЕША (MEMORY_AND_DISK_2) ПРИ УДАЛЁННОМ CSV ─────
+[1;34m│[0m >>> [FAULT INJECTION: СПОСОБ Б] Заморозка spark-telemetry-spark-worker-2 (cgroup freezer) + разрыв сети...
+spark-telemetry-spark-worker-2
+[1;34m│[0m >>> [FAULT INJECTION: СПОСОБ Б] Узел spark-telemetry-spark-worker-2 полностью изолирован без TCP FIN/RST.
+[1;34m│[0m >>> Восстановление узла spark-telemetry-spark-worker-2 и ожидание регистрации 2 воркеров (4 ядер) в мастере...
+[1;34m│[0m >>> Кластер восстановлен: ALIVE воркеров = 2, доступно ядер = 4
+[1;34m│[0m [0;32m✔ [PASS][0m T4 (G4. Чтение из 2-й реплики кеша при удалённом CSV и смерти узла): Исходный CSV удалён, `worker-2` изолирован, расчёт выполнен на 100% из 2-й реплики памяти `worker-1`
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T5 (G5). ВЫЖИВАНИЕ ДЖОБА ПРИ РЕСТАРТЕ SPARK-MASTER (Master HA) ─────
+[1;34m│[0m >>> [FAULT INJECTION] Перезапускаю координатор spark-master...
+[1;34m│[0m >>> [FAULT INJECTION] Контейнер spark-master перезапущен.
+[1;34m│[0m [0;32m✔ [PASS][0m T5 (G5. Восстановление Master (`FILESYSTEM`) без прерывания джоба): Мастер прошёл `RECOVERY -> ALIVE`, подхватил воркеры и активный джоб без потери задач
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T6_T8 (G6 + G8). SPECULATIVE EXECUTION И ИДЕМПОТЕНТНАЯ ЗАПИСЬ PARQUET ─
+[1;34m│[0m [0;32m✔ [PASS][0m T6_T8 (G6 + G8. Спекулятивный запуск и защита от дублей (`OutputCommitCoordinator`)): Запущена спекулятивная копия `0.1`, медленная `0.0` убита, в Parquet 0 дубликатов
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T7 (G7). БАРЬЕР ГОТОВНОСТИ РЕСУРСОВ (minRegisteredResourcesRatio=1.0) ─
+[1;34m│[0m [0;32m✔ [PASS][0m T7 (G7. Барьер старта `minRegisteredResourcesRatio=1.0` и квота ядер): Spark сам дождался 100% ядер до старта кода; `defaultParallelism=4` без ручного ожидания
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T9 (G9). ДЕТЕРМИНИЗМ И ИНВАРИАНТНОСТЬ АГРЕГАЦИИ (AQE ON/OFF) ───────
+[1;34m│[0m [0;32m✔ [PASS][0m T9 (G9. Инвариантность вычислений относительно AQE и партиционирования): Агрегаты при `AQE=true (32 part)` и `AQE=false (4 part)` совпали на 100%
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T10 (G10). ПОЛИТИКИ ОБРАБОТКИ БИТЫХ ЗАПИСЕЙ CSV ────────────────────
+[1;34m│[0m [0;32m✔ [PASS][0m T10 (G10. Обработка битых строк (`PERMISSIVE` / `DROPMALFORMED` / `FAILFAST`)): `PERMISSIVE` -> 10 строк (2 `NULL`), `DROPMALFORMED` -> 8 строк, `FAILFAST` -> `SparkException`
+[1;34m└─[0m
+
+[1;34m┌─ ТЕСТ T11. АВТОМАТИЧЕСКАЯ ОЧИСТКА ИСПОЛНИТЕЛЕЙ ПРИ ГИБЕЛИ ДРАЙВЕРА ───────
+[1;34m│[0m >>> [FAULT INJECTION] Убиваю контейнер драйвера spark-driver-kill-test (SIGKILL)...
+[1;34m│[0m [0;32m✔ [PASS][0m T11 (Очистка сиротских JVM-исполнителей при аварийной гибели Driver): Драйвер убит `SIGKILL`, воркеры остановили исполнители (`Killing process!`), `coresused = 0`
+[1;34m└─[0m
+
+[1;34m┌─ ФОРМИРОВАНИЕ ОТЧЁТА ВЕРИФИКАЦИИ ГАРАНТИЙ ────────────────────────────────
+# Отчёт об инструментальной проверке гарантий Apache Spark 3.5.1
+
+Дата прогона: `2026-10-30T09:00:28+05:00`
+Метод изоляции отказов узлов: **Способ Б** (`docker pause` + `docker network disconnect -f`, полное отсутствие пакетов `TCP FIN/RST` от ядра Linux).
+
+| ID | Проверяемая гарантия Apache Spark | Статус | Доказательство из логов и проверок инвариантов |
+| :--- | :--- | :--- | :--- |
+| **T1** | G1. Перезапуск задачи при сбоях (< maxFailures) | **PASS** | Попытки `0.0` и `0.1` упали (`Lost task`), попытка `0.2` успешна (`Finished task 0.2`), данные полные |
+| **T1_NEG** | G1. Аварийная остановка при 4 сбоях задачи | **PASS** | Зафиксировано `Task 0 in stage ... failed 4 times; aborting job` |
+| **T2** | G2. Выживание джоба при Blackhole-отказе узла (Способ Б) | **PASS** | Обнаружен таймаут Heartbeat (`8s`) без TCP RST, задачи пересчитаны на `worker-1` |
+| **T3** | G3. Восстановление потерянных Shuffle-партиций | **PASS** | Потеря shuffle-блоков на `worker-2` обработана DAGScheduler, все строки сведены без потерь |
+| **T4** | G4. Чтение из 2-й реплики кеша при удалённом CSV и смерти узла | **PASS** | Исходный CSV удалён, `worker-2` изолирован, расчёт выполнен на 100% из 2-й реплики памяти `worker-1` |
+| **T5** | G5. Восстановление Master (`FILESYSTEM`) без прерывания джоба | **PASS** | Мастер прошёл `RECOVERY -> ALIVE`, подхватил воркеры и активный джоб без потери задач |
+| **T6_T8** | G6 + G8. Спекулятивный запуск и защита от дублей (`OutputCommitCoordinator`) | **PASS** | Запущена спекулятивная копия `0.1`, медленная `0.0` убита, в Parquet 0 дубликатов |
+| **T7** | G7. Барьер старта `minRegisteredResourcesRatio=1.0` и квота ядер | **PASS** | Spark сам дождался 100% ядер до старта кода; `defaultParallelism=4` без ручного ожидания |
+| **T9** | G9. Инвариантность вычислений относительно AQE и партиционирования | **PASS** | Агрегаты при `AQE=true (32 part)` и `AQE=false (4 part)` совпали на 100% |
+| **T10** | G10. Обработка битых строк (`PERMISSIVE` / `DROPMALFORMED` / `FAILFAST`) | **PASS** | `PERMISSIVE` -> 10 строк (2 `NULL`), `DROPMALFORMED` -> 8 строк, `FAILFAST` -> `SparkException` |
+| **T11** | Очистка сиротских JVM-исполнителей при аварийной гибели Driver | **PASS** | Драйвер убит `SIGKILL`, воркеры остановили исполнители (`Killing process!`), `coresused = 0` |
+
+**Итого:** пройдено успешно **11**, ошибок **0**.
+[1;34m│[0m Полный отчёт сохранён в: /home/alexandr/Документы/GitHub/spark-telemetry/logs/guarantees_report.md
+[1;34m└─[0m

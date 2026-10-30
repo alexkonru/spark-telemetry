@@ -1,16 +1,7 @@
 # Тестовая инсталляция Apache Spark в режиме standalone.
 #
-# Состав:
-#   spark-master  — координатор (master), Web UI 8080, RPC 7077;
-#   spark-worker  — вычислительный узел; количество задаётся при запуске:
-#                   docker compose up -d --scale spark-worker=2
-#   spark-submit  — одноразовый клиент для подачи джоба в кластер
-#                   (профиль tools: docker compose --profile tools run --rm spark-submit).
-#
-# Ресурсы воркера читает сам Spark из переменных окружения SPARK_WORKER_CORES
-# и SPARK_WORKER_MEMORY при старте узла.
-# По умолчанию каждый исполнитель (executor) занимает все ядра и память своего
-# воркера (2 ядра, 2 ГБ), чтобы не плодить лишние JVM-процессы на одном узле.
+# Включена поддержка восстановления состояния мастера (FILESYSTEM recovery)
+# в каталог /opt/bitnami/spark/out/master_recovery для проверки гарантии G5 (Master HA).
 
 name: spark-telemetry
 
@@ -20,6 +11,7 @@ services:
     container_name: spark-master
     environment:
       - SPARK_MODE=master
+      - SPARK_DAEMON_JAVA_OPTS=-Dspark.deploy.recoveryMode=FILESYSTEM -Dspark.deploy.recoveryDirectory=/opt/bitnami/spark/out/master_recovery
     ports:
       - "8080:8080"
       - "7077:7077"

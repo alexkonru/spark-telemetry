@@ -1,0 +1,251 @@
+ Container spark-master Running 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-telemetry-spark-submit-run-555c4c05bde0 Creating 
+ Container spark-telemetry-spark-submit-run-555c4c05bde0 Created 
+[38;5;6mspark [38;5;5m03:53:05.50 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m03:53:05.50 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m03:53:05.50 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m03:53:05.51 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m03:53:05.51 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m03:53:05.51 [0m[38;5;2mINFO [0m ==> 
+
+26/10/30 03:53:10 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/30 03:53:13 INFO SparkContext: Running Spark version 3.5.1
+26/10/30 03:53:13 INFO SparkContext: OS info Linux, 7.3.0-2-cachyos-bore-lto, amd64
+26/10/30 03:53:13 INFO SparkContext: Java version 17.0.12
+26/10/30 03:53:13 INFO ResourceUtils: ==============================================================
+26/10/30 03:53:13 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/30 03:53:13 INFO ResourceUtils: ==============================================================
+26/10/30 03:53:13 INFO SparkContext: Submitted application: SparkGuaranteeTest-T4
+26/10/30 03:53:13 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/30 03:53:13 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/10/30 03:53:13 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/30 03:53:13 INFO SecurityManager: Changing view acls to: spark
+26/10/30 03:53:13 INFO SecurityManager: Changing modify acls to: spark
+26/10/30 03:53:13 INFO SecurityManager: Changing view acls groups to: 
+26/10/30 03:53:13 INFO SecurityManager: Changing modify acls groups to: 
+26/10/30 03:53:13 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/30 03:53:14 INFO Utils: Successfully started service 'sparkDriver' on port 43009.
+26/10/30 03:53:14 INFO SparkEnv: Registering MapOutputTracker
+26/10/30 03:53:14 INFO SparkEnv: Registering BlockManagerMaster
+26/10/30 03:53:14 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/30 03:53:14 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/30 03:53:14 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/30 03:53:14 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-f732149d-0db9-4f38-9670-caa40e2607a4
+26/10/30 03:53:14 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/10/30 03:53:14 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/30 03:53:15 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/30 03:53:15 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/30 03:53:15 INFO SparkContext: Added file file:///opt/bitnami/spark/jobs/pipeline.py at spark://482b5d353fa4:43009/files/pipeline.py with timestamp 1793332393120
+26/10/30 03:53:15 INFO Utils: Copying /opt/bitnami/spark/jobs/pipeline.py to /tmp/spark-75d08267-0bfe-40a4-8425-688e6ccfdbdd/userFiles-37d8de8a-2286-4ea3-8bbf-7d87b6f2aa93/pipeline.py
+26/10/30 03:53:15 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/10/30 03:53:15 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 84 ms (0 ms spent in bootstraps)
+26/10/30 03:53:16 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261030035316-0004
+26/10/30 03:53:16 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035316-0004/0 on worker-20261030035302-172.19.0.4-45029 (172.19.0.4:45029) with 2 core(s)
+26/10/30 03:53:16 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035316-0004/0 on hostPort 172.19.0.4:45029 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:53:16 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035316-0004/1 on worker-20261030034641-172.19.0.3-43707 (172.19.0.3:43707) with 2 core(s)
+26/10/30 03:53:16 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035316-0004/1 on hostPort 172.19.0.3:43707 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:53:16 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 41109.
+26/10/30 03:53:16 INFO NettyBlockTransferService: Server created on 482b5d353fa4:41109
+26/10/30 03:53:16 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/30 03:53:16 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 482b5d353fa4, 41109, None)
+26/10/30 03:53:16 INFO BlockManagerMasterEndpoint: Registering block manager 482b5d353fa4:41109 with 434.4 MiB RAM, BlockManagerId(driver, 482b5d353fa4, 41109, None)
+26/10/30 03:53:16 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035316-0004/1 is now RUNNING
+26/10/30 03:53:16 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 482b5d353fa4, 41109, None)
+26/10/30 03:53:16 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 482b5d353fa4, 41109, None)
+26/10/30 03:53:16 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035316-0004/0 is now RUNNING
+26/10/30 03:53:17 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/10/30 03:53:28 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.3:41536) with ID 1,  ResourceProfileId 0
+26/10/30 03:53:28 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.4:44078) with ID 0,  ResourceProfileId 0
+26/10/30 03:53:28 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.3:45025 with 1048.8 MiB RAM, BlockManagerId(1, 172.19.0.3, 45025, None)
+26/10/30 03:53:28 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.4:40295 with 1048.8 MiB RAM, BlockManagerId(0, 172.19.0.4, 40295, None)
+26/10/30 03:53:29 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/10/30 03:53:29 INFO SharedState: Warehouse path is 'file:/opt/bitnami/spark/spark-warehouse'.
+26/10/30 03:53:32 INFO InMemoryFileIndex: It took 147 ms to list leaf files for 1 paths.
+26/10/30 03:53:36 INFO FileSourceStrategy: Pushed Filters: IsNotNull(timestamp),LessThan(timestamp,2026-09-20 17:33:20.0),IsNotNull(heart_rate),GreaterThanOrEqual(heart_rate,50),LessThanOrEqual(heart_rate,220)
+26/10/30 03:53:36 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(timestamp#0),(timestamp#0 < 2026-09-20 17:33:20),isnotnull(heart_rate#3),(heart_rate#3 >= 50),(heart_rate#3 <= 220)
+26/10/30 03:53:37 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/10/30 03:53:37 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/10/30 03:53:37 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/10/30 03:53:38 INFO CodeGenerator: Code generated in 609.130103 ms
+26/10/30 03:53:38 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 201.3 KiB, free 434.2 MiB)
+26/10/30 03:53:38 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.7 KiB, free 434.2 MiB)
+26/10/30 03:53:38 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 482b5d353fa4:41109 (size: 34.7 KiB, free: 434.4 MiB)
+26/10/30 03:53:38 INFO SparkContext: Created broadcast 0 from csv at NativeMethodAccessorImpl.java:0
+26/10/30 03:53:38 INFO FileSourceScanExec: Planning scan with bin packing, max size: 89173481 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 03:53:38 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/10/30 03:53:38 INFO DAGScheduler: Got job 0 (csv at NativeMethodAccessorImpl.java:0) with 4 output partitions
+26/10/30 03:53:38 INFO DAGScheduler: Final stage: ResultStage 0 (csv at NativeMethodAccessorImpl.java:0)
+26/10/30 03:53:38 INFO DAGScheduler: Parents of final stage: List()
+26/10/30 03:53:38 INFO DAGScheduler: Missing parents: List()
+26/10/30 03:53:38 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[4] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/10/30 03:53:39 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 220.4 KiB, free 434.0 MiB)
+26/10/30 03:53:39 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 79.3 KiB, free 433.9 MiB)
+26/10/30 03:53:39 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 482b5d353fa4:41109 (size: 79.3 KiB, free: 434.3 MiB)
+26/10/30 03:53:39 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:53:39 INFO DAGScheduler: Submitting 4 missing tasks from ResultStage 0 (MapPartitionsRDD[4] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3))
+26/10/30 03:53:39 INFO TaskSchedulerImpl: Adding task set 0.0 with 4 tasks resource profile 0
+26/10/30 03:53:39 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.19.0.4, executor 0, partition 0, PROCESS_LOCAL, 8626 bytes) 
+26/10/30 03:53:39 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (172.19.0.3, executor 1, partition 1, PROCESS_LOCAL, 8626 bytes) 
+26/10/30 03:53:39 INFO TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2) (172.19.0.4, executor 0, partition 2, PROCESS_LOCAL, 8626 bytes) 
+26/10/30 03:53:39 INFO TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3) (172.19.0.3, executor 1, partition 3, PROCESS_LOCAL, 8626 bytes) 
+26/10/30 03:53:40 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.19.0.3:45025 (size: 79.3 KiB, free: 1048.7 MiB)
+26/10/30 03:53:40 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.19.0.4:40295 (size: 79.3 KiB, free: 1048.7 MiB)
+26/10/30 03:53:45 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.19.0.4:40295 (size: 34.7 KiB, free: 1048.7 MiB)
+26/10/30 03:53:45 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.19.0.3:45025 (size: 34.7 KiB, free: 1048.7 MiB)
+26/10/30 03:53:55 INFO TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 16286 ms on 172.19.0.3 (executor 1) (1/4)
+26/10/30 03:53:55 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 16491 ms on 172.19.0.3 (executor 1) (2/4)
+26/10/30 03:53:55 INFO TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 16643 ms on 172.19.0.4 (executor 0) (3/4)
+26/10/30 03:53:57 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 18105 ms on 172.19.0.4 (executor 0) (4/4)
+26/10/30 03:53:57 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/10/30 03:53:57 INFO DAGScheduler: ResultStage 0 (csv at NativeMethodAccessorImpl.java:0) finished in 18.453 s
+26/10/30 03:53:57 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/10/30 03:53:57 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/10/30 03:53:57 INFO DAGScheduler: Job 0 finished: csv at NativeMethodAccessorImpl.java:0, took 18.610400 s
+26/10/30 03:53:57 INFO FileFormatWriter: Start to commit write Job 2ba1eda5-3837-40be-b209-80a51a2041eb.
+26/10/30 03:53:57 INFO FileFormatWriter: Write Job 2ba1eda5-3837-40be-b209-80a51a2041eb committed. Elapsed time: 80 ms.
+26/10/30 03:53:57 INFO FileFormatWriter: Finished processing stats for write job 2ba1eda5-3837-40be-b209-80a51a2041eb.
+26/10/30 03:53:57 INFO InMemoryFileIndex: It took 11 ms to list leaf files for 1 paths.
+26/10/30 03:53:57 INFO FileSourceStrategy: Pushed Filters: 
+26/10/30 03:53:57 INFO FileSourceStrategy: Post-Scan Filters: 
+26/10/30 03:53:57 INFO CodeGenerator: Code generated in 28.74159 ms
+26/10/30 03:53:57 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 201.3 KiB, free 433.7 MiB)
+26/10/30 03:53:57 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 34.7 KiB, free 433.6 MiB)
+26/10/30 03:53:57 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 482b5d353fa4:41109 (size: 34.7 KiB, free: 434.3 MiB)
+26/10/30 03:53:57 INFO SparkContext: Created broadcast 2 from javaToPython at NativeMethodAccessorImpl.java:0
+26/10/30 03:53:57 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4591666 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 03:53:57 INFO BlockManagerInfo: Removed broadcast_0_piece0 on 482b5d353fa4:41109 in memory (size: 34.7 KiB, free: 434.3 MiB)
+26/10/30 03:53:57 INFO BlockManagerInfo: Removed broadcast_0_piece0 on 172.19.0.4:40295 in memory (size: 34.7 KiB, free: 1048.7 MiB)
+26/10/30 03:53:57 INFO BlockManagerInfo: Removed broadcast_0_piece0 on 172.19.0.3:45025 in memory (size: 34.7 KiB, free: 1048.7 MiB)
+26/10/30 03:53:58 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 482b5d353fa4:41109 in memory (size: 79.3 KiB, free: 434.4 MiB)
+26/10/30 03:53:58 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.19.0.3:45025 in memory (size: 79.3 KiB, free: 1048.8 MiB)
+26/10/30 03:53:58 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.19.0.4:40295 in memory (size: 79.3 KiB, free: 1048.8 MiB)
+26/10/30 03:53:58 INFO SparkContext: Starting job: count at /opt/bitnami/spark/jobs/verify_guarantees.py:320
+26/10/30 03:53:58 INFO DAGScheduler: Got job 1 (count at /opt/bitnami/spark/jobs/verify_guarantees.py:320) with 4 output partitions
+26/10/30 03:53:58 INFO DAGScheduler: Final stage: ResultStage 1 (count at /opt/bitnami/spark/jobs/verify_guarantees.py:320)
+26/10/30 03:53:58 INFO DAGScheduler: Parents of final stage: List()
+26/10/30 03:53:58 INFO DAGScheduler: Missing parents: List()
+26/10/30 03:53:58 INFO DAGScheduler: Submitting ResultStage 1 (PythonRDD[12] at count at /opt/bitnami/spark/jobs/verify_guarantees.py:320), which has no missing parents
+26/10/30 03:53:58 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 25.9 KiB, free 434.1 MiB)
+26/10/30 03:53:58 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 12.5 KiB, free 434.1 MiB)
+26/10/30 03:53:58 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 482b5d353fa4:41109 (size: 12.5 KiB, free: 434.4 MiB)
+26/10/30 03:53:58 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:53:58 INFO DAGScheduler: Submitting 4 missing tasks from ResultStage 1 (PythonRDD[12] at count at /opt/bitnami/spark/jobs/verify_guarantees.py:320) (first 15 tasks are for partitions Vector(0, 1, 2, 3))
+26/10/30 03:53:58 INFO TaskSchedulerImpl: Adding task set 1.0 with 4 tasks resource profile 0
+26/10/30 03:53:58 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 4) (172.19.0.3, executor 1, partition 0, PROCESS_LOCAL, 8451 bytes) 
+26/10/30 03:53:58 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 5) (172.19.0.4, executor 0, partition 1, PROCESS_LOCAL, 8451 bytes) 
+26/10/30 03:53:58 INFO TaskSetManager: Starting task 2.0 in stage 1.0 (TID 6) (172.19.0.3, executor 1, partition 2, PROCESS_LOCAL, 8451 bytes) 
+26/10/30 03:53:58 INFO TaskSetManager: Starting task 3.0 in stage 1.0 (TID 7) (172.19.0.4, executor 0, partition 3, PROCESS_LOCAL, 8451 bytes) 
+26/10/30 03:53:58 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 172.19.0.3:45025 (size: 12.5 KiB, free: 1048.8 MiB)
+26/10/30 03:53:58 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 172.19.0.4:40295 (size: 12.5 KiB, free: 1048.8 MiB)
+26/10/30 03:54:02 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 172.19.0.3:45025 (size: 34.7 KiB, free: 1048.8 MiB)
+26/10/30 03:54:02 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 172.19.0.4:40295 (size: 34.7 KiB, free: 1048.8 MiB)
+26/10/30 03:54:03 INFO BlockManagerInfo: Added rdd_11_3 in memory on 172.19.0.4:40295 (size: 43.6 KiB, free: 1048.7 MiB)
+26/10/30 03:54:04 INFO BlockManagerInfo: Added rdd_11_3 in memory on 172.19.0.3:45025 (size: 43.6 KiB, free: 1048.7 MiB)
+26/10/30 03:54:05 INFO TaskSetManager: Finished task 3.0 in stage 1.0 (TID 7) in 6757 ms on 172.19.0.4 (executor 0) (1/4)
+26/10/30 03:54:05 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 57289
+26/10/30 03:54:06 INFO BlockManagerInfo: Added rdd_11_1 in memory on 172.19.0.4:40295 (size: 502.9 KiB, free: 1048.2 MiB)
+26/10/30 03:54:06 INFO BlockManagerInfo: Added rdd_11_1 in memory on 172.19.0.3:45025 (size: 502.9 KiB, free: 1048.2 MiB)
+26/10/30 03:54:07 INFO BlockManagerInfo: Added rdd_11_0 in memory on 172.19.0.3:45025 (size: 503.3 KiB, free: 1047.7 MiB)
+26/10/30 03:54:07 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 5) in 9505 ms on 172.19.0.4 (executor 0) (2/4)
+26/10/30 03:54:07 INFO BlockManagerInfo: Added rdd_11_0 in memory on 172.19.0.4:40295 (size: 503.3 KiB, free: 1047.7 MiB)
+26/10/30 03:54:07 INFO BlockManagerInfo: Added rdd_11_2 in memory on 172.19.0.3:45025 (size: 503.2 KiB, free: 1047.2 MiB)
+26/10/30 03:54:08 INFO BlockManagerInfo: Added rdd_11_2 in memory on 172.19.0.4:40295 (size: 503.2 KiB, free: 1047.2 MiB)
+26/10/30 03:54:08 INFO TaskSetManager: Finished task 2.0 in stage 1.0 (TID 6) in 10163 ms on 172.19.0.3 (executor 1) (3/4)
+26/10/30 03:54:08 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 4) in 10173 ms on 172.19.0.3 (executor 1) (4/4)
+26/10/30 03:54:08 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/10/30 03:54:08 INFO DAGScheduler: ResultStage 1 (count at /opt/bitnami/spark/jobs/verify_guarantees.py:320) finished in 10.236 s
+26/10/30 03:54:08 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/10/30 03:54:08 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+26/10/30 03:54:08 INFO DAGScheduler: Job 1 finished: count at /opt/bitnami/spark/jobs/verify_guarantees.py:320, took 10.264773 s
+  [TRIGGER] Создан сигнальный файл: /opt/bitnami/spark/out/triggers/blackhole_cache
+26/10/30 03:54:17 WARN HeartbeatReceiver: Removing executor 0 with no recent heartbeats: 9683 ms exceeds timeout 8000 ms
+26/10/30 03:54:17 INFO StandaloneSchedulerBackend: Requesting to kill executor(s) 0
+26/10/30 03:54:17 INFO StandaloneSchedulerBackend: Actual list of executor(s) to be killed is 0
+26/10/30 03:54:17 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035316-0004/2 on worker-20261030035302-172.19.0.4-45029 (172.19.0.4:45029) with 2 core(s)
+26/10/30 03:54:17 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035316-0004/2 on hostPort 172.19.0.4:45029 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:54:17 ERROR TaskSchedulerImpl: Lost executor 0 on 172.19.0.4: Executor heartbeat timed out after 9683 ms
+26/10/30 03:54:17 INFO DAGScheduler: Executor lost: 0 (epoch 0)
+26/10/30 03:54:17 INFO BlockManagerMasterEndpoint: Trying to remove executor 0 from BlockManagerMaster.
+26/10/30 03:54:17 INFO BlockManagerMasterEndpoint: Removing block manager BlockManagerId(0, 172.19.0.4, 40295, None)
+26/10/30 03:54:17 INFO BlockManagerMaster: Removed 0 successfully in removeExecutor
+26/10/30 03:54:17 INFO DAGScheduler: Shuffle files lost for executor: 0 (epoch 0)
+26/10/30 03:54:19 INFO SparkContext: Starting job: collectAsMap at /opt/bitnami/spark/jobs/verify_guarantees.py:335
+26/10/30 03:54:19 INFO DAGScheduler: Registering RDD 14 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:335) as input to shuffle 0
+26/10/30 03:54:19 INFO DAGScheduler: Got job 2 (collectAsMap at /opt/bitnami/spark/jobs/verify_guarantees.py:335) with 4 output partitions
+26/10/30 03:54:19 INFO DAGScheduler: Final stage: ResultStage 3 (collectAsMap at /opt/bitnami/spark/jobs/verify_guarantees.py:335)
+26/10/30 03:54:19 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 2)
+26/10/30 03:54:19 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 2)
+26/10/30 03:54:19 INFO DAGScheduler: Submitting ShuffleMapStage 2 (PairwiseRDD[14] at reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:335), which has no missing parents
+26/10/30 03:54:19 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 29.5 KiB, free 434.1 MiB)
+26/10/30 03:54:19 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 14.6 KiB, free 434.1 MiB)
+26/10/30 03:54:19 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 482b5d353fa4:41109 (size: 14.6 KiB, free: 434.3 MiB)
+26/10/30 03:54:19 INFO BlockManagerInfo: Removed broadcast_3_piece0 on 482b5d353fa4:41109 in memory (size: 12.5 KiB, free: 434.4 MiB)
+26/10/30 03:54:19 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:54:19 INFO DAGScheduler: Submitting 4 missing tasks from ShuffleMapStage 2 (PairwiseRDD[14] at reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:335) (first 15 tasks are for partitions Vector(0, 1, 2, 3))
+26/10/30 03:54:19 INFO TaskSchedulerImpl: Adding task set 2.0 with 4 tasks resource profile 0
+26/10/30 03:54:19 INFO BlockManagerInfo: Removed broadcast_3_piece0 on 172.19.0.3:45025 in memory (size: 12.5 KiB, free: 1047.2 MiB)
+26/10/30 03:54:19 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 8) (172.19.0.3, executor 1, partition 0, PROCESS_LOCAL, 8440 bytes) 
+26/10/30 03:54:19 INFO TaskSetManager: Starting task 1.0 in stage 2.0 (TID 9) (172.19.0.3, executor 1, partition 1, PROCESS_LOCAL, 8440 bytes) 
+26/10/30 03:54:19 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 172.19.0.3:45025 (size: 14.6 KiB, free: 1047.2 MiB)
+26/10/30 03:54:20 INFO TaskSetManager: Starting task 2.0 in stage 2.0 (TID 10) (172.19.0.3, executor 1, partition 2, PROCESS_LOCAL, 8440 bytes) 
+26/10/30 03:54:20 INFO TaskSetManager: Starting task 3.0 in stage 2.0 (TID 11) (172.19.0.3, executor 1, partition 3, PROCESS_LOCAL, 8440 bytes) 
+26/10/30 03:54:20 INFO TaskSetManager: Finished task 1.0 in stage 2.0 (TID 9) in 922 ms on 172.19.0.3 (executor 1) (1/4)
+26/10/30 03:54:20 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 8) in 935 ms on 172.19.0.3 (executor 1) (2/4)
+26/10/30 03:54:20 INFO TaskSetManager: Finished task 3.0 in stage 2.0 (TID 11) in 445 ms on 172.19.0.3 (executor 1) (3/4)
+26/10/30 03:54:21 INFO TaskSetManager: Finished task 2.0 in stage 2.0 (TID 10) in 676 ms on 172.19.0.3 (executor 1) (4/4)
+26/10/30 03:54:21 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/10/30 03:54:21 INFO DAGScheduler: ShuffleMapStage 2 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:335) finished in 1.663 s
+26/10/30 03:54:21 INFO DAGScheduler: looking for newly runnable stages
+26/10/30 03:54:21 INFO DAGScheduler: running: Set()
+26/10/30 03:54:21 INFO DAGScheduler: waiting: Set(ResultStage 3)
+26/10/30 03:54:21 INFO DAGScheduler: failed: Set()
+26/10/30 03:54:21 INFO DAGScheduler: Submitting ResultStage 3 (PythonRDD[17] at collectAsMap at /opt/bitnami/spark/jobs/verify_guarantees.py:335), which has no missing parents
+26/10/30 03:54:21 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 10.1 KiB, free 434.1 MiB)
+26/10/30 03:54:21 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 6.1 KiB, free 434.1 MiB)
+26/10/30 03:54:21 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 482b5d353fa4:41109 (size: 6.1 KiB, free: 434.3 MiB)
+26/10/30 03:54:21 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:54:21 INFO DAGScheduler: Submitting 4 missing tasks from ResultStage 3 (PythonRDD[17] at collectAsMap at /opt/bitnami/spark/jobs/verify_guarantees.py:335) (first 15 tasks are for partitions Vector(0, 1, 2, 3))
+26/10/30 03:54:21 INFO TaskSchedulerImpl: Adding task set 3.0 with 4 tasks resource profile 0
+26/10/30 03:54:21 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 12) (172.19.0.3, executor 1, partition 0, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:54:21 INFO TaskSetManager: Starting task 1.0 in stage 3.0 (TID 13) (172.19.0.3, executor 1, partition 1, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:54:21 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 172.19.0.3:45025 (size: 6.1 KiB, free: 1047.2 MiB)
+26/10/30 03:54:21 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.19.0.3:41536
+26/10/30 03:54:21 INFO BlockManagerInfo: Removed broadcast_4_piece0 on 482b5d353fa4:41109 in memory (size: 14.6 KiB, free: 434.4 MiB)
+26/10/30 03:54:21 INFO BlockManagerInfo: Removed broadcast_4_piece0 on 172.19.0.3:45025 in memory (size: 14.6 KiB, free: 1047.2 MiB)
+26/10/30 03:54:21 INFO TaskSetManager: Starting task 2.0 in stage 3.0 (TID 14) (172.19.0.3, executor 1, partition 2, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:54:21 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 12) in 768 ms on 172.19.0.3 (executor 1) (1/4)
+26/10/30 03:54:21 INFO TaskSetManager: Starting task 3.0 in stage 3.0 (TID 15) (172.19.0.3, executor 1, partition 3, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:54:21 INFO TaskSetManager: Finished task 1.0 in stage 3.0 (TID 13) in 775 ms on 172.19.0.3 (executor 1) (2/4)
+26/10/30 03:54:22 INFO TaskSetManager: Finished task 3.0 in stage 3.0 (TID 15) in 665 ms on 172.19.0.3 (executor 1) (3/4)
+26/10/30 03:54:22 INFO TaskSetManager: Finished task 2.0 in stage 3.0 (TID 14) in 687 ms on 172.19.0.3 (executor 1) (4/4)
+26/10/30 03:54:22 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+26/10/30 03:54:22 INFO DAGScheduler: ResultStage 3 (collectAsMap at /opt/bitnami/spark/jobs/verify_guarantees.py:335) finished in 1.505 s
+26/10/30 03:54:22 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/10/30 03:54:22 INFO TaskSchedulerImpl: Killing all running tasks in stage 3: Stage finished
+26/10/30 03:54:22 INFO DAGScheduler: Job 2 finished: collectAsMap at /opt/bitnami/spark/jobs/verify_guarantees.py:335, took 3.272238 s
+26/10/30 03:54:22 INFO PythonRDD: Removing RDD 11 from persistence list
+
+=== РЕЗУЛЬТАТ ТЕСТА T4: PASS ===
+  storage_level                     : MEMORY_AND_DISK_2 (2 replicas)
+  source_csv_deleted_before_query   : True
+  expected_cached_rows              : 190086
+  recovered_from_replica_rows       : 190086
+  agg_groups                        : 9
+26/10/30 03:54:22 INFO BlockManager: Removing RDD 11
+26/10/30 03:54:22 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/10/30 03:54:22 INFO SparkUI: Stopped Spark web UI at http://482b5d353fa4:4040
+26/10/30 03:54:22 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/10/30 03:54:22 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/10/30 03:54:22 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/10/30 03:54:22 INFO MemoryStore: MemoryStore cleared
+26/10/30 03:54:22 INFO BlockManager: BlockManager stopped
+26/10/30 03:54:22 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/10/30 03:54:22 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/10/30 03:54:22 INFO SparkContext: Successfully stopped SparkContext
+26/10/30 03:54:23 INFO ShutdownHookManager: Shutdown hook called
+26/10/30 03:54:23 INFO ShutdownHookManager: Deleting directory /tmp/localPyFiles-573bdb1e-c260-43c5-a291-c936afe3f006
+26/10/30 03:54:23 INFO ShutdownHookManager: Deleting directory /tmp/spark-d43c9aee-87ce-44aa-a8a9-a647cac38627
+26/10/30 03:54:23 INFO ShutdownHookManager: Deleting directory /tmp/spark-75d08267-0bfe-40a4-8425-688e6ccfdbdd
+26/10/30 03:54:23 INFO ShutdownHookManager: Deleting directory /tmp/spark-75d08267-0bfe-40a4-8425-688e6ccfdbdd/pyspark-c99a071c-b7bb-4f91-aa95-2d60e3ef86e8

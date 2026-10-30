@@ -1,0 +1,327 @@
+ Container spark-master Running 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-telemetry-spark-submit-run-615ed981166f Creating 
+ Container spark-telemetry-spark-submit-run-615ed981166f Created 
+[38;5;6mspark [38;5;5m03:59:33.63 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m03:59:33.63 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m03:59:33.63 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m03:59:33.64 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m03:59:33.64 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m03:59:33.64 [0m[38;5;2mINFO [0m ==> 
+
+26/10/30 03:59:38 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/30 03:59:41 INFO SparkContext: Running Spark version 3.5.1
+26/10/30 03:59:41 INFO SparkContext: OS info Linux, 7.3.0-2-cachyos-bore-lto, amd64
+26/10/30 03:59:41 INFO SparkContext: Java version 17.0.12
+26/10/30 03:59:41 INFO ResourceUtils: ==============================================================
+26/10/30 03:59:41 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/30 03:59:41 INFO ResourceUtils: ==============================================================
+26/10/30 03:59:41 INFO SparkContext: Submitted application: SparkGuaranteeTest-T10
+26/10/30 03:59:41 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/30 03:59:41 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/10/30 03:59:41 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/30 03:59:41 INFO SecurityManager: Changing view acls to: spark
+26/10/30 03:59:41 INFO SecurityManager: Changing modify acls to: spark
+26/10/30 03:59:41 INFO SecurityManager: Changing view acls groups to: 
+26/10/30 03:59:41 INFO SecurityManager: Changing modify acls groups to: 
+26/10/30 03:59:41 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/30 03:59:42 INFO Utils: Successfully started service 'sparkDriver' on port 40229.
+26/10/30 03:59:42 INFO SparkEnv: Registering MapOutputTracker
+26/10/30 03:59:42 INFO SparkEnv: Registering BlockManagerMaster
+26/10/30 03:59:42 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/30 03:59:42 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/30 03:59:42 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/30 03:59:42 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-3b6b7c8a-243e-442a-9534-1a19da87caaf
+26/10/30 03:59:42 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/10/30 03:59:42 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/30 03:59:42 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/30 03:59:43 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/30 03:59:43 INFO SparkContext: Added file file:///opt/bitnami/spark/jobs/pipeline.py at spark://a22018e0182f:40229/files/pipeline.py with timestamp 1793332780985
+26/10/30 03:59:43 INFO Utils: Copying /opt/bitnami/spark/jobs/pipeline.py to /tmp/spark-b7b5ca7a-a7f3-4e65-aa76-d30233659118/userFiles-521a27f5-0a98-432d-b35c-72fdef036472/pipeline.py
+26/10/30 03:59:43 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/10/30 03:59:43 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 71 ms (0 ms spent in bootstraps)
+26/10/30 03:59:43 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261030035943-0003
+26/10/30 03:59:43 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035943-0003/0 on worker-20261030034641-172.19.0.3-43707 (172.19.0.3:43707) with 2 core(s)
+26/10/30 03:59:43 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035943-0003/0 on hostPort 172.19.0.3:43707 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:59:43 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035943-0003/1 on worker-20261030035441-172.19.0.4-41111 (172.19.0.4:41111) with 2 core(s)
+26/10/30 03:59:43 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035943-0003/1 on hostPort 172.19.0.4:41111 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:59:43 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 36857.
+26/10/30 03:59:43 INFO NettyBlockTransferService: Server created on a22018e0182f:36857
+26/10/30 03:59:43 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/30 03:59:44 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, a22018e0182f, 36857, None)
+26/10/30 03:59:44 INFO BlockManagerMasterEndpoint: Registering block manager a22018e0182f:36857 with 434.4 MiB RAM, BlockManagerId(driver, a22018e0182f, 36857, None)
+26/10/30 03:59:44 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035943-0003/0 is now RUNNING
+26/10/30 03:59:44 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035943-0003/1 is now RUNNING
+26/10/30 03:59:44 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, a22018e0182f, 36857, None)
+26/10/30 03:59:44 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, a22018e0182f, 36857, None)
+26/10/30 03:59:45 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/10/30 03:59:46 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/10/30 03:59:46 INFO SharedState: Warehouse path is 'file:/opt/bitnami/spark/spark-warehouse'.
+26/10/30 03:59:51 INFO InMemoryFileIndex: It took 339 ms to list leaf files for 1 paths.
+26/10/30 03:59:56 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.4:33796) with ID 1,  ResourceProfileId 0
+26/10/30 03:59:56 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.3:36844) with ID 0,  ResourceProfileId 0
+26/10/30 03:59:56 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.3:44749 with 1048.8 MiB RAM, BlockManagerId(0, 172.19.0.3, 44749, None)
+26/10/30 03:59:56 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.4:35007 with 1048.8 MiB RAM, BlockManagerId(1, 172.19.0.4, 35007, None)
+26/10/30 03:59:56 INFO FileSourceStrategy: Pushed Filters: 
+26/10/30 03:59:56 INFO FileSourceStrategy: Post-Scan Filters: 
+26/10/30 03:59:57 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 200.5 KiB, free 434.2 MiB)
+26/10/30 03:59:57 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.6 KiB, free 434.2 MiB)
+26/10/30 03:59:57 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on a22018e0182f:36857 (size: 34.6 KiB, free: 434.4 MiB)
+26/10/30 03:59:57 INFO SparkContext: Created broadcast 0 from collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536
+26/10/30 03:59:57 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 03:59:58 INFO SparkContext: Starting job: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536
+26/10/30 03:59:58 INFO DAGScheduler: Got job 0 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536) with 1 output partitions
+26/10/30 03:59:58 INFO DAGScheduler: Final stage: ResultStage 0 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536)
+26/10/30 03:59:58 INFO DAGScheduler: Parents of final stage: List()
+26/10/30 03:59:58 INFO DAGScheduler: Missing parents: List()
+26/10/30 03:59:58 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[2] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536), which has no missing parents
+26/10/30 03:59:58 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 12.5 KiB, free 434.2 MiB)
+26/10/30 03:59:58 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.5 KiB, free 434.2 MiB)
+26/10/30 03:59:58 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on a22018e0182f:36857 (size: 6.5 KiB, free: 434.4 MiB)
+26/10/30 03:59:58 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:59:58 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[2] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536) (first 15 tasks are for partitions Vector(0))
+26/10/30 03:59:58 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/10/30 03:59:58 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.19.0.3, executor 0, partition 0, PROCESS_LOCAL, 8414 bytes) 
+26/10/30 03:59:59 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.19.0.3:44749 (size: 6.5 KiB, free: 1048.8 MiB)
+26/10/30 04:00:01 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.19.0.3:44749 (size: 34.6 KiB, free: 1048.8 MiB)
+26/10/30 04:00:02 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 4388 ms on 172.19.0.3 (executor 0) (1/1)
+26/10/30 04:00:02 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/10/30 04:00:02 INFO DAGScheduler: ResultStage 0 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536) finished in 4.569 s
+26/10/30 04:00:02 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/10/30 04:00:02 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/10/30 04:00:02 INFO DAGScheduler: Job 0 finished: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:536, took 4.667742 s
+26/10/30 04:00:02 INFO InMemoryFileIndex: It took 9 ms to list leaf files for 1 paths.
+26/10/30 04:00:02 INFO FileSourceStrategy: Pushed Filters: 
+26/10/30 04:00:02 INFO FileSourceStrategy: Post-Scan Filters: 
+26/10/30 04:00:03 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 200.5 KiB, free 434.0 MiB)
+26/10/30 04:00:03 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 34.7 KiB, free 433.9 MiB)
+26/10/30 04:00:03 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on a22018e0182f:36857 (size: 34.7 KiB, free: 434.3 MiB)
+26/10/30 04:00:03 INFO SparkContext: Created broadcast 2 from collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541
+26/10/30 04:00:03 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 04:00:03 INFO SparkContext: Starting job: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541
+26/10/30 04:00:03 INFO DAGScheduler: Got job 1 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541) with 1 output partitions
+26/10/30 04:00:03 INFO DAGScheduler: Final stage: ResultStage 1 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541)
+26/10/30 04:00:03 INFO DAGScheduler: Parents of final stage: List()
+26/10/30 04:00:03 INFO DAGScheduler: Missing parents: List()
+26/10/30 04:00:03 INFO DAGScheduler: Submitting ResultStage 1 (MapPartitionsRDD[5] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541), which has no missing parents
+26/10/30 04:00:03 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 12.5 KiB, free 433.9 MiB)
+26/10/30 04:00:03 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 6.5 KiB, free 433.9 MiB)
+26/10/30 04:00:03 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on a22018e0182f:36857 (size: 6.5 KiB, free: 434.3 MiB)
+26/10/30 04:00:03 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1585
+26/10/30 04:00:03 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 1 (MapPartitionsRDD[5] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541) (first 15 tasks are for partitions Vector(0))
+26/10/30 04:00:03 INFO TaskSchedulerImpl: Adding task set 1.0 with 1 tasks resource profile 0
+26/10/30 04:00:03 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (172.19.0.4, executor 1, partition 0, PROCESS_LOCAL, 8414 bytes) 
+26/10/30 04:00:03 INFO BlockManagerInfo: Removed broadcast_1_piece0 on a22018e0182f:36857 in memory (size: 6.5 KiB, free: 434.3 MiB)
+26/10/30 04:00:03 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.19.0.3:44749 in memory (size: 6.5 KiB, free: 1048.8 MiB)
+26/10/30 04:00:03 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 172.19.0.4:35007 (size: 6.5 KiB, free: 1048.8 MiB)
+26/10/30 04:00:06 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 172.19.0.4:35007 (size: 34.7 KiB, free: 1048.8 MiB)
+26/10/30 04:00:06 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 3473 ms on 172.19.0.4 (executor 1) (1/1)
+26/10/30 04:00:06 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/10/30 04:00:06 INFO DAGScheduler: ResultStage 1 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541) finished in 3.506 s
+26/10/30 04:00:06 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/10/30 04:00:06 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+26/10/30 04:00:06 INFO DAGScheduler: Job 1 finished: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:541, took 3.520900 s
+26/10/30 04:00:06 INFO InMemoryFileIndex: It took 9 ms to list leaf files for 1 paths.
+26/10/30 04:00:06 INFO FileSourceStrategy: Pushed Filters: 
+26/10/30 04:00:06 INFO FileSourceStrategy: Post-Scan Filters: 
+26/10/30 04:00:06 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 200.5 KiB, free 433.7 MiB)
+26/10/30 04:00:06 INFO BlockManagerInfo: Removed broadcast_3_piece0 on a22018e0182f:36857 in memory (size: 6.5 KiB, free: 434.3 MiB)
+26/10/30 04:00:06 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 34.6 KiB, free 433.7 MiB)
+26/10/30 04:00:06 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on a22018e0182f:36857 (size: 34.6 KiB, free: 434.3 MiB)
+26/10/30 04:00:06 INFO SparkContext: Created broadcast 4 from collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546
+26/10/30 04:00:06 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 04:00:06 INFO BlockManagerInfo: Removed broadcast_3_piece0 on 172.19.0.4:35007 in memory (size: 6.5 KiB, free: 1048.8 MiB)
+26/10/30 04:00:06 INFO SparkContext: Starting job: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546
+26/10/30 04:00:06 INFO DAGScheduler: Got job 2 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546) with 1 output partitions
+26/10/30 04:00:06 INFO DAGScheduler: Final stage: ResultStage 2 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546)
+26/10/30 04:00:06 INFO DAGScheduler: Parents of final stage: List()
+26/10/30 04:00:06 INFO DAGScheduler: Missing parents: List()
+26/10/30 04:00:06 INFO DAGScheduler: Submitting ResultStage 2 (MapPartitionsRDD[8] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546), which has no missing parents
+26/10/30 04:00:06 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 12.5 KiB, free 433.7 MiB)
+26/10/30 04:00:07 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 6.5 KiB, free 433.7 MiB)
+26/10/30 04:00:07 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on a22018e0182f:36857 (size: 6.5 KiB, free: 434.3 MiB)
+26/10/30 04:00:07 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+26/10/30 04:00:07 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 2 (MapPartitionsRDD[8] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546) (first 15 tasks are for partitions Vector(0))
+26/10/30 04:00:07 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+26/10/30 04:00:07 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 2) (172.19.0.4, executor 1, partition 0, PROCESS_LOCAL, 8414 bytes) 
+26/10/30 04:00:07 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 172.19.0.4:35007 (size: 6.5 KiB, free: 1048.8 MiB)
+26/10/30 04:00:07 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 172.19.0.4:35007 (size: 34.6 KiB, free: 1048.7 MiB)
+26/10/30 04:00:08 WARN TaskSetManager: Lost task 0.0 in stage 2.0 (TID 2) (172.19.0.4 executor 1): org.apache.spark.SparkException: [MALFORMED_RECORD_IN_PARSING.WITHOUT_SUGGESTION] Malformed records are detected in record parsing: [1789725602000000,Garmin_Forerunner,XC_Skiing,null,15.0,190.0,4.5].
+Parse Mode: FAILFAST. To process malformed records as null result, try setting the option 'mode' as 'PERMISSIVE'. 
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.malformedRecordsDetectedInRecordParsingError(QueryExecutionErrors.scala:1610)
+	at org.apache.spark.sql.catalyst.util.FailureSafeParser.parse(FailureSafeParser.scala:79)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser$.$anonfun$parseIterator$2(UnivocityParser.scala:456)
+	at scala.collection.Iterator$$anon$11.nextCur(Iterator.scala:486)
+	at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:492)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:129)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$getByteArrayRdd$1(SparkPlan.scala:388)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:893)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:893)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.sql.catalyst.util.BadRecordException: java.lang.NumberFormatException: For input string: "BROKEN_HR"
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.org$apache$spark$sql$catalyst$csv$UnivocityParser$$convert(UnivocityParser.scala:365)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$parse$2(UnivocityParser.scala:307)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser$.$anonfun$parseIterator$1(UnivocityParser.scala:452)
+	at org.apache.spark.sql.catalyst.util.FailureSafeParser.parse(FailureSafeParser.scala:60)
+	... 23 more
+Caused by: java.lang.NumberFormatException: For input string: "BROKEN_HR"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at scala.collection.immutable.StringLike.toInt(StringLike.scala:310)
+	at scala.collection.immutable.StringLike.toInt$(StringLike.scala:310)
+	at scala.collection.immutable.StringOps.toInt(StringOps.scala:33)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$6(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$6$adapted(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.nullSafeDatum(UnivocityParser.scala:291)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$5(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.org$apache$spark$sql$catalyst$csv$UnivocityParser$$convert(UnivocityParser.scala:346)
+	... 26 more
+
+26/10/30 04:00:08 INFO TaskSetManager: Starting task 0.1 in stage 2.0 (TID 3) (172.19.0.3, executor 0, partition 0, PROCESS_LOCAL, 8414 bytes) 
+26/10/30 04:00:08 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 172.19.0.3:44749 (size: 6.5 KiB, free: 1048.8 MiB)
+26/10/30 04:00:08 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 172.19.0.3:44749 (size: 34.6 KiB, free: 1048.7 MiB)
+26/10/30 04:00:09 INFO TaskSetManager: Lost task 0.1 in stage 2.0 (TID 3) on 172.19.0.3, executor 0: org.apache.spark.SparkException ([MALFORMED_RECORD_IN_PARSING.WITHOUT_SUGGESTION] Malformed records are detected in record parsing: [1789725602000000,Garmin_Forerunner,XC_Skiing,null,15.0,190.0,4.5].
+Parse Mode: FAILFAST. To process malformed records as null result, try setting the option 'mode' as 'PERMISSIVE'. ) [duplicate 1]
+26/10/30 04:00:09 INFO TaskSetManager: Starting task 0.2 in stage 2.0 (TID 4) (172.19.0.3, executor 0, partition 0, PROCESS_LOCAL, 8414 bytes) 
+26/10/30 04:00:09 INFO TaskSetManager: Lost task 0.2 in stage 2.0 (TID 4) on 172.19.0.3, executor 0: org.apache.spark.SparkException ([MALFORMED_RECORD_IN_PARSING.WITHOUT_SUGGESTION] Malformed records are detected in record parsing: [1789725602000000,Garmin_Forerunner,XC_Skiing,null,15.0,190.0,4.5].
+Parse Mode: FAILFAST. To process malformed records as null result, try setting the option 'mode' as 'PERMISSIVE'. ) [duplicate 2]
+26/10/30 04:00:09 INFO TaskSetManager: Starting task 0.3 in stage 2.0 (TID 5) (172.19.0.3, executor 0, partition 0, PROCESS_LOCAL, 8414 bytes) 
+26/10/30 04:00:09 INFO TaskSetManager: Lost task 0.3 in stage 2.0 (TID 5) on 172.19.0.3, executor 0: org.apache.spark.SparkException ([MALFORMED_RECORD_IN_PARSING.WITHOUT_SUGGESTION] Malformed records are detected in record parsing: [1789725602000000,Garmin_Forerunner,XC_Skiing,null,15.0,190.0,4.5].
+Parse Mode: FAILFAST. To process malformed records as null result, try setting the option 'mode' as 'PERMISSIVE'. ) [duplicate 3]
+26/10/30 04:00:09 ERROR TaskSetManager: Task 0 in stage 2.0 failed 4 times; aborting job
+26/10/30 04:00:09 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/10/30 04:00:09 INFO TaskSchedulerImpl: Cancelling stage 2
+26/10/30 04:00:09 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage cancelled: Job aborted due to stage failure: Task 0 in stage 2.0 failed 4 times, most recent failure: Lost task 0.3 in stage 2.0 (TID 5) (172.19.0.3 executor 0): org.apache.spark.SparkException: [MALFORMED_RECORD_IN_PARSING.WITHOUT_SUGGESTION] Malformed records are detected in record parsing: [1789725602000000,Garmin_Forerunner,XC_Skiing,null,15.0,190.0,4.5].
+Parse Mode: FAILFAST. To process malformed records as null result, try setting the option 'mode' as 'PERMISSIVE'. 
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.malformedRecordsDetectedInRecordParsingError(QueryExecutionErrors.scala:1610)
+	at org.apache.spark.sql.catalyst.util.FailureSafeParser.parse(FailureSafeParser.scala:79)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser$.$anonfun$parseIterator$2(UnivocityParser.scala:456)
+	at scala.collection.Iterator$$anon$11.nextCur(Iterator.scala:486)
+	at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:492)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:129)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$getByteArrayRdd$1(SparkPlan.scala:388)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:893)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:893)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.sql.catalyst.util.BadRecordException: java.lang.NumberFormatException: For input string: "BROKEN_HR"
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.org$apache$spark$sql$catalyst$csv$UnivocityParser$$convert(UnivocityParser.scala:365)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$parse$2(UnivocityParser.scala:307)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser$.$anonfun$parseIterator$1(UnivocityParser.scala:452)
+	at org.apache.spark.sql.catalyst.util.FailureSafeParser.parse(FailureSafeParser.scala:60)
+	... 23 more
+Caused by: java.lang.NumberFormatException: For input string: "BROKEN_HR"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at scala.collection.immutable.StringLike.toInt(StringLike.scala:310)
+	at scala.collection.immutable.StringLike.toInt$(StringLike.scala:310)
+	at scala.collection.immutable.StringOps.toInt(StringOps.scala:33)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$6(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$6$adapted(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.nullSafeDatum(UnivocityParser.scala:291)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$5(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.org$apache$spark$sql$catalyst$csv$UnivocityParser$$convert(UnivocityParser.scala:346)
+	... 26 more
+
+Driver stacktrace:
+26/10/30 04:00:09 INFO DAGScheduler: ResultStage 2 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546) failed in 2.815 s due to Job aborted due to stage failure: Task 0 in stage 2.0 failed 4 times, most recent failure: Lost task 0.3 in stage 2.0 (TID 5) (172.19.0.3 executor 0): org.apache.spark.SparkException: [MALFORMED_RECORD_IN_PARSING.WITHOUT_SUGGESTION] Malformed records are detected in record parsing: [1789725602000000,Garmin_Forerunner,XC_Skiing,null,15.0,190.0,4.5].
+Parse Mode: FAILFAST. To process malformed records as null result, try setting the option 'mode' as 'PERMISSIVE'. 
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.malformedRecordsDetectedInRecordParsingError(QueryExecutionErrors.scala:1610)
+	at org.apache.spark.sql.catalyst.util.FailureSafeParser.parse(FailureSafeParser.scala:79)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser$.$anonfun$parseIterator$2(UnivocityParser.scala:456)
+	at scala.collection.Iterator$$anon$11.nextCur(Iterator.scala:486)
+	at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:492)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:129)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$getByteArrayRdd$1(SparkPlan.scala:388)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:893)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:893)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.sql.catalyst.util.BadRecordException: java.lang.NumberFormatException: For input string: "BROKEN_HR"
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.org$apache$spark$sql$catalyst$csv$UnivocityParser$$convert(UnivocityParser.scala:365)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$parse$2(UnivocityParser.scala:307)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser$.$anonfun$parseIterator$1(UnivocityParser.scala:452)
+	at org.apache.spark.sql.catalyst.util.FailureSafeParser.parse(FailureSafeParser.scala:60)
+	... 23 more
+Caused by: java.lang.NumberFormatException: For input string: "BROKEN_HR"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at scala.collection.immutable.StringLike.toInt(StringLike.scala:310)
+	at scala.collection.immutable.StringLike.toInt$(StringLike.scala:310)
+	at scala.collection.immutable.StringOps.toInt(StringOps.scala:33)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$6(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$6$adapted(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.nullSafeDatum(UnivocityParser.scala:291)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.$anonfun$makeConverter$5(UnivocityParser.scala:189)
+	at org.apache.spark.sql.catalyst.csv.UnivocityParser.org$apache$spark$sql$catalyst$csv$UnivocityParser$$convert(UnivocityParser.scala:346)
+	... 26 more
+
+Driver stacktrace:
+26/10/30 04:00:09 INFO DAGScheduler: Job 2 failed: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:546, took 2.832101 s
+
+=== РЕЗУЛЬТАТ ТЕСТА T10: PASS ===
+  PERMISSIVE_rows                   : 10 (null_hr=1, null_speed=1)
+  DROPMALFORMED_rows                : 8
+  FAILFAST_aborted_correctly        : True
+26/10/30 04:00:10 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/10/30 04:00:10 INFO SparkUI: Stopped Spark web UI at http://a22018e0182f:4040
+26/10/30 04:00:10 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/10/30 04:00:10 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/10/30 04:00:10 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/10/30 04:00:10 INFO MemoryStore: MemoryStore cleared
+26/10/30 04:00:10 INFO BlockManager: BlockManager stopped
+26/10/30 04:00:10 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/10/30 04:00:10 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/10/30 04:00:10 INFO SparkContext: Successfully stopped SparkContext
+26/10/30 04:00:10 INFO ShutdownHookManager: Shutdown hook called
+26/10/30 04:00:10 INFO ShutdownHookManager: Deleting directory /tmp/spark-b7b5ca7a-a7f3-4e65-aa76-d30233659118
+26/10/30 04:00:10 INFO ShutdownHookManager: Deleting directory /tmp/localPyFiles-3d13c34d-10d5-4ace-8bd5-266f04cc6159
+26/10/30 04:00:10 INFO ShutdownHookManager: Deleting directory /tmp/spark-f5570e87-2376-465b-8cae-db7ab8f4e39a
+26/10/30 04:00:10 INFO ShutdownHookManager: Deleting directory /tmp/spark-b7b5ca7a-a7f3-4e65-aa76-d30233659118/pyspark-9e306bfb-1988-487e-a59e-d602493c086c

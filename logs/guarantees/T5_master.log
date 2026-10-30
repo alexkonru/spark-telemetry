@@ -1,0 +1,307 @@
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.42 [0m[38;5;2mINFO [0m ==> 
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.43 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.43 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.43 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.44 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.44 [0m[38;5;2mINFO [0m ==> 
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.47 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.50 [0m[38;5;2mINFO [0m ==> Generating Spark configuration file...
+spark-master  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.52 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.52 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-master  | 
+spark-master  | [38;5;6mspark [38;5;5m03:46:23.55 [0m[38;5;2mINFO [0m ==> ** Starting Spark in master mode **
+spark-master  | starting org.apache.spark.deploy.master.Master, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.master.Master-1-80f77f4ead9f.out
+spark-master  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Dspark.deploy.recoveryMode=FILESYSTEM -Dspark.deploy.recoveryDirectory=/opt/bitnami/spark/out/master_recovery -Xmx1g org.apache.spark.deploy.master.Master --host 80f77f4ead9f --port 7077 --webui-port 8080
+spark-master  | ========================================
+spark-master  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-master  | 26/10/30 03:46:27 INFO Master: Started daemon with process name: 38@80f77f4ead9f
+spark-master  | 26/10/30 03:46:27 INFO SignalUtils: Registering signal handler for TERM
+spark-master  | 26/10/30 03:46:27 INFO SignalUtils: Registering signal handler for HUP
+spark-master  | 26/10/30 03:46:27 INFO SignalUtils: Registering signal handler for INT
+spark-master  | 26/10/30 03:46:27 INFO SecurityManager: Changing view acls to: spark
+spark-master  | 26/10/30 03:46:27 INFO SecurityManager: Changing modify acls to: spark
+spark-master  | 26/10/30 03:46:27 INFO SecurityManager: Changing view acls groups to: 
+spark-master  | 26/10/30 03:46:27 INFO SecurityManager: Changing modify acls groups to: 
+spark-master  | 26/10/30 03:46:27 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-master  | 26/10/30 03:46:28 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-master  | 26/10/30 03:46:28 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+spark-master  | 26/10/30 03:46:29 INFO Master: Starting Spark master at spark://80f77f4ead9f:7077
+spark-master  | 26/10/30 03:46:29 INFO Master: Running Spark version 3.5.1
+spark-master  | 26/10/30 03:46:29 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+spark-master  | 26/10/30 03:46:29 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+spark-master  | 26/10/30 03:46:29 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://80f77f4ead9f:8080
+spark-master  | 26/10/30 03:46:29 INFO FileSystemRecoveryModeFactory: Persisting recovery state to directory: /opt/bitnami/spark/out/master_recovery
+spark-master  | 26/10/30 03:46:29 INFO Master: I have been elected leader! New state: ALIVE
+spark-master  | 26/10/30 03:46:33 INFO Master: 172.19.0.2:52540 got disassociated, removing it.
+spark-master  | 26/10/30 03:46:38 INFO Master: 172.19.0.2:43028 got disassociated, removing it.
+spark-master  | 26/10/30 03:46:42 INFO Master: Registering worker 172.19.0.3:43707 with 2 cores, 2.0 GiB RAM
+spark-master  | 26/10/30 03:46:42 INFO Master: Registering worker 172.19.0.4:39903 with 2 cores, 2.0 GiB RAM
+spark-master  | 26/10/30 03:46:43 INFO Master: 172.19.0.2:43038 got disassociated, removing it.
+spark-master  | 26/10/30 03:46:44 INFO Master: 172.19.0.4:39710 got disassociated, removing it.
+spark-master  | 26/10/30 03:46:44 INFO Master: 172.19.0.4:39903 got disassociated, removing it.
+spark-master  | 26/10/30 03:46:44 INFO Master: Removing worker worker-20261030034641-172.19.0.4-39903 on 172.19.0.4:39903
+spark-master  | 26/10/30 03:46:44 INFO Master: Telling app of lost worker: worker-20261030034641-172.19.0.4-39903
+spark-master  | 26/10/30 03:46:48 INFO Master: 172.19.0.2:57512 got disassociated, removing it.
+spark-master  | 26/10/30 03:46:51 INFO Master: Registering worker 172.19.0.4:41313 with 2 cores, 2.0 GiB RAM
+spark-master  | 26/10/30 03:46:53 INFO Master: 172.19.0.2:57518 got disassociated, removing it.
+spark-master  | 26/10/30 03:46:59 INFO Master: 172.19.0.2:48026 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:02 INFO Master: Registering app SparkGuaranteeTest-T1
+spark-master  | 26/10/30 03:47:02 INFO Master: Registered app SparkGuaranteeTest-T1 with ID app-20261030034702-0000
+spark-master  | 26/10/30 03:47:02 INFO Master: Start scheduling for app app-20261030034702-0000 with rpId: 0
+spark-master  | 26/10/30 03:47:02 INFO Master: Launching executor app-20261030034702-0000/0 on worker worker-20261030034650-172.19.0.4-41313
+spark-master  | 26/10/30 03:47:02 INFO Master: Launching executor app-20261030034702-0000/1 on worker worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:47:03 INFO Master: Start scheduling for app app-20261030034702-0000 with rpId: 0
+spark-master  | 26/10/30 03:47:03 INFO Master: Start scheduling for app app-20261030034702-0000 with rpId: 0
+spark-master  | 26/10/30 03:47:04 INFO Master: 172.19.0.2:48038 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:09 INFO Master: 172.19.0.2:48794 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:14 INFO Master: 172.19.0.2:48808 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:19 INFO Master: 172.19.0.2:50710 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:24 INFO Master: 172.19.0.2:50722 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:30 INFO Master: 172.19.0.2:37214 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:35 INFO Master: 172.19.0.2:40670 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:40 INFO Master: 172.19.0.2:40686 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:45 INFO Master: 172.19.0.2:38112 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:50 INFO Master: 172.19.0.2:38122 got disassociated, removing it.
+spark-master  | 26/10/30 03:47:55 INFO Master: 172.19.0.2:46632 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:00 INFO Master: 172.19.0.2:46640 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:01 INFO Master: Received unregister request from application app-20261030034702-0000
+spark-master  | 26/10/30 03:48:01 INFO Master: Removing app app-20261030034702-0000
+spark-master  | 26/10/30 03:48:01 INFO Master: 172.19.0.5:35218 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:01 INFO Master: cd9448129a37:36709 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:01 WARN Master: Got status update for unknown executor app-20261030034702-0000/1
+spark-master  | 26/10/30 03:48:01 WARN Master: Got status update for unknown executor app-20261030034702-0000/0
+spark-master  | 26/10/30 03:48:05 INFO Master: 172.19.0.2:56058 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:10 INFO Master: 172.19.0.2:56060 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:12 INFO Master: Registering app SparkGuaranteeTest-T1_NEG
+spark-master  | 26/10/30 03:48:12 INFO Master: Registered app SparkGuaranteeTest-T1_NEG with ID app-20261030034812-0001
+spark-master  | 26/10/30 03:48:12 INFO Master: Start scheduling for app app-20261030034812-0001 with rpId: 0
+spark-master  | 26/10/30 03:48:12 INFO Master: Launching executor app-20261030034812-0001/0 on worker worker-20261030034650-172.19.0.4-41313
+spark-master  | 26/10/30 03:48:12 INFO Master: Launching executor app-20261030034812-0001/1 on worker worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:48:12 INFO Master: Start scheduling for app app-20261030034812-0001 with rpId: 0
+spark-master  | 26/10/30 03:48:12 INFO Master: Start scheduling for app app-20261030034812-0001 with rpId: 0
+spark-master  | 26/10/30 03:48:16 INFO Master: 172.19.0.2:41388 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:21 INFO Master: 172.19.0.2:41390 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:26 INFO Master: 172.19.0.2:57156 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:31 INFO Master: 172.19.0.2:57164 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:36 INFO Master: 172.19.0.2:47660 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:41 INFO Master: 172.19.0.2:47670 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:46 INFO Master: 172.19.0.2:55088 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:52 INFO Master: 172.19.0.2:55100 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:53 INFO Master: Received unregister request from application app-20261030034812-0001
+spark-master  | 26/10/30 03:48:53 INFO Master: Removing app app-20261030034812-0001
+spark-master  | 26/10/30 03:48:53 INFO Master: 172.19.0.5:56520 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:53 INFO Master: 7955ee1835b9:46779 got disassociated, removing it.
+spark-master  | 26/10/30 03:48:53 WARN Master: Got status update for unknown executor app-20261030034812-0001/1
+spark-master  | 26/10/30 03:48:53 WARN Master: Got status update for unknown executor app-20261030034812-0001/0
+spark-master  | 26/10/30 03:48:57 INFO Master: 172.19.0.2:47884 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:02 INFO Master: 172.19.0.2:47900 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:05 INFO Master: Registering app SparkGuaranteeTest-T2
+spark-master  | 26/10/30 03:49:05 INFO Master: Registered app SparkGuaranteeTest-T2 with ID app-20261030034905-0002
+spark-master  | 26/10/30 03:49:05 INFO Master: Start scheduling for app app-20261030034905-0002 with rpId: 0
+spark-master  | 26/10/30 03:49:05 INFO Master: Launching executor app-20261030034905-0002/0 on worker worker-20261030034650-172.19.0.4-41313
+spark-master  | 26/10/30 03:49:05 INFO Master: Launching executor app-20261030034905-0002/1 on worker worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:49:05 INFO Master: Start scheduling for app app-20261030034905-0002 with rpId: 0
+spark-master  | 26/10/30 03:49:05 INFO Master: Start scheduling for app app-20261030034905-0002 with rpId: 0
+spark-master  | 26/10/30 03:49:07 INFO Master: 172.19.0.2:56886 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:12 INFO Master: 172.19.0.2:56888 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:17 INFO Master: 172.19.0.2:38232 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:23 INFO Master: 172.19.0.2:38238 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:28 INFO Master: 172.19.0.2:38214 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:33 INFO Master: 172.19.0.2:38216 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:38 INFO Master: 172.19.0.2:56022 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:44 INFO Master: 172.19.0.2:56030 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:49 INFO Master: 172.19.0.2:45300 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:54 INFO Master: 172.19.0.2:45306 got disassociated, removing it.
+spark-master  | 26/10/30 03:49:59 INFO Master: 172.19.0.2:41814 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:00 INFO Master: Application app-20261030034905-0002 requests to kill executors: 0
+spark-master  | 26/10/30 03:50:00 INFO Master: Start scheduling for app app-20261030034905-0002 with rpId: 0
+spark-master  | 26/10/30 03:50:00 INFO Master: Launching executor app-20261030034905-0002/2 on worker worker-20261030034650-172.19.0.4-41313
+spark-master  | 26/10/30 03:50:04 INFO Master: 172.19.0.2:41828 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:09 INFO Master: 172.19.0.2:58492 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:15 INFO Master: 172.19.0.2:39632 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:20 INFO Master: 172.19.0.2:39644 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:25 INFO Master: 172.19.0.2:59268 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:30 INFO Master: 172.19.0.2:59274 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:30 INFO Master: Received unregister request from application app-20261030034905-0002
+spark-master  | 26/10/30 03:50:30 INFO Master: Removing app app-20261030034905-0002
+spark-master  | 26/10/30 03:50:31 INFO Master: 172.19.0.5:47224 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:31 INFO Master: 846a7a406166:38937 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:31 WARN Master: Got status update for unknown executor app-20261030034905-0002/1
+spark-master  | 26/10/30 03:50:33 WARN Master: Got status update for unknown executor app-20261030034905-0002/2
+spark-master  | 26/10/30 03:50:33 WARN Master: Got status update for unknown executor app-20261030034905-0002/2
+spark-master  | 26/10/30 03:50:35 WARN Master: Got status update for unknown executor app-20261030034905-0002/0
+spark-master  | 26/10/30 03:50:35 INFO Master: 172.19.0.2:50756 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:40 INFO Master: 172.19.0.2:50772 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:43 INFO Master: 172.19.0.4:46326 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:43 INFO Master: 172.19.0.4:41313 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:43 INFO Master: Removing worker worker-20261030034650-172.19.0.4-41313 on 172.19.0.4:41313
+spark-master  | 26/10/30 03:50:43 INFO Master: Telling app of lost worker: worker-20261030034650-172.19.0.4-41313
+spark-master  | 26/10/30 03:50:45 INFO Master: 172.19.0.2:50974 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:50 INFO Master: 172.19.0.2:50980 got disassociated, removing it.
+spark-master  | 26/10/30 03:50:51 INFO Master: Registering worker 172.19.0.4:35753 with 2 cores, 2.0 GiB RAM
+spark-master  | 26/10/30 03:50:56 INFO Master: 172.19.0.2:47446 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:01 INFO Master: 172.19.0.2:47460 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:04 INFO Master: Registering app SparkGuaranteeTest-T3
+spark-master  | 26/10/30 03:51:04 INFO Master: Registered app SparkGuaranteeTest-T3 with ID app-20261030035104-0003
+spark-master  | 26/10/30 03:51:04 INFO Master: Start scheduling for app app-20261030035104-0003 with rpId: 0
+spark-master  | 26/10/30 03:51:04 INFO Master: Launching executor app-20261030035104-0003/0 on worker worker-20261030035050-172.19.0.4-35753
+spark-master  | 26/10/30 03:51:04 INFO Master: Launching executor app-20261030035104-0003/1 on worker worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:51:04 INFO Master: Start scheduling for app app-20261030035104-0003 with rpId: 0
+spark-master  | 26/10/30 03:51:05 INFO Master: Start scheduling for app app-20261030035104-0003 with rpId: 0
+spark-master  | 26/10/30 03:51:06 INFO Master: 172.19.0.2:60486 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:11 INFO Master: 172.19.0.2:60492 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:16 INFO Master: 172.19.0.2:49178 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:22 INFO Master: 172.19.0.2:49190 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:27 INFO Master: 172.19.0.2:60232 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:32 INFO Master: 172.19.0.2:60240 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:37 INFO Master: 172.19.0.2:59410 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:42 INFO Master: 172.19.0.2:59418 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:47 INFO Master: 172.19.0.2:45340 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:53 INFO Master: 172.19.0.2:45356 got disassociated, removing it.
+spark-master  | 26/10/30 03:51:59 INFO Master: 172.19.0.2:38670 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:04 INFO Master: 172.19.0.2:38686 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:09 INFO Master: 172.19.0.2:37102 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:14 INFO Master: 172.19.0.2:37114 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:15 INFO Master: Application app-20261030035104-0003 requests to kill executors: 0
+spark-master  | 26/10/30 03:52:15 INFO Master: Start scheduling for app app-20261030035104-0003 with rpId: 0
+spark-master  | 26/10/30 03:52:15 INFO Master: Launching executor app-20261030035104-0003/2 on worker worker-20261030035050-172.19.0.4-35753
+spark-master  | 26/10/30 03:52:19 INFO Master: 172.19.0.2:35206 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:24 INFO Master: 172.19.0.2:35218 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:29 INFO Master: 172.19.0.2:51426 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:34 INFO Master: 172.19.0.2:51442 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:39 INFO Master: 172.19.0.2:46612 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:42 INFO Master: Received unregister request from application app-20261030035104-0003
+spark-master  | 26/10/30 03:52:42 INFO Master: Removing app app-20261030035104-0003
+spark-master  | 26/10/30 03:52:42 INFO Master: 172.19.0.5:50146 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:42 INFO Master: 08fe90dd3619:46659 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:43 WARN Master: Got status update for unknown executor app-20261030035104-0003/1
+spark-master  | 26/10/30 03:52:45 INFO Master: 172.19.0.2:59842 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:50 INFO Master: 172.19.0.2:59848 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:54 INFO Master: 172.19.0.4:60934 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:54 INFO Master: 172.19.0.4:35753 got disassociated, removing it.
+spark-master  | 26/10/30 03:52:54 INFO Master: Removing worker worker-20261030035050-172.19.0.4-35753 on 172.19.0.4:35753
+spark-master  | 26/10/30 03:52:54 INFO Master: Telling app of lost worker: worker-20261030035050-172.19.0.4-35753
+spark-master  | 26/10/30 03:52:55 INFO Master: 172.19.0.2:46594 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:00 INFO Master: 172.19.0.2:46600 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:03 INFO Master: Registering worker 172.19.0.4:45029 with 2 cores, 2.0 GiB RAM
+spark-master  | 26/10/30 03:53:05 INFO Master: 172.19.0.2:51370 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:10 INFO Master: 172.19.0.2:51384 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:15 INFO Master: 172.19.0.2:37018 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:16 INFO Master: Registering app SparkGuaranteeTest-T4
+spark-master  | 26/10/30 03:53:16 INFO Master: Registered app SparkGuaranteeTest-T4 with ID app-20261030035316-0004
+spark-master  | 26/10/30 03:53:16 INFO Master: Start scheduling for app app-20261030035316-0004 with rpId: 0
+spark-master  | 26/10/30 03:53:16 INFO Master: Launching executor app-20261030035316-0004/0 on worker worker-20261030035302-172.19.0.4-45029
+spark-master  | 26/10/30 03:53:16 INFO Master: Launching executor app-20261030035316-0004/1 on worker worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:53:16 INFO Master: Start scheduling for app app-20261030035316-0004 with rpId: 0
+spark-master  | 26/10/30 03:53:16 INFO Master: Start scheduling for app app-20261030035316-0004 with rpId: 0
+spark-master  | 26/10/30 03:53:20 INFO Master: 172.19.0.2:37034 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:26 INFO Master: 172.19.0.2:60594 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:31 INFO Master: 172.19.0.2:60602 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:36 INFO Master: 172.19.0.2:59436 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:41 INFO Master: 172.19.0.2:59442 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:47 INFO Master: 172.19.0.2:60858 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:52 INFO Master: 172.19.0.2:60864 got disassociated, removing it.
+spark-master  | 26/10/30 03:53:57 INFO Master: 172.19.0.2:35768 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:03 INFO Master: 172.19.0.2:35776 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:08 INFO Master: 172.19.0.2:52572 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:13 INFO Master: 172.19.0.2:52576 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:17 INFO Master: Application app-20261030035316-0004 requests to kill executors: 0
+spark-master  | 26/10/30 03:54:17 INFO Master: Start scheduling for app app-20261030035316-0004 with rpId: 0
+spark-master  | 26/10/30 03:54:17 INFO Master: Launching executor app-20261030035316-0004/2 on worker worker-20261030035302-172.19.0.4-45029
+spark-master  | 26/10/30 03:54:18 INFO Master: 172.19.0.2:56238 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:22 INFO Master: Received unregister request from application app-20261030035316-0004
+spark-master  | 26/10/30 03:54:22 INFO Master: Removing app app-20261030035316-0004
+spark-master  | 26/10/30 03:54:22 INFO Master: 172.19.0.5:35946 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:22 INFO Master: 482b5d353fa4:43009 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:22 WARN Master: Got status update for unknown executor app-20261030035316-0004/1
+spark-master  | 26/10/30 03:54:23 INFO Master: 172.19.0.2:56248 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:28 INFO Master: 172.19.0.2:39448 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:30 WARN Master: Got status update for unknown executor app-20261030035316-0004/2
+spark-master  | 26/10/30 03:54:30 WARN Master: Got status update for unknown executor app-20261030035316-0004/2
+spark-master  | 26/10/30 03:54:30 WARN Master: Got status update for unknown executor app-20261030035316-0004/0
+spark-master  | 26/10/30 03:54:33 INFO Master: 172.19.0.2:39462 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:34 INFO Master: 172.19.0.4:50046 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:34 INFO Master: 172.19.0.4:45029 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:34 INFO Master: Removing worker worker-20261030035302-172.19.0.4-45029 on 172.19.0.4:45029
+spark-master  | 26/10/30 03:54:34 INFO Master: Telling app of lost worker: worker-20261030035302-172.19.0.4-45029
+spark-master  | 26/10/30 03:54:38 INFO Master: 172.19.0.2:40840 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:42 INFO Master: Registering worker 172.19.0.4:41111 with 2 cores, 2.0 GiB RAM
+spark-master  | 26/10/30 03:54:43 INFO Master: 172.19.0.2:40852 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:49 INFO Master: 172.19.0.2:42214 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:54 INFO Master: 172.19.0.2:42230 got disassociated, removing it.
+spark-master  | 26/10/30 03:54:56 INFO Master: Registering app SparkGuaranteeTest-T5
+spark-master  | 26/10/30 03:54:56 INFO Master: Registered app SparkGuaranteeTest-T5 with ID app-20261030035456-0005
+spark-master  | 26/10/30 03:54:56 INFO Master: Start scheduling for app app-20261030035456-0005 with rpId: 0
+spark-master  | 26/10/30 03:54:56 INFO Master: Launching executor app-20261030035456-0005/0 on worker worker-20261030035441-172.19.0.4-41111
+spark-master  | 26/10/30 03:54:56 INFO Master: Launching executor app-20261030035456-0005/1 on worker worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:54:56 INFO Master: Start scheduling for app app-20261030035456-0005 with rpId: 0
+spark-master  | 26/10/30 03:54:56 INFO Master: Start scheduling for app app-20261030035456-0005 with rpId: 0
+spark-master  | 26/10/30 03:54:59 INFO Master: 172.19.0.2:52098 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:04 INFO Master: 172.19.0.2:52112 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:09 INFO Master: 172.19.0.2:51954 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:14 INFO Master: 172.19.0.2:51962 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:20 INFO Master: 172.19.0.2:56140 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:25 INFO Master: 172.19.0.2:46420 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:30 INFO Master: 172.19.0.2:46426 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:35 INFO Master: 172.19.0.2:60848 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:40 INFO Master: 172.19.0.2:60858 got disassociated, removing it.
+spark-master  | 26/10/30 03:55:46 INFO Master: 172.19.0.2:43946 got disassociated, removing it.
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.01 [0m[38;5;2mINFO [0m ==> 
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.02 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.02 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.02 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.03 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.03 [0m[38;5;2mINFO [0m ==> 
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.06 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.09 [0m[38;5;2mINFO [0m ==> Detected mounted configuration file...
+spark-master  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.11 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.11 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-master  | 
+spark-master  | [38;5;6mspark [38;5;5m03:55:51.14 [0m[38;5;2mINFO [0m ==> ** Starting Spark in master mode **
+spark-master  | starting org.apache.spark.deploy.master.Master, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.master.Master-1-80f77f4ead9f.out
+spark-master  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Dspark.deploy.recoveryMode=FILESYSTEM -Dspark.deploy.recoveryDirectory=/opt/bitnami/spark/out/master_recovery -Xmx1g org.apache.spark.deploy.master.Master --host 80f77f4ead9f --port 7077 --webui-port 8080
+spark-master  | ========================================
+spark-master  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-master  | 26/10/30 03:55:58 INFO Master: Started daemon with process name: 37@80f77f4ead9f
+spark-master  | 26/10/30 03:55:58 INFO SignalUtils: Registering signal handler for TERM
+spark-master  | 26/10/30 03:55:58 INFO SignalUtils: Registering signal handler for HUP
+spark-master  | 26/10/30 03:55:58 INFO SignalUtils: Registering signal handler for INT
+spark-master  | 26/10/30 03:55:59 INFO SecurityManager: Changing view acls to: spark
+spark-master  | 26/10/30 03:55:59 INFO SecurityManager: Changing modify acls to: spark
+spark-master  | 26/10/30 03:55:59 INFO SecurityManager: Changing view acls groups to: 
+spark-master  | 26/10/30 03:55:59 INFO SecurityManager: Changing modify acls groups to: 
+spark-master  | 26/10/30 03:55:59 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-master  | 26/10/30 03:56:00 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-master  | 26/10/30 03:56:02 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+spark-master  | 26/10/30 03:56:02 INFO Master: Starting Spark master at spark://80f77f4ead9f:7077
+spark-master  | 26/10/30 03:56:02 INFO Master: Running Spark version 3.5.1
+spark-master  | 26/10/30 03:56:02 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+spark-master  | 26/10/30 03:56:03 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+spark-master  | 26/10/30 03:56:03 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://80f77f4ead9f:8080
+spark-master  | 26/10/30 03:56:04 INFO FileSystemRecoveryModeFactory: Persisting recovery state to directory: /opt/bitnami/spark/out/master_recovery
+spark-master  | 26/10/30 03:56:04 INFO Master: Registering worker 172.19.0.3:43707 with 2 cores, 2.0 GiB RAM
+spark-master  | 26/10/30 03:56:04 INFO Master: I have been elected leader! New state: RECOVERING
+spark-master  | 26/10/30 03:56:04 INFO Master: Trying to recover app: app-20261030035456-0005
+spark-master  | 26/10/30 03:56:04 INFO Master: Trying to recover worker: worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:56:04 INFO Master: Trying to recover worker: worker-20261030035441-172.19.0.4-41111
+spark-master  | 26/10/30 03:56:04 INFO TransportClientFactory: Successfully created connection to f654b67da2ee/172.19.0.5:39075 after 30 ms (0 ms spent in bootstraps)
+spark-master  | 26/10/30 03:56:04 INFO TransportClientFactory: Successfully created connection to /172.19.0.3:43707 after 29 ms (0 ms spent in bootstraps)
+spark-master  | 26/10/30 03:56:04 INFO TransportClientFactory: Successfully created connection to /172.19.0.4:41111 after 25 ms (0 ms spent in bootstraps)
+spark-master  | 26/10/30 03:56:04 INFO Master: Application has been re-registered: app-20261030035456-0005
+spark-master  | 26/10/30 03:56:04 INFO Master: Worker has been re-registered: worker-20261030034641-172.19.0.3-43707
+spark-master  | 26/10/30 03:56:04 INFO Master: Worker has been re-registered: worker-20261030035441-172.19.0.4-41111
+spark-master  | 26/10/30 03:56:04 INFO Master: Start scheduling for app app-20261030035456-0005 with rpId: 0
+spark-master  | 26/10/30 03:56:05 INFO Master: Recovery complete - resuming operations!
+spark-master  | 26/10/30 03:56:06 INFO Master: 172.19.0.2:48064 got disassociated, removing it.
+spark-master  | 26/10/30 03:56:11 INFO Master: 172.19.0.2:48076 got disassociated, removing it.
+spark-master  | 26/10/30 03:56:17 INFO Master: 172.19.0.2:37698 got disassociated, removing it.
+spark-master  | 26/10/30 03:56:22 INFO Master: 172.19.0.2:37710 got disassociated, removing it.
+spark-master  | 26/10/30 03:56:27 INFO Master: 172.19.0.2:38606 got disassociated, removing it.
+spark-master  | 26/10/30 03:56:27 INFO Master: Received unregister request from application app-20261030035456-0005
+spark-master  | 26/10/30 03:56:27 INFO Master: Removing app app-20261030035456-0005
+spark-master  | 26/10/30 03:56:28 INFO Master: f654b67da2ee:39075 got disassociated, removing it.
+spark-master  | 26/10/30 03:56:28 INFO Master: f654b67da2ee:39075 got disassociated, removing it.
+spark-master  | 26/10/30 03:56:28 WARN Master: Got status update for unknown executor app-20261030035456-0005/0
+spark-master  | 26/10/30 03:56:28 WARN Master: Got status update for unknown executor app-20261030035456-0005/1

@@ -1,0 +1,761 @@
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.65 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.65 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.66 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.66 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.26 [0m[38;5;2mINFO [0m ==> 
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.26 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.26 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.27 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.27 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.27 [0m[38;5;2mINFO [0m ==> 
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.29 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.32 [0m[38;5;2mINFO [0m ==> Generating Spark configuration file...
+spark-worker-1  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.34 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.67 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.67 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.70 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.74 [0m[38;5;2mINFO [0m ==> Generating Spark configuration file...
+spark-worker-2  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.75 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.76 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-worker-2  | 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:34.79 [0m[38;5;2mINFO [0m ==> ** Starting Spark in worker mode **
+spark-worker-2  | starting org.apache.spark.deploy.worker.Worker, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.worker.Worker-1-d0aae453c2be.out
+spark-worker-2  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.worker.Worker --webui-port 8081 spark://spark-master:7077
+spark-worker-2  | ========================================
+spark-worker-2  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-2  | 26/10/30 03:46:39 INFO Worker: Started daemon with process name: 36@d0aae453c2be
+spark-worker-2  | 26/10/30 03:46:39 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-2  | 26/10/30 03:46:39 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-2  | 26/10/30 03:46:39 INFO SignalUtils: Registering signal handler for INT
+spark-worker-2  | 26/10/30 03:46:39 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:46:39 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:46:39 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:46:39 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:46:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:46:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-2  | 26/10/30 03:46:41 INFO Utils: Successfully started service 'sparkWorker' on port 39903.
+spark-worker-2  | 26/10/30 03:46:41 INFO Worker: Worker decommissioning not enabled.
+spark-worker-2  | 26/10/30 03:46:41 INFO Worker: Starting Spark worker 172.19.0.4:39903 with 2 cores, 2.0 GiB RAM
+spark-worker-2  | 26/10/30 03:46:41 INFO Worker: Running Spark version 3.5.1
+spark-worker-2  | 26/10/30 03:46:41 INFO Worker: Spark home: /opt/bitnami/spark
+spark-worker-2  | 26/10/30 03:46:41 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:46:41 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-2  | 26/10/30 03:46:41 INFO ResourceUtils: ==============================================================
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.35 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-worker-1  | 
+spark-worker-1  | [38;5;6mspark [38;5;5m03:46:34.37 [0m[38;5;2mINFO [0m ==> ** Starting Spark in worker mode **
+spark-worker-1  | starting org.apache.spark.deploy.worker.Worker, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.worker.Worker-1-fd8521b7541a.out
+spark-worker-1  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.worker.Worker --webui-port 8081 spark://spark-master:7077
+spark-worker-1  | ========================================
+spark-worker-1  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-1  | 26/10/30 03:46:38 INFO Worker: Started daemon with process name: 36@fd8521b7541a
+spark-worker-1  | 26/10/30 03:46:39 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-1  | 26/10/30 03:46:39 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-1  | 26/10/30 03:46:39 INFO SignalUtils: Registering signal handler for INT
+spark-worker-1  | 26/10/30 03:46:39 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:46:39 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:46:41 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-2  | 26/10/30 03:46:42 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-2  | 26/10/30 03:46:42 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://d0aae453c2be:8081
+spark-worker-2  | 26/10/30 03:46:42 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-2  | 26/10/30 03:46:42 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 119 ms (0 ms spent in bootstraps)
+spark-worker-2  | 26/10/30 03:46:42 INFO Worker: Successfully registered with master spark://80f77f4ead9f:7077
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.48 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.48 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.49 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.49 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.50 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.50 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.53 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-worker-1  | 26/10/30 03:46:39 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:46:39 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:46:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:46:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-1  | 26/10/30 03:46:41 INFO Utils: Successfully started service 'sparkWorker' on port 43707.
+spark-worker-1  | 26/10/30 03:46:41 INFO Worker: Worker decommissioning not enabled.
+spark-worker-1  | 26/10/30 03:46:41 INFO Worker: Starting Spark worker 172.19.0.3:43707 with 2 cores, 2.0 GiB RAM
+spark-worker-1  | 26/10/30 03:46:41 INFO Worker: Running Spark version 3.5.1
+spark-worker-1  | 26/10/30 03:46:41 INFO Worker: Spark home: /opt/bitnami/spark
+spark-worker-1  | 26/10/30 03:46:41 INFO ResourceUtils: ==============================================================
+spark-worker-1  | 26/10/30 03:46:41 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.56 [0m[38;5;2mINFO [0m ==> Detected mounted configuration file...
+spark-worker-2  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.57 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.57 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-worker-2  | 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:46:45.60 [0m[38;5;2mINFO [0m ==> ** Starting Spark in worker mode **
+spark-worker-2  | starting org.apache.spark.deploy.worker.Worker, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.worker.Worker-1-d0aae453c2be.out
+spark-worker-2  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.worker.Worker --webui-port 8081 spark://spark-master:7077
+spark-worker-1  | 26/10/30 03:46:41 INFO ResourceUtils: ==============================================================
+spark-worker-1  | 26/10/30 03:46:41 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-1  | 26/10/30 03:46:42 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-1  | 26/10/30 03:46:42 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://fd8521b7541a:8081
+spark-worker-1  | 26/10/30 03:46:42 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-1  | 26/10/30 03:46:42 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 130 ms (0 ms spent in bootstraps)
+spark-worker-1  | 26/10/30 03:46:42 INFO Worker: Successfully registered with master spark://80f77f4ead9f:7077
+spark-worker-1  | 26/10/30 03:47:02 INFO Worker: Asked to launch executor app-20261030034702-0000/1 for SparkGuaranteeTest-T1
+spark-worker-1  | 26/10/30 03:47:02 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:47:02 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:47:02 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:47:02 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:47:02 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:47:03 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=36709" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@cd9448129a37:36709" "--executor-id" "1" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030034702-0000" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:48:01 INFO Worker: Asked to kill executor app-20261030034702-0000/1
+spark-worker-1  | 26/10/30 03:48:01 INFO ExecutorRunner: Runner thread for executor app-20261030034702-0000/1 interrupted
+spark-worker-1  | 26/10/30 03:48:01 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:48:01 INFO Worker: Executor app-20261030034702-0000/1 finished with state KILLED exitStatus 0
+spark-worker-1  | 26/10/30 03:48:01 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-1  | 26/10/30 03:48:01 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030034702-0000, execId=1)
+spark-worker-1  | 26/10/30 03:48:01 INFO ExternalShuffleBlockResolver: Application app-20261030034702-0000 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:48:01 INFO Worker: Cleaning up local directories for application app-20261030034702-0000
+spark-worker-1  | 26/10/30 03:48:12 INFO Worker: Asked to launch executor app-20261030034812-0001/1 for SparkGuaranteeTest-T1_NEG
+spark-worker-1  | 26/10/30 03:48:12 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:48:12 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:48:12 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:48:12 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:48:12 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:48:12 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=46779" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@7955ee1835b9:46779" "--executor-id" "1" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030034812-0001" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:48:53 INFO Worker: Asked to kill executor app-20261030034812-0001/1
+spark-worker-1  | 26/10/30 03:48:53 INFO ExecutorRunner: Runner thread for executor app-20261030034812-0001/1 interrupted
+spark-worker-1  | 26/10/30 03:48:53 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:48:53 INFO Worker: Executor app-20261030034812-0001/1 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 03:48:53 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-1  | 26/10/30 03:48:53 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030034812-0001, execId=1)
+spark-worker-1  | 26/10/30 03:48:53 INFO Worker: Cleaning up local directories for application app-20261030034812-0001
+spark-worker-1  | 26/10/30 03:48:53 INFO ExternalShuffleBlockResolver: Application app-20261030034812-0001 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:49:05 INFO Worker: Asked to launch executor app-20261030034905-0002/1 for SparkGuaranteeTest-T2
+spark-worker-1  | 26/10/30 03:49:05 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:49:05 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:49:05 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:49:05 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:49:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:49:05 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=38937" "-Dspark.network.timeoutInterval=2s" "-Dspark.network.timeout=8s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@846a7a406166:38937" "--executor-id" "1" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030034905-0002" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:50:30 INFO Worker: Asked to kill executor app-20261030034905-0002/1
+spark-worker-1  | 26/10/30 03:50:30 INFO ExecutorRunner: Runner thread for executor app-20261030034905-0002/1 interrupted
+spark-worker-1  | 26/10/30 03:50:30 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:50:31 INFO Worker: Executor app-20261030034905-0002/1 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 03:50:31 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-1  | 26/10/30 03:50:31 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030034905-0002, execId=1)
+spark-worker-1  | 26/10/30 03:50:31 INFO Worker: Cleaning up local directories for application app-20261030034905-0002
+spark-worker-1  | 26/10/30 03:50:31 INFO ExternalShuffleBlockResolver: Application app-20261030034905-0002 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:51:04 INFO Worker: Asked to launch executor app-20261030035104-0003/1 for SparkGuaranteeTest-T3
+spark-worker-1  | 26/10/30 03:51:04 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:51:04 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:51:04 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:51:04 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:51:04 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:51:04 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=46659" "-Dspark.network.timeout=8s" "-Dspark.network.timeoutInterval=2s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@08fe90dd3619:46659" "--executor-id" "1" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030035104-0003" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:52:42 INFO Worker: Asked to kill executor app-20261030035104-0003/1
+spark-worker-1  | 26/10/30 03:52:42 INFO ExecutorRunner: Runner thread for executor app-20261030035104-0003/1 interrupted
+spark-worker-1  | 26/10/30 03:52:42 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:52:43 INFO Worker: Executor app-20261030035104-0003/1 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 03:52:43 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-1  | 26/10/30 03:52:43 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035104-0003, execId=1)
+spark-worker-1  | 26/10/30 03:52:43 INFO ExternalShuffleBlockResolver: Application app-20261030035104-0003 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:52:43 INFO Worker: Cleaning up local directories for application app-20261030035104-0003
+spark-worker-1  | 26/10/30 03:53:16 INFO Worker: Asked to launch executor app-20261030035316-0004/1 for SparkGuaranteeTest-T4
+spark-worker-1  | 26/10/30 03:53:16 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:53:16 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:53:16 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:53:16 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:53:16 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:53:16 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=43009" "-Dspark.network.timeoutInterval=2s" "-Dspark.network.timeout=8s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@482b5d353fa4:43009" "--executor-id" "1" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030035316-0004" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-2  | ========================================
+spark-worker-2  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-2  | 26/10/30 03:46:48 INFO Worker: Started daemon with process name: 35@d0aae453c2be
+spark-worker-2  | 26/10/30 03:46:48 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-1  | 26/10/30 03:54:22 INFO Worker: Asked to kill executor app-20261030035316-0004/1
+spark-worker-1  | 26/10/30 03:54:22 INFO ExecutorRunner: Runner thread for executor app-20261030035316-0004/1 interrupted
+spark-worker-1  | 26/10/30 03:54:22 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:54:22 INFO Worker: Executor app-20261030035316-0004/1 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 03:54:22 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-1  | 26/10/30 03:54:22 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035316-0004, execId=1)
+spark-worker-1  | 26/10/30 03:54:22 INFO ExternalShuffleBlockResolver: Application app-20261030035316-0004 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:54:22 INFO Worker: Cleaning up local directories for application app-20261030035316-0004
+spark-worker-1  | 26/10/30 03:54:56 INFO Worker: Asked to launch executor app-20261030035456-0005/1 for SparkGuaranteeTest-T5
+spark-worker-1  | 26/10/30 03:54:56 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:54:56 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:54:56 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:54:56 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:54:56 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:54:56 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=39075" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@f654b67da2ee:39075" "--executor-id" "1" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030035456-0005" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:55:48 INFO Worker: spark-master:7077 Disassociated !
+spark-worker-1  | 26/10/30 03:55:48 ERROR Worker: Connection to master failed! Waiting for master to reconnect...
+spark-worker-1  | 26/10/30 03:55:48 INFO Worker: 80f77f4ead9f:7077 Disassociated !
+spark-worker-1  | 26/10/30 03:55:48 ERROR Worker: Connection to master failed! Waiting for master to reconnect...
+spark-worker-1  | 26/10/30 03:55:48 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-1  | 26/10/30 03:55:48 INFO Worker: Not spawning another attempt to register with the master, since there is an attempt scheduled already.
+spark-worker-1  | 26/10/30 03:55:48 INFO TransportClientFactory: Found inactive connection to spark-master/172.19.0.2:7077, creating a new one.
+spark-worker-1  | 26/10/30 03:55:49 WARN Worker: Failed to connect to master spark-master:7077
+spark-worker-1  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+spark-worker-1  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+spark-worker-1  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+spark-worker-1  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+spark-worker-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+spark-worker-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+spark-worker-1  | 	at org.apache.spark.deploy.worker.Worker$$anon$1.run(Worker.scala:313)
+spark-worker-1  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+spark-worker-1  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+spark-worker-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+spark-worker-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+spark-worker-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-1  | Caused by: java.io.IOException: Failed to connect to spark-master/172.19.0.2:7077
+spark-worker-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+spark-worker-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+spark-worker-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+spark-worker-1  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+spark-worker-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+spark-worker-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+spark-worker-1  | 	... 4 more
+spark-worker-1  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: spark-master/172.19.0.2:7077
+spark-worker-1  | Caused by: java.net.ConnectException: Connection refused
+spark-worker-1  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+spark-worker-1  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+spark-worker-1  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+spark-worker-1  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+spark-worker-1  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+spark-worker-2  | 26/10/30 03:46:48 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-2  | 26/10/30 03:46:48 INFO SignalUtils: Registering signal handler for INT
+spark-worker-2  | 26/10/30 03:46:48 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:46:48 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:46:48 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:46:48 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:46:48 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:46:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-2  | 26/10/30 03:46:49 INFO Utils: Successfully started service 'sparkWorker' on port 41313.
+spark-worker-2  | 26/10/30 03:46:50 INFO Worker: Worker decommissioning not enabled.
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+spark-worker-1  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+spark-worker-1  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+spark-worker-1  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+spark-worker-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-1  | 26/10/30 03:55:55 INFO Worker: Retrying connection to master (attempt # 1)
+spark-worker-1  | 26/10/30 03:55:55 INFO Worker: Connecting to master 80f77f4ead9f:7077...
+spark-worker-1  | 26/10/30 03:55:55 WARN Worker: Failed to connect to master 80f77f4ead9f:7077
+spark-worker-1  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+spark-worker-1  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+spark-worker-1  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+spark-worker-1  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+spark-worker-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+spark-worker-1  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+spark-worker-1  | 	at org.apache.spark.deploy.worker.Worker$$anon$2.run(Worker.scala:370)
+spark-worker-1  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+spark-worker-1  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+spark-worker-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+spark-worker-1  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+spark-worker-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-1  | Caused by: java.io.IOException: Failed to connect to 80f77f4ead9f/172.19.0.2:7077
+spark-worker-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+spark-worker-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+spark-worker-1  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+spark-worker-1  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+spark-worker-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+spark-worker-1  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+spark-worker-2  | 26/10/30 03:46:50 INFO Worker: Starting Spark worker 172.19.0.4:41313 with 2 cores, 2.0 GiB RAM
+spark-worker-2  | 26/10/30 03:46:50 INFO Worker: Running Spark version 3.5.1
+spark-worker-2  | 26/10/30 03:46:50 INFO Worker: Spark home: /opt/bitnami/spark
+spark-worker-2  | 26/10/30 03:46:50 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:46:50 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-2  | 26/10/30 03:46:50 INFO ResourceUtils: ==============================================================
+spark-worker-1  | 	... 4 more
+spark-worker-1  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: 80f77f4ead9f/172.19.0.2:7077
+spark-worker-1  | Caused by: java.net.ConnectException: Connection refused
+spark-worker-1  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+spark-worker-1  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+spark-worker-1  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+spark-worker-2  | 26/10/30 03:46:50 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-2  | 26/10/30 03:46:50 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-2  | 26/10/30 03:46:50 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://d0aae453c2be:8081
+spark-worker-2  | 26/10/30 03:46:50 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-2  | 26/10/30 03:46:50 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 71 ms (0 ms spent in bootstraps)
+spark-worker-2  | 26/10/30 03:46:51 INFO Worker: Successfully registered with master spark://80f77f4ead9f:7077
+spark-worker-2  | 26/10/30 03:47:02 INFO Worker: Asked to launch executor app-20261030034702-0000/0 for SparkGuaranteeTest-T1
+spark-worker-2  | 26/10/30 03:47:02 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:47:02 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:47:02 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:47:02 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:47:02 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+spark-worker-2  | 26/10/30 03:47:03 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=36709" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@cd9448129a37:36709" "--executor-id" "0" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030034702-0000" "--worker-url" "spark://Worker@172.19.0.4:41313" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:48:01 INFO Worker: Asked to kill executor app-20261030034702-0000/0
+spark-worker-2  | 26/10/30 03:48:01 INFO ExecutorRunner: Runner thread for executor app-20261030034702-0000/0 interrupted
+spark-worker-2  | 26/10/30 03:48:01 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:48:01 INFO Worker: Executor app-20261030034702-0000/0 finished with state KILLED exitStatus 0
+spark-worker-2  | 26/10/30 03:48:01 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2  | 26/10/30 03:48:01 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030034702-0000, execId=0)
+spark-worker-2  | 26/10/30 03:48:01 INFO Worker: Cleaning up local directories for application app-20261030034702-0000
+spark-worker-2  | 26/10/30 03:48:01 INFO ExternalShuffleBlockResolver: Application app-20261030034702-0000 removed, cleanupLocalDirs = true
+spark-worker-1  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+spark-worker-2  | 26/10/30 03:48:12 INFO Worker: Asked to launch executor app-20261030034812-0001/0 for SparkGuaranteeTest-T1_NEG
+spark-worker-2  | 26/10/30 03:48:12 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+spark-worker-1  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+spark-worker-1  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+spark-worker-1  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+spark-worker-1  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+spark-worker-1  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-1  | 26/10/30 03:56:02 INFO Worker: Retrying connection to master (attempt # 2)
+spark-worker-1  | 26/10/30 03:56:02 INFO Worker: Connecting to master 80f77f4ead9f:7077...
+spark-worker-1  | 26/10/30 03:56:02 INFO TransportClientFactory: Successfully created connection to 80f77f4ead9f/172.19.0.2:7077 after 26 ms (0 ms spent in bootstraps)
+spark-worker-1  | 26/10/30 03:56:04 INFO Worker: Master has changed, new master is at spark://80f77f4ead9f:7077
+spark-worker-1  | 26/10/30 03:56:28 INFO Worker: Asked to kill executor app-20261030035456-0005/1
+spark-worker-2  | 26/10/30 03:48:12 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:48:12 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:56:28 INFO ExecutorRunner: Runner thread for executor app-20261030035456-0005/1 interrupted
+spark-worker-1  | 26/10/30 03:56:28 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:56:28 INFO Worker: Executor app-20261030035456-0005/1 finished with state KILLED exitStatus 0
+spark-worker-1  | 26/10/30 03:56:28 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-1  | 26/10/30 03:56:28 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035456-0005, execId=1)
+spark-worker-1  | 26/10/30 03:56:28 INFO ExternalShuffleBlockResolver: Application app-20261030035456-0005 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:56:28 INFO Worker: Cleaning up local directories for application app-20261030035456-0005
+spark-worker-1  | 26/10/30 03:56:42 INFO Worker: Asked to launch executor app-20261030035642-0000/0 for SparkGuaranteeTest-T6_T8
+spark-worker-1  | 26/10/30 03:56:42 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:56:42 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:56:42 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:56:42 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:56:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:56:42 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=40859" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@6b2caf4ae8b0:40859" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030035642-0000" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:57:46 INFO Worker: Asked to kill executor app-20261030035642-0000/0
+spark-worker-1  | 26/10/30 03:57:46 INFO ExecutorRunner: Runner thread for executor app-20261030035642-0000/0 interrupted
+spark-worker-1  | 26/10/30 03:57:46 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:57:46 INFO Worker: Executor app-20261030035642-0000/0 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 03:57:46 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1  | 26/10/30 03:57:46 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035642-0000, execId=0)
+spark-worker-1  | 26/10/30 03:57:46 INFO ExternalShuffleBlockResolver: Application app-20261030035642-0000 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:57:46 INFO Worker: Cleaning up local directories for application app-20261030035642-0000
+spark-worker-1  | 26/10/30 03:57:59 INFO Worker: Asked to launch executor app-20261030035759-0001/0 for SparkGuaranteeTest-T7
+spark-worker-1  | 26/10/30 03:57:59 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:57:59 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:57:59 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:57:59 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:57:59 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:48:12 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:48:12 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:48:12 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=46779" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@7955ee1835b9:46779" "--executor-id" "0" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030034812-0001" "--worker-url" "spark://Worker@172.19.0.4:41313" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:48:53 INFO Worker: Asked to kill executor app-20261030034812-0001/0
+spark-worker-2  | 26/10/30 03:48:53 INFO ExecutorRunner: Runner thread for executor app-20261030034812-0001/0 interrupted
+spark-worker-2  | 26/10/30 03:48:53 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:48:53 INFO Worker: Executor app-20261030034812-0001/0 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:48:53 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2  | 26/10/30 03:48:53 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030034812-0001, execId=0)
+spark-worker-2  | 26/10/30 03:48:53 INFO ExternalShuffleBlockResolver: Application app-20261030034812-0001 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:48:53 INFO Worker: Cleaning up local directories for application app-20261030034812-0001
+spark-worker-2  | 26/10/30 03:49:05 INFO Worker: Asked to launch executor app-20261030034905-0002/0 for SparkGuaranteeTest-T2
+spark-worker-2  | 26/10/30 03:49:05 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:49:05 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:49:05 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:49:05 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:49:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:49:05 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=38937" "-Dspark.network.timeoutInterval=2s" "-Dspark.network.timeout=8s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@846a7a406166:38937" "--executor-id" "0" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030034905-0002" "--worker-url" "spark://Worker@172.19.0.4:41313" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:50:32 INFO Worker: Asked to kill executor app-20261030034905-0002/0
+spark-worker-2  | 26/10/30 03:50:32 INFO ExecutorRunner: Runner thread for executor app-20261030034905-0002/0 interrupted
+spark-worker-2  | 26/10/30 03:50:32 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:50:32 INFO Worker: Asked to launch executor app-20261030034905-0002/2 for SparkGuaranteeTest-T2
+spark-worker-1  | 26/10/30 03:57:59 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=34243" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@1611152c3b8d:34243" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030035759-0001" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:58:14 INFO Worker: Asked to kill executor app-20261030035759-0001/0
+spark-worker-1  | 26/10/30 03:58:14 INFO ExecutorRunner: Runner thread for executor app-20261030035759-0001/0 interrupted
+spark-worker-1  | 26/10/30 03:58:14 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:58:14 INFO Worker: Executor app-20261030035759-0001/0 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 03:58:14 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1  | 26/10/30 03:58:14 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035759-0001, execId=0)
+spark-worker-1  | 26/10/30 03:58:14 INFO ExternalShuffleBlockResolver: Application app-20261030035759-0001 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:50:32 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:50:32 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:50:32 INFO Worker: Asked to kill executor app-20261030034905-0002/2
+spark-worker-2  | 26/10/30 03:50:32 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:50:32 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:50:32 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:50:33 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=38937" "-Dspark.network.timeoutInterval=2s" "-Dspark.network.timeout=8s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@846a7a406166:38937" "--executor-id" "2" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030034905-0002" "--worker-url" "spark://Worker@172.19.0.4:41313" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:50:33 INFO ExecutorRunner: Runner thread for executor app-20261030034905-0002/2 interrupted
+spark-worker-2  | 26/10/30 03:50:33 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:50:33 INFO Worker: Executor app-20261030034905-0002/2 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:50:33 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 2
+spark-worker-2  | 26/10/30 03:50:33 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030034905-0002, execId=2)
+spark-worker-2  | 26/10/30 03:50:35 INFO Worker: Executor app-20261030034905-0002/0 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:50:35 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2  | 26/10/30 03:50:35 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030034905-0002, execId=0)
+spark-worker-2  | 26/10/30 03:50:35 INFO ExternalShuffleBlockResolver: Application app-20261030034905-0002 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:50:35 INFO Worker: Cleaning up local directories for application app-20261030034905-0002
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:43.95 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:43.95 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:43.95 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:43.96 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:43.97 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-worker-1  | 26/10/30 03:58:14 INFO Worker: Cleaning up local directories for application app-20261030035759-0001
+spark-worker-1  | 26/10/30 03:58:26 INFO Worker: Asked to launch executor app-20261030035826-0002/0 for SparkGuaranteeTest-T9
+spark-worker-1  | 26/10/30 03:58:26 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:58:26 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:58:26 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:58:26 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:58:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:58:26 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=43525" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@3ef12d4b3beb:43525" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030035826-0002" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 03:59:30 INFO Worker: Asked to kill executor app-20261030035826-0002/0
+spark-worker-1  | 26/10/30 03:59:30 INFO ExecutorRunner: Runner thread for executor app-20261030035826-0002/0 interrupted
+spark-worker-1  | 26/10/30 03:59:30 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 03:59:31 INFO Worker: Executor app-20261030035826-0002/0 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 03:59:31 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1  | 26/10/30 03:59:31 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035826-0002, execId=0)
+spark-worker-1  | 26/10/30 03:59:31 INFO ExternalShuffleBlockResolver: Application app-20261030035826-0002 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 03:59:31 INFO Worker: Cleaning up local directories for application app-20261030035826-0002
+spark-worker-1  | 26/10/30 03:59:43 INFO Worker: Asked to launch executor app-20261030035943-0003/0 for SparkGuaranteeTest-T10
+spark-worker-1  | 26/10/30 03:59:43 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 03:59:43 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 03:59:43 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 03:59:43 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 03:59:43 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 03:59:43 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=40229" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@a22018e0182f:40229" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030035943-0003" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 04:00:10 INFO Worker: Asked to kill executor app-20261030035943-0003/0
+spark-worker-1  | 26/10/30 04:00:10 INFO ExecutorRunner: Runner thread for executor app-20261030035943-0003/0 interrupted
+spark-worker-1  | 26/10/30 04:00:10 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 04:00:10 INFO Worker: Executor app-20261030035943-0003/0 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 04:00:10 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1  | 26/10/30 04:00:10 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035943-0003, execId=0)
+spark-worker-1  | 26/10/30 04:00:10 INFO ExternalShuffleBlockResolver: Application app-20261030035943-0003 removed, cleanupLocalDirs = true
+spark-worker-1  | 26/10/30 04:00:10 INFO Worker: Cleaning up local directories for application app-20261030035943-0003
+spark-worker-1  | 26/10/30 04:00:22 INFO Worker: Asked to launch executor app-20261030040022-0004/0 for SparkGuaranteeTest-T11_HOLD
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:43.97 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:44.00 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:44.03 [0m[38;5;2mINFO [0m ==> Detected mounted configuration file...
+spark-worker-2  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:44.04 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:44.05 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-worker-2  | 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:50:44.08 [0m[38;5;2mINFO [0m ==> ** Starting Spark in worker mode **
+spark-worker-2  | starting org.apache.spark.deploy.worker.Worker, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.worker.Worker-1-d0aae453c2be.out
+spark-worker-2  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.worker.Worker --webui-port 8081 spark://spark-master:7077
+spark-worker-2  | ========================================
+spark-worker-2  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-2  | 26/10/30 03:50:47 INFO Worker: Started daemon with process name: 35@d0aae453c2be
+spark-worker-2  | 26/10/30 03:50:47 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-2  | 26/10/30 03:50:47 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-2  | 26/10/30 03:50:47 INFO SignalUtils: Registering signal handler for INT
+spark-worker-2  | 26/10/30 03:50:48 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:50:48 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:50:48 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:50:48 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:50:48 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:50:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-2  | 26/10/30 03:50:49 INFO Utils: Successfully started service 'sparkWorker' on port 35753.
+spark-worker-2  | 26/10/30 03:50:49 INFO Worker: Worker decommissioning not enabled.
+spark-worker-2  | 26/10/30 03:50:50 INFO Worker: Starting Spark worker 172.19.0.4:35753 with 2 cores, 2.0 GiB RAM
+spark-worker-2  | 26/10/30 03:50:50 INFO Worker: Running Spark version 3.5.1
+spark-worker-1  | 26/10/30 04:00:22 INFO SecurityManager: Changing view acls to: spark
+spark-worker-1  | 26/10/30 04:00:22 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-1  | 26/10/30 04:00:22 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-1  | 26/10/30 04:00:22 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-1  | 26/10/30 04:00:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-1  | 26/10/30 04:00:22 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=39989" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@58a6897b66a7:39989" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "2" "--app-id" "app-20261030040022-0004" "--worker-url" "spark://Worker@172.19.0.3:43707" "--resourceProfileId" "0"
+spark-worker-1  | 26/10/30 04:00:26 INFO Worker: Asked to kill executor app-20261030040022-0004/0
+spark-worker-1  | 26/10/30 04:00:26 INFO ExecutorRunner: Runner thread for executor app-20261030040022-0004/0 interrupted
+spark-worker-1  | 26/10/30 04:00:26 INFO ExecutorRunner: Killing process!
+spark-worker-1  | 26/10/30 04:00:26 INFO Worker: Executor app-20261030040022-0004/0 finished with state KILLED exitStatus 143
+spark-worker-1  | 26/10/30 04:00:26 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-1  | 26/10/30 04:00:26 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030040022-0004, execId=0)
+spark-worker-1  | 26/10/30 04:00:26 INFO Worker: Cleaning up local directories for application app-20261030040022-0004
+spark-worker-1  | 26/10/30 04:00:26 INFO ExternalShuffleBlockResolver: Application app-20261030040022-0004 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:50:50 INFO Worker: Spark home: /opt/bitnami/spark
+spark-worker-2  | 26/10/30 03:50:50 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:50:50 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-2  | 26/10/30 03:50:50 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:50:51 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-2  | 26/10/30 03:50:51 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-2  | 26/10/30 03:50:51 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://d0aae453c2be:8081
+spark-worker-2  | 26/10/30 03:50:51 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-2  | 26/10/30 03:50:51 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 111 ms (0 ms spent in bootstraps)
+spark-worker-2  | 26/10/30 03:50:51 INFO Worker: Successfully registered with master spark://80f77f4ead9f:7077
+spark-worker-2  | 26/10/30 03:51:05 INFO Worker: Asked to launch executor app-20261030035104-0003/0 for SparkGuaranteeTest-T3
+spark-worker-2  | 26/10/30 03:51:05 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:51:05 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:51:05 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:51:05 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:51:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:51:05 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=46659" "-Dspark.network.timeout=8s" "-Dspark.network.timeoutInterval=2s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@08fe90dd3619:46659" "--executor-id" "0" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035104-0003" "--worker-url" "spark://Worker@172.19.0.4:35753" "--resourceProfileId" "0"
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.41 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.42 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.42 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.44 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.44 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.45 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.51 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.55 [0m[38;5;2mINFO [0m ==> Detected mounted configuration file...
+spark-worker-2  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.57 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.58 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-worker-2  | 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:52:55.61 [0m[38;5;2mINFO [0m ==> ** Starting Spark in worker mode **
+spark-worker-2  | starting org.apache.spark.deploy.worker.Worker, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.worker.Worker-1-d0aae453c2be.out
+spark-worker-2  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.worker.Worker --webui-port 8081 spark://spark-master:7077
+spark-worker-2  | ========================================
+spark-worker-2  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-2  | 26/10/30 03:52:59 INFO Worker: Started daemon with process name: 35@d0aae453c2be
+spark-worker-2  | 26/10/30 03:52:59 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-2  | 26/10/30 03:52:59 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-2  | 26/10/30 03:52:59 INFO SignalUtils: Registering signal handler for INT
+spark-worker-2  | 26/10/30 03:53:00 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:53:00 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:53:00 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:53:00 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:53:00 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:53:01 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-2  | 26/10/30 03:53:02 INFO Utils: Successfully started service 'sparkWorker' on port 45029.
+spark-worker-2  | 26/10/30 03:53:02 INFO Worker: Worker decommissioning not enabled.
+spark-worker-2  | 26/10/30 03:53:02 INFO Worker: Starting Spark worker 172.19.0.4:45029 with 2 cores, 2.0 GiB RAM
+spark-worker-2  | 26/10/30 03:53:02 INFO Worker: Running Spark version 3.5.1
+spark-worker-2  | 26/10/30 03:53:02 INFO Worker: Spark home: /opt/bitnami/spark
+spark-worker-2  | 26/10/30 03:53:02 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:53:02 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-2  | 26/10/30 03:53:02 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:53:02 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-2  | 26/10/30 03:53:03 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-2  | 26/10/30 03:53:03 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://d0aae453c2be:8081
+spark-worker-2  | 26/10/30 03:53:03 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-2  | 26/10/30 03:53:03 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 119 ms (0 ms spent in bootstraps)
+spark-worker-2  | 26/10/30 03:53:03 INFO Worker: Successfully registered with master spark://80f77f4ead9f:7077
+spark-worker-2  | 26/10/30 03:53:16 INFO Worker: Asked to launch executor app-20261030035316-0004/0 for SparkGuaranteeTest-T4
+spark-worker-2  | 26/10/30 03:53:16 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:53:16 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:53:16 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:53:16 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:53:16 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:53:16 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=43009" "-Dspark.network.timeoutInterval=2s" "-Dspark.network.timeout=8s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@482b5d353fa4:43009" "--executor-id" "0" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035316-0004" "--worker-url" "spark://Worker@172.19.0.4:45029" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:54:30 INFO Worker: Asked to kill executor app-20261030035316-0004/0
+spark-worker-2  | 26/10/30 03:54:30 INFO ExecutorRunner: Runner thread for executor app-20261030035316-0004/0 interrupted
+spark-worker-2  | 26/10/30 03:54:30 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:54:30 INFO Worker: Asked to launch executor app-20261030035316-0004/2 for SparkGuaranteeTest-T4
+spark-worker-2  | 26/10/30 03:54:30 INFO Worker: Asked to kill executor app-20261030035316-0004/2
+spark-worker-2  | 26/10/30 03:54:30 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:54:30 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:54:30 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:54:30 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:54:30 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:54:30 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=43009" "-Dspark.network.timeoutInterval=2s" "-Dspark.network.timeout=8s" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@482b5d353fa4:43009" "--executor-id" "2" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035316-0004" "--worker-url" "spark://Worker@172.19.0.4:45029" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:54:30 INFO ExecutorRunner: Runner thread for executor app-20261030035316-0004/2 interrupted
+spark-worker-2  | 26/10/30 03:54:30 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:54:30 INFO Worker: Executor app-20261030035316-0004/2 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:54:30 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 2
+spark-worker-2  | 26/10/30 03:54:30 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035316-0004, execId=2)
+spark-worker-2  | 26/10/30 03:54:30 INFO Worker: Executor app-20261030035316-0004/0 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:54:30 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2  | 26/10/30 03:54:30 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035316-0004, execId=0)
+spark-worker-2  | 26/10/30 03:54:30 INFO ExternalShuffleBlockResolver: Application app-20261030035316-0004 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:54:30 INFO Worker: Cleaning up local directories for application app-20261030035316-0004
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.38 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.38 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.39 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.39 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.40 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.40 [0m[38;5;2mINFO [0m ==> 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.43 [0m[38;5;2mINFO [0m ==> ** Starting Spark setup **
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.47 [0m[38;5;2mINFO [0m ==> Detected mounted configuration file...
+spark-worker-2  | find: '/docker-entrypoint-initdb.d/': No such file or directory
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.47 [0m[38;5;2mINFO [0m ==> No custom scripts in /docker-entrypoint-initdb.d
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.48 [0m[38;5;2mINFO [0m ==> ** Spark setup finished! **
+spark-worker-2  | 
+spark-worker-2  | [38;5;6mspark [38;5;5m03:54:35.50 [0m[38;5;2mINFO [0m ==> ** Starting Spark in worker mode **
+spark-worker-2  | starting org.apache.spark.deploy.worker.Worker, logging to /opt/bitnami/spark/logs/spark--org.apache.spark.deploy.worker.Worker-1-d0aae453c2be.out
+spark-worker-2  | Spark Command: /opt/bitnami/java/bin/java -cp /opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/* -Xmx1g org.apache.spark.deploy.worker.Worker --webui-port 8081 spark://spark-master:7077
+spark-worker-2  | ========================================
+spark-worker-2  | Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+spark-worker-2  | 26/10/30 03:54:39 INFO Worker: Started daemon with process name: 35@d0aae453c2be
+spark-worker-2  | 26/10/30 03:54:39 INFO SignalUtils: Registering signal handler for TERM
+spark-worker-2  | 26/10/30 03:54:39 INFO SignalUtils: Registering signal handler for HUP
+spark-worker-2  | 26/10/30 03:54:39 INFO SignalUtils: Registering signal handler for INT
+spark-worker-2  | 26/10/30 03:54:39 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:54:39 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:54:39 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:54:39 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:54:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:54:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+spark-worker-2  | 26/10/30 03:54:41 INFO Utils: Successfully started service 'sparkWorker' on port 41111.
+spark-worker-2  | 26/10/30 03:54:41 INFO Worker: Worker decommissioning not enabled.
+spark-worker-2  | 26/10/30 03:54:41 INFO Worker: Starting Spark worker 172.19.0.4:41111 with 2 cores, 2.0 GiB RAM
+spark-worker-2  | 26/10/30 03:54:41 INFO Worker: Running Spark version 3.5.1
+spark-worker-2  | 26/10/30 03:54:41 INFO Worker: Spark home: /opt/bitnami/spark
+spark-worker-2  | 26/10/30 03:54:41 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:54:41 INFO ResourceUtils: No custom resources configured for spark.worker.
+spark-worker-2  | 26/10/30 03:54:41 INFO ResourceUtils: ==============================================================
+spark-worker-2  | 26/10/30 03:54:41 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+spark-worker-2  | 26/10/30 03:54:42 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+spark-worker-2  | 26/10/30 03:54:42 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://d0aae453c2be:8081
+spark-worker-2  | 26/10/30 03:54:42 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-2  | 26/10/30 03:54:42 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 89 ms (0 ms spent in bootstraps)
+spark-worker-2  | 26/10/30 03:54:42 INFO Worker: Successfully registered with master spark://80f77f4ead9f:7077
+spark-worker-2  | 26/10/30 03:54:56 INFO Worker: Asked to launch executor app-20261030035456-0005/0 for SparkGuaranteeTest-T5
+spark-worker-2  | 26/10/30 03:54:56 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:54:56 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:54:56 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:54:56 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:54:56 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:54:56 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=39075" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@f654b67da2ee:39075" "--executor-id" "0" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035456-0005" "--worker-url" "spark://Worker@172.19.0.4:41111" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:55:48 INFO Worker: spark-master:7077 Disassociated !
+spark-worker-2  | 26/10/30 03:55:48 ERROR Worker: Connection to master failed! Waiting for master to reconnect...
+spark-worker-2  | 26/10/30 03:55:48 INFO Worker: 80f77f4ead9f:7077 Disassociated !
+spark-worker-2  | 26/10/30 03:55:48 INFO Worker: Connecting to master spark-master:7077...
+spark-worker-2  | 26/10/30 03:55:48 ERROR Worker: Connection to master failed! Waiting for master to reconnect...
+spark-worker-2  | 26/10/30 03:55:48 INFO Worker: Not spawning another attempt to register with the master, since there is an attempt scheduled already.
+spark-worker-2  | 26/10/30 03:55:48 INFO TransportClientFactory: Found inactive connection to spark-master/172.19.0.2:7077, creating a new one.
+spark-worker-2  | 26/10/30 03:55:48 WARN Worker: Failed to connect to master spark-master:7077
+spark-worker-2  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+spark-worker-2  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+spark-worker-2  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+spark-worker-2  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+spark-worker-2  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+spark-worker-2  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+spark-worker-2  | 	at org.apache.spark.deploy.worker.Worker$$anon$1.run(Worker.scala:313)
+spark-worker-2  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+spark-worker-2  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+spark-worker-2  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+spark-worker-2  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+spark-worker-2  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-2  | Caused by: java.io.IOException: Failed to connect to spark-master/172.19.0.2:7077
+spark-worker-2  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+spark-worker-2  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+spark-worker-2  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+spark-worker-2  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+spark-worker-2  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+spark-worker-2  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+spark-worker-2  | 	... 4 more
+spark-worker-2  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: spark-master/172.19.0.2:7077
+spark-worker-2  | Caused by: java.net.ConnectException: Connection refused
+spark-worker-2  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+spark-worker-2  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+spark-worker-2  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+spark-worker-2  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+spark-worker-2  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+spark-worker-2  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+spark-worker-2  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+spark-worker-2  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+spark-worker-2  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-2  | 26/10/30 03:55:57 INFO Worker: Retrying connection to master (attempt # 1)
+spark-worker-2  | 26/10/30 03:55:57 INFO Worker: Connecting to master 80f77f4ead9f:7077...
+spark-worker-2  | 26/10/30 03:55:57 WARN Worker: Failed to connect to master 80f77f4ead9f:7077
+spark-worker-2  | org.apache.spark.SparkException: Exception thrown in awaitResult: 
+spark-worker-2  | 	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+spark-worker-2  | 	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+spark-worker-2  | 	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+spark-worker-2  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+spark-worker-2  | 	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+spark-worker-2  | 	at org.apache.spark.deploy.worker.Worker$$anon$2.run(Worker.scala:370)
+spark-worker-2  | 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+spark-worker-2  | 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+spark-worker-2  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+spark-worker-2  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+spark-worker-2  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-2  | Caused by: java.io.IOException: Failed to connect to 80f77f4ead9f/172.19.0.2:7077
+spark-worker-2  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:294)
+spark-worker-2  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:214)
+spark-worker-2  | 	at org.apache.spark.network.client.TransportClientFactory.createClient(TransportClientFactory.java:226)
+spark-worker-2  | 	at org.apache.spark.rpc.netty.NettyRpcEnv.createClient(NettyRpcEnv.scala:204)
+spark-worker-2  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:202)
+spark-worker-2  | 	at org.apache.spark.rpc.netty.Outbox$$anon$1.call(Outbox.scala:198)
+spark-worker-2  | 	... 4 more
+spark-worker-2  | Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: 80f77f4ead9f/172.19.0.2:7077
+spark-worker-2  | Caused by: java.net.ConnectException: Connection refused
+spark-worker-2  | 	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+spark-worker-2  | 	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+spark-worker-2  | 	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+spark-worker-2  | 	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+spark-worker-2  | 	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+spark-worker-2  | 	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+spark-worker-2  | 	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+spark-worker-2  | 	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+spark-worker-2  | 	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+spark-worker-2  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+spark-worker-2  | 26/10/30 03:56:04 INFO Worker: Master has changed, new master is at spark://80f77f4ead9f:7077
+spark-worker-2  | 26/10/30 03:56:28 INFO Worker: Asked to kill executor app-20261030035456-0005/0
+spark-worker-2  | 26/10/30 03:56:28 INFO ExecutorRunner: Runner thread for executor app-20261030035456-0005/0 interrupted
+spark-worker-2  | 26/10/30 03:56:28 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:56:28 INFO Worker: Executor app-20261030035456-0005/0 finished with state KILLED exitStatus 0
+spark-worker-2  | 26/10/30 03:56:28 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+spark-worker-2  | 26/10/30 03:56:28 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035456-0005, execId=0)
+spark-worker-2  | 26/10/30 03:56:28 INFO ExternalShuffleBlockResolver: Application app-20261030035456-0005 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:56:28 INFO Worker: Cleaning up local directories for application app-20261030035456-0005
+spark-worker-2  | 26/10/30 03:56:42 INFO Worker: Asked to launch executor app-20261030035642-0000/1 for SparkGuaranteeTest-T6_T8
+spark-worker-2  | 26/10/30 03:56:42 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:56:42 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:56:42 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:56:42 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:56:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:56:42 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=40859" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@6b2caf4ae8b0:40859" "--executor-id" "1" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035642-0000" "--worker-url" "spark://Worker@172.19.0.4:41111" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:57:46 INFO Worker: Asked to kill executor app-20261030035642-0000/1
+spark-worker-2  | 26/10/30 03:57:46 INFO ExecutorRunner: Runner thread for executor app-20261030035642-0000/1 interrupted
+spark-worker-2  | 26/10/30 03:57:46 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:57:46 INFO Worker: Executor app-20261030035642-0000/1 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:57:46 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2  | 26/10/30 03:57:46 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035642-0000, execId=1)
+spark-worker-2  | 26/10/30 03:57:46 INFO Worker: Cleaning up local directories for application app-20261030035642-0000
+spark-worker-2  | 26/10/30 03:57:46 INFO ExternalShuffleBlockResolver: Application app-20261030035642-0000 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:57:59 INFO Worker: Asked to launch executor app-20261030035759-0001/1 for SparkGuaranteeTest-T7
+spark-worker-2  | 26/10/30 03:57:59 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:57:59 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:57:59 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:57:59 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:57:59 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:57:59 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=34243" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@1611152c3b8d:34243" "--executor-id" "1" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035759-0001" "--worker-url" "spark://Worker@172.19.0.4:41111" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:58:14 INFO Worker: Asked to kill executor app-20261030035759-0001/1
+spark-worker-2  | 26/10/30 03:58:14 INFO ExecutorRunner: Runner thread for executor app-20261030035759-0001/1 interrupted
+spark-worker-2  | 26/10/30 03:58:14 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:58:14 INFO Worker: Executor app-20261030035759-0001/1 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:58:14 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2  | 26/10/30 03:58:14 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035759-0001, execId=1)
+spark-worker-2  | 26/10/30 03:58:14 INFO Worker: Cleaning up local directories for application app-20261030035759-0001
+spark-worker-2  | 26/10/30 03:58:14 INFO ExternalShuffleBlockResolver: Application app-20261030035759-0001 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:58:26 INFO Worker: Asked to launch executor app-20261030035826-0002/1 for SparkGuaranteeTest-T9
+spark-worker-2  | 26/10/30 03:58:26 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:58:26 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:58:26 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:58:26 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:58:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:58:26 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=43525" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@3ef12d4b3beb:43525" "--executor-id" "1" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035826-0002" "--worker-url" "spark://Worker@172.19.0.4:41111" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 03:59:30 INFO Worker: Asked to kill executor app-20261030035826-0002/1
+spark-worker-2  | 26/10/30 03:59:30 INFO ExecutorRunner: Runner thread for executor app-20261030035826-0002/1 interrupted
+spark-worker-2  | 26/10/30 03:59:30 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 03:59:31 INFO Worker: Executor app-20261030035826-0002/1 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 03:59:31 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2  | 26/10/30 03:59:31 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035826-0002, execId=1)
+spark-worker-2  | 26/10/30 03:59:31 INFO ExternalShuffleBlockResolver: Application app-20261030035826-0002 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 03:59:31 INFO Worker: Cleaning up local directories for application app-20261030035826-0002
+spark-worker-2  | 26/10/30 03:59:43 INFO Worker: Asked to launch executor app-20261030035943-0003/1 for SparkGuaranteeTest-T10
+spark-worker-2  | 26/10/30 03:59:43 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 03:59:43 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 03:59:43 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 03:59:43 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 03:59:43 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 03:59:43 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=40229" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@a22018e0182f:40229" "--executor-id" "1" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030035943-0003" "--worker-url" "spark://Worker@172.19.0.4:41111" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 04:00:10 INFO Worker: Asked to kill executor app-20261030035943-0003/1
+spark-worker-2  | 26/10/30 04:00:10 INFO ExecutorRunner: Runner thread for executor app-20261030035943-0003/1 interrupted
+spark-worker-2  | 26/10/30 04:00:10 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 04:00:10 INFO Worker: Executor app-20261030035943-0003/1 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 04:00:10 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2  | 26/10/30 04:00:10 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030035943-0003, execId=1)
+spark-worker-2  | 26/10/30 04:00:10 INFO Worker: Cleaning up local directories for application app-20261030035943-0003
+spark-worker-2  | 26/10/30 04:00:10 INFO ExternalShuffleBlockResolver: Application app-20261030035943-0003 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 04:00:22 INFO Worker: Asked to launch executor app-20261030040022-0004/1 for SparkGuaranteeTest-T11_HOLD
+spark-worker-2  | 26/10/30 04:00:22 INFO SecurityManager: Changing view acls to: spark
+spark-worker-2  | 26/10/30 04:00:22 INFO SecurityManager: Changing modify acls to: spark
+spark-worker-2  | 26/10/30 04:00:22 INFO SecurityManager: Changing view acls groups to: 
+spark-worker-2  | 26/10/30 04:00:22 INFO SecurityManager: Changing modify acls groups to: 
+spark-worker-2  | 26/10/30 04:00:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+spark-worker-2  | 26/10/30 04:00:22 INFO ExecutorRunner: Launch command: "/opt/bitnami/java/bin/java" "-cp" "/opt/bitnami/spark/conf/:/opt/bitnami/spark/jars/*" "-Xmx2048M" "-Dspark.driver.port=39989" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@58a6897b66a7:39989" "--executor-id" "1" "--hostname" "172.19.0.4" "--cores" "2" "--app-id" "app-20261030040022-0004" "--worker-url" "spark://Worker@172.19.0.4:41111" "--resourceProfileId" "0"
+spark-worker-2  | 26/10/30 04:00:26 INFO Worker: Asked to kill executor app-20261030040022-0004/1
+spark-worker-2  | 26/10/30 04:00:26 INFO ExecutorRunner: Runner thread for executor app-20261030040022-0004/1 interrupted
+spark-worker-2  | 26/10/30 04:00:26 INFO ExecutorRunner: Killing process!
+spark-worker-2  | 26/10/30 04:00:26 INFO Worker: Executor app-20261030040022-0004/1 finished with state KILLED exitStatus 143
+spark-worker-2  | 26/10/30 04:00:26 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 1
+spark-worker-2  | 26/10/30 04:00:26 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261030040022-0004, execId=1)
+spark-worker-2  | 26/10/30 04:00:26 INFO ExternalShuffleBlockResolver: Application app-20261030040022-0004 removed, cleanupLocalDirs = true
+spark-worker-2  | 26/10/30 04:00:26 INFO Worker: Cleaning up local directories for application app-20261030040022-0004

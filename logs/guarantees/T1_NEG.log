@@ -1,0 +1,448 @@
+ Container spark-master Running 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-telemetry-spark-submit-run-745c046eba66 Creating 
+ Container spark-telemetry-spark-submit-run-745c046eba66 Created 
+[38;5;6mspark [38;5;5m03:48:04.15 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m03:48:04.16 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m03:48:04.16 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m03:48:04.16 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m03:48:04.17 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m03:48:04.17 [0m[38;5;2mINFO [0m ==> 
+
+26/10/30 03:48:08 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/30 03:48:10 INFO SparkContext: Running Spark version 3.5.1
+26/10/30 03:48:10 INFO SparkContext: OS info Linux, 7.3.0-2-cachyos-bore-lto, amd64
+26/10/30 03:48:10 INFO SparkContext: Java version 17.0.12
+26/10/30 03:48:10 INFO ResourceUtils: ==============================================================
+26/10/30 03:48:10 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/30 03:48:10 INFO ResourceUtils: ==============================================================
+26/10/30 03:48:10 INFO SparkContext: Submitted application: SparkGuaranteeTest-T1_NEG
+26/10/30 03:48:10 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/30 03:48:10 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/10/30 03:48:10 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/30 03:48:10 INFO SecurityManager: Changing view acls to: spark
+26/10/30 03:48:10 INFO SecurityManager: Changing modify acls to: spark
+26/10/30 03:48:10 INFO SecurityManager: Changing view acls groups to: 
+26/10/30 03:48:10 INFO SecurityManager: Changing modify acls groups to: 
+26/10/30 03:48:10 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/30 03:48:11 INFO Utils: Successfully started service 'sparkDriver' on port 46779.
+26/10/30 03:48:11 INFO SparkEnv: Registering MapOutputTracker
+26/10/30 03:48:11 INFO SparkEnv: Registering BlockManagerMaster
+26/10/30 03:48:11 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/30 03:48:11 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/30 03:48:11 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/30 03:48:11 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-fdfa0007-18bb-4f29-87a5-258f40b47249
+26/10/30 03:48:11 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/10/30 03:48:11 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/30 03:48:12 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/30 03:48:12 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/30 03:48:12 INFO SparkContext: Added file file:///opt/bitnami/spark/jobs/pipeline.py at spark://7955ee1835b9:46779/files/pipeline.py with timestamp 1793332090414
+26/10/30 03:48:12 INFO Utils: Copying /opt/bitnami/spark/jobs/pipeline.py to /tmp/spark-fbaadd57-b626-4d4d-b544-a0e3cb18efae/userFiles-ec4395e4-936b-40e8-b30d-399171605d0d/pipeline.py
+26/10/30 03:48:12 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/10/30 03:48:12 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 61 ms (0 ms spent in bootstraps)
+26/10/30 03:48:12 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261030034812-0001
+26/10/30 03:48:12 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030034812-0001/0 on worker-20261030034650-172.19.0.4-41313 (172.19.0.4:41313) with 2 core(s)
+26/10/30 03:48:12 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030034812-0001/0 on hostPort 172.19.0.4:41313 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:48:12 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030034812-0001/1 on worker-20261030034641-172.19.0.3-43707 (172.19.0.3:43707) with 2 core(s)
+26/10/30 03:48:12 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030034812-0001/1 on hostPort 172.19.0.3:43707 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:48:12 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33473.
+26/10/30 03:48:12 INFO NettyBlockTransferService: Server created on 7955ee1835b9:33473
+26/10/30 03:48:12 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/30 03:48:12 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 7955ee1835b9, 33473, None)
+26/10/30 03:48:12 INFO BlockManagerMasterEndpoint: Registering block manager 7955ee1835b9:33473 with 434.4 MiB RAM, BlockManagerId(driver, 7955ee1835b9, 33473, None)
+26/10/30 03:48:12 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 7955ee1835b9, 33473, None)
+26/10/30 03:48:12 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 7955ee1835b9, 33473, None)
+26/10/30 03:48:12 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030034812-0001/0 is now RUNNING
+26/10/30 03:48:12 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030034812-0001/1 is now RUNNING
+26/10/30 03:48:13 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/10/30 03:48:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.4:38734) with ID 0,  ResourceProfileId 0
+26/10/30 03:48:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.3:33160) with ID 1,  ResourceProfileId 0
+26/10/30 03:48:20 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.4:40555 with 1048.8 MiB RAM, BlockManagerId(0, 172.19.0.4, 40555, None)
+26/10/30 03:48:21 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.3:35705 with 1048.8 MiB RAM, BlockManagerId(1, 172.19.0.3, 35705, None)
+26/10/30 03:48:21 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/10/30 03:48:21 INFO SharedState: Warehouse path is 'file:/opt/bitnami/spark/spark-warehouse'.
+26/10/30 03:48:23 INFO InMemoryFileIndex: It took 71 ms to list leaf files for 1 paths.
+26/10/30 03:48:26 INFO FileSourceStrategy: Pushed Filters: IsNotNull(timestamp),LessThan(timestamp,2026-09-24 04:53:20.0),IsNotNull(heart_rate),GreaterThanOrEqual(heart_rate,50),LessThanOrEqual(heart_rate,220)
+26/10/30 03:48:26 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(timestamp#0),(timestamp#0 < 2026-09-24 04:53:20),isnotnull(heart_rate#3),(heart_rate#3 >= 50),(heart_rate#3 <= 220)
+26/10/30 03:48:27 INFO CodeGenerator: Code generated in 356.297784 ms
+26/10/30 03:48:27 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 200.6 KiB, free 434.2 MiB)
+26/10/30 03:48:27 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.7 KiB, free 434.2 MiB)
+26/10/30 03:48:27 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 7955ee1835b9:33473 (size: 34.7 KiB, free: 434.4 MiB)
+26/10/30 03:48:27 INFO SparkContext: Created broadcast 0 from javaToPython at NativeMethodAccessorImpl.java:0
+26/10/30 03:48:27 INFO FileSourceScanExec: Planning scan with bin packing, max size: 89173481 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 03:48:27 INFO DAGScheduler: Registering RDD 4 (javaToPython at NativeMethodAccessorImpl.java:0) as input to shuffle 0
+26/10/30 03:48:27 INFO DAGScheduler: Got map stage job 0 (javaToPython at NativeMethodAccessorImpl.java:0) with 4 output partitions
+26/10/30 03:48:27 INFO DAGScheduler: Final stage: ShuffleMapStage 0 (javaToPython at NativeMethodAccessorImpl.java:0)
+26/10/30 03:48:27 INFO DAGScheduler: Parents of final stage: List()
+26/10/30 03:48:27 INFO DAGScheduler: Missing parents: List()
+26/10/30 03:48:27 INFO DAGScheduler: Submitting ShuffleMapStage 0 (MapPartitionsRDD[4] at javaToPython at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/10/30 03:48:27 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 21.2 KiB, free 434.1 MiB)
+26/10/30 03:48:27 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 9.8 KiB, free 434.1 MiB)
+26/10/30 03:48:27 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 7955ee1835b9:33473 (size: 9.8 KiB, free: 434.4 MiB)
+26/10/30 03:48:27 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:48:27 INFO DAGScheduler: Submitting 4 missing tasks from ShuffleMapStage 0 (MapPartitionsRDD[4] at javaToPython at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3))
+26/10/30 03:48:27 INFO TaskSchedulerImpl: Adding task set 0.0 with 4 tasks resource profile 0
+26/10/30 03:48:27 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.19.0.4, executor 0, partition 0, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:48:27 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (172.19.0.3, executor 1, partition 1, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:48:27 INFO TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2) (172.19.0.4, executor 0, partition 2, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:48:27 INFO TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3) (172.19.0.3, executor 1, partition 3, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:48:28 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.19.0.4:40555 (size: 9.8 KiB, free: 1048.8 MiB)
+26/10/30 03:48:28 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.19.0.3:35705 (size: 9.8 KiB, free: 1048.8 MiB)
+26/10/30 03:48:31 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.19.0.4:40555 (size: 34.7 KiB, free: 1048.8 MiB)
+26/10/30 03:48:31 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.19.0.3:35705 (size: 34.7 KiB, free: 1048.8 MiB)
+26/10/30 03:48:41 INFO TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 13178 ms on 172.19.0.3 (executor 1) (1/4)
+26/10/30 03:48:41 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 13686 ms on 172.19.0.3 (executor 1) (2/4)
+26/10/30 03:48:42 INFO TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 14105 ms on 172.19.0.4 (executor 0) (3/4)
+26/10/30 03:48:43 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 15997 ms on 172.19.0.4 (executor 0) (4/4)
+26/10/30 03:48:43 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/10/30 03:48:43 INFO DAGScheduler: ShuffleMapStage 0 (javaToPython at NativeMethodAccessorImpl.java:0) finished in 16.253 s
+26/10/30 03:48:43 INFO DAGScheduler: looking for newly runnable stages
+26/10/30 03:48:43 INFO DAGScheduler: running: Set()
+26/10/30 03:48:43 INFO DAGScheduler: waiting: Set()
+26/10/30 03:48:43 INFO DAGScheduler: failed: Set()
+26/10/30 03:48:44 INFO SparkContext: Starting job: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:178
+26/10/30 03:48:44 INFO DAGScheduler: Got job 1 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:178) with 8 output partitions
+26/10/30 03:48:44 INFO DAGScheduler: Final stage: ResultStage 2 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:178)
+26/10/30 03:48:44 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 1)
+26/10/30 03:48:44 INFO DAGScheduler: Missing parents: List()
+26/10/30 03:48:44 INFO DAGScheduler: Submitting ResultStage 2 (PythonRDD[9] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:178), which has no missing parents
+26/10/30 03:48:44 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 15.9 KiB, free 434.1 MiB)
+26/10/30 03:48:44 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 8.1 KiB, free 434.1 MiB)
+26/10/30 03:48:44 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 7955ee1835b9:33473 (size: 8.1 KiB, free: 434.3 MiB)
+26/10/30 03:48:44 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:48:44 INFO DAGScheduler: Submitting 8 missing tasks from ResultStage 2 (PythonRDD[9] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:178) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/10/30 03:48:44 INFO TaskSchedulerImpl: Adding task set 2.0 with 8 tasks resource profile 0
+26/10/30 03:48:44 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 4) (172.19.0.4, executor 0, partition 0, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:44 INFO TaskSetManager: Starting task 1.0 in stage 2.0 (TID 5) (172.19.0.4, executor 0, partition 1, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:44 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 7955ee1835b9:33473 in memory (size: 9.8 KiB, free: 434.4 MiB)
+26/10/30 03:48:44 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.19.0.4:40555 in memory (size: 9.8 KiB, free: 1048.8 MiB)
+26/10/30 03:48:44 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.19.0.3:35705 in memory (size: 9.8 KiB, free: 1048.8 MiB)
+26/10/30 03:48:44 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 172.19.0.4:40555 (size: 8.1 KiB, free: 1048.8 MiB)
+26/10/30 03:48:44 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.19.0.4:38734
+26/10/30 03:48:47 INFO TaskSetManager: Starting task 2.0 in stage 2.0 (TID 6) (172.19.0.4, executor 0, partition 2, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:47 WARN TaskSetManager: Lost task 0.0 in stage 2.0 (TID 4) (172.19.0.4 executor 0): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1247, in main
+    process()
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1239, in process
+    serializer.dump_stream(out_iter, outfile)
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/serializers.py", line 274, in dump_stream
+    vs = list(itertools.islice(iterator, batch))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/bitnami/spark/jobs/verify_guarantees.py", line 172, in always_failing_partition
+    raise RuntimeError(f"SIMULATED_FATAL_TASK_ERROR partition={idx} attempt={attempt}")
+RuntimeError: SIMULATED_FATAL_TASK_ERROR partition=0 attempt=0
+
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.handlePythonException(PythonRunner.scala:572)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:784)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.InterruptibleIterator.foreach(InterruptibleIterator.scala:28)
+	at scala.collection.generic.Growable.$plus$plus$eq(Growable.scala:62)
+	at scala.collection.generic.Growable.$plus$plus$eq$(Growable.scala:53)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:105)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:49)
+	at scala.collection.TraversableOnce.to(TraversableOnce.scala:366)
+	at scala.collection.TraversableOnce.to$(TraversableOnce.scala:364)
+	at org.apache.spark.InterruptibleIterator.to(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toBuffer(TraversableOnce.scala:358)
+	at scala.collection.TraversableOnce.toBuffer$(TraversableOnce.scala:358)
+	at org.apache.spark.InterruptibleIterator.toBuffer(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toArray(TraversableOnce.scala:345)
+	at scala.collection.TraversableOnce.toArray$(TraversableOnce.scala:339)
+	at org.apache.spark.InterruptibleIterator.toArray(InterruptibleIterator.scala:28)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$2(RDD.scala:1049)
+	at org.apache.spark.SparkContext.$anonfun$runJob$5(SparkContext.scala:2438)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/10/30 03:48:47 INFO TaskSetManager: Starting task 0.1 in stage 2.0 (TID 7) (172.19.0.3, executor 1, partition 0, ANY, 7790 bytes) 
+26/10/30 03:48:47 INFO TaskSetManager: Starting task 3.0 in stage 2.0 (TID 8) (172.19.0.3, executor 1, partition 3, ANY, 7790 bytes) 
+26/10/30 03:48:47 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 172.19.0.3:35705 (size: 8.1 KiB, free: 1048.8 MiB)
+26/10/30 03:48:48 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.19.0.3:33160
+26/10/30 03:48:48 INFO TaskSetManager: Starting task 4.0 in stage 2.0 (TID 9) (172.19.0.4, executor 0, partition 4, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:48 INFO TaskSetManager: Finished task 1.0 in stage 2.0 (TID 5) in 4310 ms on 172.19.0.4 (executor 0) (1/8)
+26/10/30 03:48:48 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 53251
+26/10/30 03:48:49 INFO TaskSetManager: Starting task 5.0 in stage 2.0 (TID 10) (172.19.0.4, executor 0, partition 5, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:49 INFO TaskSetManager: Finished task 2.0 in stage 2.0 (TID 6) in 1907 ms on 172.19.0.4 (executor 0) (2/8)
+26/10/30 03:48:49 INFO TaskSetManager: Starting task 6.0 in stage 2.0 (TID 11) (172.19.0.4, executor 0, partition 6, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:49 INFO TaskSetManager: Finished task 4.0 in stage 2.0 (TID 9) in 1379 ms on 172.19.0.4 (executor 0) (3/8)
+26/10/30 03:48:50 WARN TaskSetManager: Lost task 0.1 in stage 2.0 (TID 7) (172.19.0.3 executor 1): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1247, in main
+    process()
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1239, in process
+    serializer.dump_stream(out_iter, outfile)
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/serializers.py", line 274, in dump_stream
+    vs = list(itertools.islice(iterator, batch))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/bitnami/spark/jobs/verify_guarantees.py", line 172, in always_failing_partition
+    raise RuntimeError(f"SIMULATED_FATAL_TASK_ERROR partition={idx} attempt={attempt}")
+RuntimeError: SIMULATED_FATAL_TASK_ERROR partition=0 attempt=1
+
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.handlePythonException(PythonRunner.scala:572)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:784)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.InterruptibleIterator.foreach(InterruptibleIterator.scala:28)
+	at scala.collection.generic.Growable.$plus$plus$eq(Growable.scala:62)
+	at scala.collection.generic.Growable.$plus$plus$eq$(Growable.scala:53)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:105)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:49)
+	at scala.collection.TraversableOnce.to(TraversableOnce.scala:366)
+	at scala.collection.TraversableOnce.to$(TraversableOnce.scala:364)
+	at org.apache.spark.InterruptibleIterator.to(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toBuffer(TraversableOnce.scala:358)
+	at scala.collection.TraversableOnce.toBuffer$(TraversableOnce.scala:358)
+	at org.apache.spark.InterruptibleIterator.toBuffer(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toArray(TraversableOnce.scala:345)
+	at scala.collection.TraversableOnce.toArray$(TraversableOnce.scala:339)
+	at org.apache.spark.InterruptibleIterator.toArray(InterruptibleIterator.scala:28)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$2(RDD.scala:1049)
+	at org.apache.spark.SparkContext.$anonfun$runJob$5(SparkContext.scala:2438)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/10/30 03:48:51 INFO TaskSetManager: Starting task 0.2 in stage 2.0 (TID 12) (172.19.0.4, executor 0, partition 0, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:51 INFO TaskSetManager: Finished task 5.0 in stage 2.0 (TID 10) in 1972 ms on 172.19.0.4 (executor 0) (4/8)
+26/10/30 03:48:51 INFO TaskSetManager: Starting task 7.0 in stage 2.0 (TID 13) (172.19.0.4, executor 0, partition 7, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:51 WARN TaskSetManager: Lost task 0.2 in stage 2.0 (TID 12) (172.19.0.4 executor 0): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1247, in main
+    process()
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1239, in process
+    serializer.dump_stream(out_iter, outfile)
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/serializers.py", line 274, in dump_stream
+    vs = list(itertools.islice(iterator, batch))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/bitnami/spark/jobs/verify_guarantees.py", line 172, in always_failing_partition
+    raise RuntimeError(f"SIMULATED_FATAL_TASK_ERROR partition={idx} attempt={attempt}")
+RuntimeError: SIMULATED_FATAL_TASK_ERROR partition=0 attempt=2
+
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.handlePythonException(PythonRunner.scala:572)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:784)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.InterruptibleIterator.foreach(InterruptibleIterator.scala:28)
+	at scala.collection.generic.Growable.$plus$plus$eq(Growable.scala:62)
+	at scala.collection.generic.Growable.$plus$plus$eq$(Growable.scala:53)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:105)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:49)
+	at scala.collection.TraversableOnce.to(TraversableOnce.scala:366)
+	at scala.collection.TraversableOnce.to$(TraversableOnce.scala:364)
+	at org.apache.spark.InterruptibleIterator.to(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toBuffer(TraversableOnce.scala:358)
+	at scala.collection.TraversableOnce.toBuffer$(TraversableOnce.scala:358)
+	at org.apache.spark.InterruptibleIterator.toBuffer(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toArray(TraversableOnce.scala:345)
+	at scala.collection.TraversableOnce.toArray$(TraversableOnce.scala:339)
+	at org.apache.spark.InterruptibleIterator.toArray(InterruptibleIterator.scala:28)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$2(RDD.scala:1049)
+	at org.apache.spark.SparkContext.$anonfun$runJob$5(SparkContext.scala:2438)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/10/30 03:48:52 INFO TaskSetManager: Starting task 0.3 in stage 2.0 (TID 14) (172.19.0.4, executor 0, partition 0, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:48:52 INFO TaskSetManager: Finished task 6.0 in stage 2.0 (TID 11) in 2108 ms on 172.19.0.4 (executor 0) (5/8)
+26/10/30 03:48:52 INFO TaskSetManager: Finished task 3.0 in stage 2.0 (TID 8) in 5081 ms on 172.19.0.3 (executor 1) (6/8)
+26/10/30 03:48:52 WARN TaskSetManager: Lost task 0.3 in stage 2.0 (TID 14) (172.19.0.4 executor 0): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1247, in main
+    process()
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1239, in process
+    serializer.dump_stream(out_iter, outfile)
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/serializers.py", line 274, in dump_stream
+    vs = list(itertools.islice(iterator, batch))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/bitnami/spark/jobs/verify_guarantees.py", line 172, in always_failing_partition
+    raise RuntimeError(f"SIMULATED_FATAL_TASK_ERROR partition={idx} attempt={attempt}")
+RuntimeError: SIMULATED_FATAL_TASK_ERROR partition=0 attempt=3
+
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.handlePythonException(PythonRunner.scala:572)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:784)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.InterruptibleIterator.foreach(InterruptibleIterator.scala:28)
+	at scala.collection.generic.Growable.$plus$plus$eq(Growable.scala:62)
+	at scala.collection.generic.Growable.$plus$plus$eq$(Growable.scala:53)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:105)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:49)
+	at scala.collection.TraversableOnce.to(TraversableOnce.scala:366)
+	at scala.collection.TraversableOnce.to$(TraversableOnce.scala:364)
+	at org.apache.spark.InterruptibleIterator.to(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toBuffer(TraversableOnce.scala:358)
+	at scala.collection.TraversableOnce.toBuffer$(TraversableOnce.scala:358)
+	at org.apache.spark.InterruptibleIterator.toBuffer(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toArray(TraversableOnce.scala:345)
+	at scala.collection.TraversableOnce.toArray$(TraversableOnce.scala:339)
+	at org.apache.spark.InterruptibleIterator.toArray(InterruptibleIterator.scala:28)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$2(RDD.scala:1049)
+	at org.apache.spark.SparkContext.$anonfun$runJob$5(SparkContext.scala:2438)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/10/30 03:48:52 ERROR TaskSetManager: Task 0 in stage 2.0 failed 4 times; aborting job
+26/10/30 03:48:52 INFO TaskSchedulerImpl: Cancelling stage 2
+26/10/30 03:48:52 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage cancelled: Job aborted due to stage failure: Task 0 in stage 2.0 failed 4 times, most recent failure: Lost task 0.3 in stage 2.0 (TID 14) (172.19.0.4 executor 0): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1247, in main
+    process()
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1239, in process
+    serializer.dump_stream(out_iter, outfile)
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/serializers.py", line 274, in dump_stream
+    vs = list(itertools.islice(iterator, batch))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/bitnami/spark/jobs/verify_guarantees.py", line 172, in always_failing_partition
+    raise RuntimeError(f"SIMULATED_FATAL_TASK_ERROR partition={idx} attempt={attempt}")
+RuntimeError: SIMULATED_FATAL_TASK_ERROR partition=0 attempt=3
+
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.handlePythonException(PythonRunner.scala:572)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:784)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.InterruptibleIterator.foreach(InterruptibleIterator.scala:28)
+	at scala.collection.generic.Growable.$plus$plus$eq(Growable.scala:62)
+	at scala.collection.generic.Growable.$plus$plus$eq$(Growable.scala:53)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:105)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:49)
+	at scala.collection.TraversableOnce.to(TraversableOnce.scala:366)
+	at scala.collection.TraversableOnce.to$(TraversableOnce.scala:364)
+	at org.apache.spark.InterruptibleIterator.to(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toBuffer(TraversableOnce.scala:358)
+	at scala.collection.TraversableOnce.toBuffer$(TraversableOnce.scala:358)
+	at org.apache.spark.InterruptibleIterator.toBuffer(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toArray(TraversableOnce.scala:345)
+	at scala.collection.TraversableOnce.toArray$(TraversableOnce.scala:339)
+	at org.apache.spark.InterruptibleIterator.toArray(InterruptibleIterator.scala:28)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$2(RDD.scala:1049)
+	at org.apache.spark.SparkContext.$anonfun$runJob$5(SparkContext.scala:2438)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+Driver stacktrace:
+26/10/30 03:48:52 INFO TaskSchedulerImpl: Stage 2 was cancelled
+26/10/30 03:48:52 INFO DAGScheduler: ResultStage 2 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:178) failed in 8.587 s due to Job aborted due to stage failure: Task 0 in stage 2.0 failed 4 times, most recent failure: Lost task 0.3 in stage 2.0 (TID 14) (172.19.0.4 executor 0): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1247, in main
+    process()
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/worker.py", line 1239, in process
+    serializer.dump_stream(out_iter, outfile)
+  File "/opt/bitnami/spark/python/lib/pyspark.zip/pyspark/serializers.py", line 274, in dump_stream
+    vs = list(itertools.islice(iterator, batch))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/bitnami/spark/jobs/verify_guarantees.py", line 172, in always_failing_partition
+    raise RuntimeError(f"SIMULATED_FATAL_TASK_ERROR partition={idx} attempt={attempt}")
+RuntimeError: SIMULATED_FATAL_TASK_ERROR partition=0 attempt=3
+
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.handlePythonException(PythonRunner.scala:572)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:784)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.InterruptibleIterator.foreach(InterruptibleIterator.scala:28)
+	at scala.collection.generic.Growable.$plus$plus$eq(Growable.scala:62)
+	at scala.collection.generic.Growable.$plus$plus$eq$(Growable.scala:53)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:105)
+	at scala.collection.mutable.ArrayBuffer.$plus$plus$eq(ArrayBuffer.scala:49)
+	at scala.collection.TraversableOnce.to(TraversableOnce.scala:366)
+	at scala.collection.TraversableOnce.to$(TraversableOnce.scala:364)
+	at org.apache.spark.InterruptibleIterator.to(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toBuffer(TraversableOnce.scala:358)
+	at scala.collection.TraversableOnce.toBuffer$(TraversableOnce.scala:358)
+	at org.apache.spark.InterruptibleIterator.toBuffer(InterruptibleIterator.scala:28)
+	at scala.collection.TraversableOnce.toArray(TraversableOnce.scala:345)
+	at scala.collection.TraversableOnce.toArray$(TraversableOnce.scala:339)
+	at org.apache.spark.InterruptibleIterator.toArray(InterruptibleIterator.scala:28)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$2(RDD.scala:1049)
+	at org.apache.spark.SparkContext.$anonfun$runJob$5(SparkContext.scala:2438)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+Driver stacktrace:
+26/10/30 03:48:52 INFO DAGScheduler: Job 1 failed: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:178, took 8.649227 s
+
+=== РЕЗУЛЬТАТ ТЕСТА T1_NEG: PASS ===
+  job_aborted_as_expected           : True
+  error_summary                     : : org.apache.spark.SparkException: Job aborted due to stage failure: Task 0 in stage 2.0 failed 4 times, most recent failure: Lost task 0.3 in stage 2.0 (TID 14) (172.19.0.4 executor 0): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+26/10/30 03:48:53 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/10/30 03:48:53 INFO SparkUI: Stopped Spark web UI at http://7955ee1835b9:4040
+26/10/30 03:48:53 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/10/30 03:48:53 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/10/30 03:48:53 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/10/30 03:48:53 WARN Dispatcher: Message RequestMessage(172.19.0.4:38734, NettyRpcEndpointRef(spark://CoarseGrainedScheduler@7955ee1835b9:46779), StatusUpdate(0,13,KILLED,org.apache.spark.util.SerializableBuffer@6d607037,1,Map())) dropped due to sparkEnv is stopped. Could not find CoarseGrainedScheduler.
+26/10/30 03:48:53 INFO MemoryStore: MemoryStore cleared
+26/10/30 03:48:53 INFO BlockManager: BlockManager stopped
+26/10/30 03:48:53 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/10/30 03:48:53 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/10/30 03:48:53 INFO SparkContext: Successfully stopped SparkContext
+26/10/30 03:48:54 INFO ShutdownHookManager: Shutdown hook called
+26/10/30 03:48:54 INFO ShutdownHookManager: Deleting directory /tmp/localPyFiles-fab395e6-bc54-4a15-b912-04925cc8b5e6
+26/10/30 03:48:54 INFO ShutdownHookManager: Deleting directory /tmp/spark-fbaadd57-b626-4d4d-b544-a0e3cb18efae
+26/10/30 03:48:54 INFO ShutdownHookManager: Deleting directory /tmp/spark-14201d2b-2381-46ff-9e1f-a78dcbba1d48
+26/10/30 03:48:54 INFO ShutdownHookManager: Deleting directory /tmp/spark-fbaadd57-b626-4d4d-b544-a0e3cb18efae/pyspark-c28119d4-ec0a-4384-9f1f-fc47ba3d0ee2

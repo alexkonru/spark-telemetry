@@ -1,0 +1,485 @@
+ Container spark-master Running 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-telemetry-spark-submit-run-cca2f9efcb88 Creating 
+ Container spark-telemetry-spark-submit-run-cca2f9efcb88 Created 
+[38;5;6mspark [38;5;5m03:50:54.06 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m03:50:54.06 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m03:50:54.07 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m03:50:54.07 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m03:50:54.07 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m03:50:54.08 [0m[38;5;2mINFO [0m ==> 
+
+26/10/30 03:50:58 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/30 03:51:01 INFO SparkContext: Running Spark version 3.5.1
+26/10/30 03:51:01 INFO SparkContext: OS info Linux, 7.3.0-2-cachyos-bore-lto, amd64
+26/10/30 03:51:01 INFO SparkContext: Java version 17.0.12
+26/10/30 03:51:01 INFO ResourceUtils: ==============================================================
+26/10/30 03:51:01 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/30 03:51:01 INFO ResourceUtils: ==============================================================
+26/10/30 03:51:01 INFO SparkContext: Submitted application: SparkGuaranteeTest-T3
+26/10/30 03:51:01 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/30 03:51:01 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/10/30 03:51:01 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/30 03:51:01 INFO SecurityManager: Changing view acls to: spark
+26/10/30 03:51:01 INFO SecurityManager: Changing modify acls to: spark
+26/10/30 03:51:01 INFO SecurityManager: Changing view acls groups to: 
+26/10/30 03:51:01 INFO SecurityManager: Changing modify acls groups to: 
+26/10/30 03:51:01 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/30 03:51:02 INFO Utils: Successfully started service 'sparkDriver' on port 46659.
+26/10/30 03:51:02 INFO SparkEnv: Registering MapOutputTracker
+26/10/30 03:51:02 INFO SparkEnv: Registering BlockManagerMaster
+26/10/30 03:51:02 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/30 03:51:02 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/30 03:51:02 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/30 03:51:02 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-70fbcae0-a75c-407f-a028-23e9551277f7
+26/10/30 03:51:02 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/10/30 03:51:02 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/30 03:51:03 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/30 03:51:03 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/30 03:51:03 INFO SparkContext: Added file file:///opt/bitnami/spark/jobs/pipeline.py at spark://08fe90dd3619:46659/files/pipeline.py with timestamp 1793332261245
+26/10/30 03:51:03 INFO Utils: Copying /opt/bitnami/spark/jobs/pipeline.py to /tmp/spark-eb760b9a-0c81-4fd8-8678-21874e0dfa6b/userFiles-ea80dac7-81ea-482f-99a7-5d8baf877b37/pipeline.py
+26/10/30 03:51:03 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/10/30 03:51:04 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 209 ms (0 ms spent in bootstraps)
+26/10/30 03:51:04 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261030035104-0003
+26/10/30 03:51:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035104-0003/0 on worker-20261030035050-172.19.0.4-35753 (172.19.0.4:35753) with 2 core(s)
+26/10/30 03:51:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035104-0003/0 on hostPort 172.19.0.4:35753 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:51:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035104-0003/1 on worker-20261030034641-172.19.0.3-43707 (172.19.0.3:43707) with 2 core(s)
+26/10/30 03:51:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035104-0003/1 on hostPort 172.19.0.3:43707 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:51:04 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44843.
+26/10/30 03:51:04 INFO NettyBlockTransferService: Server created on 08fe90dd3619:44843
+26/10/30 03:51:04 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/30 03:51:04 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 08fe90dd3619, 44843, None)
+26/10/30 03:51:04 INFO BlockManagerMasterEndpoint: Registering block manager 08fe90dd3619:44843 with 434.4 MiB RAM, BlockManagerId(driver, 08fe90dd3619, 44843, None)
+26/10/30 03:51:04 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 08fe90dd3619, 44843, None)
+26/10/30 03:51:04 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035104-0003/1 is now RUNNING
+26/10/30 03:51:04 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 08fe90dd3619, 44843, None)
+26/10/30 03:51:05 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035104-0003/0 is now RUNNING
+26/10/30 03:51:06 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/10/30 03:51:15 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.3:45316) with ID 1,  ResourceProfileId 0
+26/10/30 03:51:16 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.4:54170) with ID 0,  ResourceProfileId 0
+26/10/30 03:51:16 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.3:37967 with 1048.8 MiB RAM, BlockManagerId(1, 172.19.0.3, 37967, None)
+26/10/30 03:51:16 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/10/30 03:51:16 INFO SharedState: Warehouse path is 'file:/opt/bitnami/spark/spark-warehouse'.
+26/10/30 03:51:16 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.4:42665 with 1048.8 MiB RAM, BlockManagerId(0, 172.19.0.4, 42665, None)
+26/10/30 03:51:19 INFO InMemoryFileIndex: It took 134 ms to list leaf files for 1 paths.
+26/10/30 03:51:24 INFO FileSourceStrategy: Pushed Filters: IsNotNull(timestamp),LessThan(timestamp,2026-09-24 04:53:20.0),IsNotNull(heart_rate),GreaterThanOrEqual(heart_rate,50),LessThanOrEqual(heart_rate,220)
+26/10/30 03:51:24 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(timestamp#0),(timestamp#0 < 2026-09-24 04:53:20),isnotnull(heart_rate#3),(heart_rate#3 >= 50),(heart_rate#3 <= 220)
+26/10/30 03:51:25 INFO CodeGenerator: Code generated in 538.512986 ms
+26/10/30 03:51:25 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 207.9 KiB, free 434.2 MiB)
+26/10/30 03:51:25 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.8 KiB, free 434.2 MiB)
+26/10/30 03:51:25 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 08fe90dd3619:44843 (size: 34.8 KiB, free: 434.4 MiB)
+26/10/30 03:51:25 INFO SparkContext: Created broadcast 0 from count at NativeMethodAccessorImpl.java:0
+26/10/30 03:51:25 INFO FileSourceScanExec: Planning scan with bin packing, max size: 89173481 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 03:51:26 INFO DAGScheduler: Registering RDD 3 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 0
+26/10/30 03:51:26 INFO DAGScheduler: Got map stage job 0 (count at NativeMethodAccessorImpl.java:0) with 4 output partitions
+26/10/30 03:51:26 INFO DAGScheduler: Final stage: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0)
+26/10/30 03:51:26 INFO DAGScheduler: Parents of final stage: List()
+26/10/30 03:51:26 INFO DAGScheduler: Missing parents: List()
+26/10/30 03:51:26 INFO DAGScheduler: Submitting ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/10/30 03:51:26 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 19.8 KiB, free 434.1 MiB)
+26/10/30 03:51:26 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 9.5 KiB, free 434.1 MiB)
+26/10/30 03:51:26 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 08fe90dd3619:44843 (size: 9.5 KiB, free: 434.4 MiB)
+26/10/30 03:51:26 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:51:27 INFO DAGScheduler: Submitting 4 missing tasks from ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3))
+26/10/30 03:51:27 INFO TaskSchedulerImpl: Adding task set 0.0 with 4 tasks resource profile 0
+26/10/30 03:51:27 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.19.0.4, executor 0, partition 0, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:27 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (172.19.0.3, executor 1, partition 1, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:27 INFO TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2) (172.19.0.4, executor 0, partition 2, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:27 INFO TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3) (172.19.0.3, executor 1, partition 3, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:28 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.19.0.4:42665 (size: 9.5 KiB, free: 1048.8 MiB)
+26/10/30 03:51:28 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.19.0.3:37967 (size: 9.5 KiB, free: 1048.8 MiB)
+26/10/30 03:51:32 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.19.0.3:37967 (size: 34.8 KiB, free: 1048.8 MiB)
+26/10/30 03:51:32 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.19.0.4:42665 (size: 34.8 KiB, free: 1048.8 MiB)
+26/10/30 03:51:42 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 15661 ms on 172.19.0.3 (executor 1) (1/4)
+26/10/30 03:51:42 INFO TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 15687 ms on 172.19.0.3 (executor 1) (2/4)
+26/10/30 03:51:43 INFO TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 16421 ms on 172.19.0.4 (executor 0) (3/4)
+26/10/30 03:51:43 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 16474 ms on 172.19.0.4 (executor 0) (4/4)
+26/10/30 03:51:43 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/10/30 03:51:43 INFO DAGScheduler: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0) finished in 16.866 s
+26/10/30 03:51:43 INFO DAGScheduler: looking for newly runnable stages
+26/10/30 03:51:43 INFO DAGScheduler: running: Set()
+26/10/30 03:51:43 INFO DAGScheduler: waiting: Set()
+26/10/30 03:51:43 INFO DAGScheduler: failed: Set()
+26/10/30 03:51:43 INFO CodeGenerator: Code generated in 44.206232 ms
+26/10/30 03:51:43 INFO SparkContext: Starting job: count at NativeMethodAccessorImpl.java:0
+26/10/30 03:51:43 INFO DAGScheduler: Got job 1 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/10/30 03:51:43 INFO DAGScheduler: Final stage: ResultStage 2 (count at NativeMethodAccessorImpl.java:0)
+26/10/30 03:51:43 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 1)
+26/10/30 03:51:43 INFO DAGScheduler: Missing parents: List()
+26/10/30 03:51:43 INFO DAGScheduler: Submitting ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/10/30 03:51:43 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 12.5 KiB, free 434.1 MiB)
+26/10/30 03:51:43 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 434.1 MiB)
+26/10/30 03:51:43 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 08fe90dd3619:44843 (size: 5.9 KiB, free: 434.4 MiB)
+26/10/30 03:51:43 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:51:43 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/10/30 03:51:43 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+26/10/30 03:51:44 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 4) (172.19.0.3, executor 1, partition 0, NODE_LOCAL, 7790 bytes) 
+26/10/30 03:51:44 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 08fe90dd3619:44843 in memory (size: 9.5 KiB, free: 434.4 MiB)
+26/10/30 03:51:44 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.19.0.3:37967 in memory (size: 9.5 KiB, free: 1048.8 MiB)
+26/10/30 03:51:44 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.19.0.4:42665 in memory (size: 9.5 KiB, free: 1048.8 MiB)
+26/10/30 03:51:44 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 172.19.0.3:37967 (size: 5.9 KiB, free: 1048.8 MiB)
+26/10/30 03:51:44 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.19.0.3:45316
+26/10/30 03:51:44 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 4) in 849 ms on 172.19.0.3 (executor 1) (1/1)
+26/10/30 03:51:44 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/10/30 03:51:44 INFO DAGScheduler: ResultStage 2 (count at NativeMethodAccessorImpl.java:0) finished in 0.924 s
+26/10/30 03:51:44 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/10/30 03:51:44 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage finished
+26/10/30 03:51:44 INFO DAGScheduler: Job 1 finished: count at NativeMethodAccessorImpl.java:0, took 1.025923 s
+26/10/30 03:51:45 INFO FileSourceStrategy: Pushed Filters: IsNotNull(timestamp),LessThan(timestamp,2026-09-24 04:53:20.0),IsNotNull(heart_rate),GreaterThanOrEqual(heart_rate,50),LessThanOrEqual(heart_rate,220)
+26/10/30 03:51:45 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(timestamp#0),(timestamp#0 < 2026-09-24 04:53:20),isnotnull(heart_rate#3),(heart_rate#3 >= 50),(heart_rate#3 <= 220)
+26/10/30 03:51:45 INFO CodeGenerator: Code generated in 33.449562 ms
+26/10/30 03:51:45 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 207.9 KiB, free 433.9 MiB)
+26/10/30 03:51:45 INFO BlockManagerInfo: Removed broadcast_2_piece0 on 08fe90dd3619:44843 in memory (size: 5.9 KiB, free: 434.4 MiB)
+26/10/30 03:51:45 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 34.8 KiB, free 433.9 MiB)
+26/10/30 03:51:45 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 08fe90dd3619:44843 (size: 34.8 KiB, free: 434.3 MiB)
+26/10/30 03:51:45 INFO SparkContext: Created broadcast 3 from javaToPython at NativeMethodAccessorImpl.java:0
+26/10/30 03:51:45 INFO BlockManagerInfo: Removed broadcast_2_piece0 on 172.19.0.3:37967 in memory (size: 5.9 KiB, free: 1048.8 MiB)
+26/10/30 03:51:45 INFO FileSourceScanExec: Planning scan with bin packing, max size: 89173481 bytes, open cost is considered as scanning 4194304 bytes.
+26/10/30 03:51:45 INFO SparkContext: Starting job: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287
+26/10/30 03:51:45 INFO DAGScheduler: Registering RDD 14 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) as input to shuffle 1
+26/10/30 03:51:45 INFO DAGScheduler: Got job 2 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) with 8 output partitions
+26/10/30 03:51:45 INFO DAGScheduler: Final stage: ResultStage 4 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287)
+26/10/30 03:51:45 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 3)
+26/10/30 03:51:45 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 3)
+26/10/30 03:51:45 INFO DAGScheduler: Submitting ShuffleMapStage 3 (PairwiseRDD[14] at reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265), which has no missing parents
+26/10/30 03:51:45 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 30.1 KiB, free 433.9 MiB)
+26/10/30 03:51:45 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 15.0 KiB, free 433.9 MiB)
+26/10/30 03:51:45 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 08fe90dd3619:44843 (size: 15.0 KiB, free: 434.3 MiB)
+26/10/30 03:51:45 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:51:45 INFO DAGScheduler: Submitting 4 missing tasks from ShuffleMapStage 3 (PairwiseRDD[14] at reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) (first 15 tasks are for partitions Vector(0, 1, 2, 3))
+26/10/30 03:51:45 INFO TaskSchedulerImpl: Adding task set 3.0 with 4 tasks resource profile 0
+26/10/30 03:51:45 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 5) (172.19.0.4, executor 0, partition 0, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:45 INFO TaskSetManager: Starting task 1.0 in stage 3.0 (TID 6) (172.19.0.3, executor 1, partition 1, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:45 INFO TaskSetManager: Starting task 2.0 in stage 3.0 (TID 7) (172.19.0.4, executor 0, partition 2, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:45 INFO TaskSetManager: Starting task 3.0 in stage 3.0 (TID 8) (172.19.0.3, executor 1, partition 3, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:51:45 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 172.19.0.3:37967 (size: 15.0 KiB, free: 1048.8 MiB)
+26/10/30 03:51:45 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 172.19.0.4:42665 (size: 15.0 KiB, free: 1048.8 MiB)
+26/10/30 03:51:49 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 172.19.0.4:42665 (size: 34.8 KiB, free: 1048.7 MiB)
+26/10/30 03:51:49 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 172.19.0.3:37967 (size: 34.8 KiB, free: 1048.7 MiB)
+26/10/30 03:51:56 INFO TaskSetManager: Finished task 3.0 in stage 3.0 (TID 8) in 11188 ms on 172.19.0.3 (executor 1) (1/4)
+26/10/30 03:51:56 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 36257
+26/10/30 03:51:56 INFO TaskSetManager: Finished task 1.0 in stage 3.0 (TID 6) in 11317 ms on 172.19.0.3 (executor 1) (2/4)
+26/10/30 03:52:03 INFO TaskSetManager: Finished task 2.0 in stage 3.0 (TID 7) in 17737 ms on 172.19.0.4 (executor 0) (3/4)
+26/10/30 03:52:07 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 5) in 21627 ms on 172.19.0.4 (executor 0) (4/4)
+26/10/30 03:52:07 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+26/10/30 03:52:07 INFO DAGScheduler: ShuffleMapStage 3 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) finished in 21.721 s
+26/10/30 03:52:07 INFO DAGScheduler: looking for newly runnable stages
+26/10/30 03:52:07 INFO DAGScheduler: running: Set()
+26/10/30 03:52:07 INFO DAGScheduler: waiting: Set(ResultStage 4)
+26/10/30 03:52:07 INFO DAGScheduler: failed: Set()
+26/10/30 03:52:07 INFO DAGScheduler: Submitting ResultStage 4 (PythonRDD[17] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287), which has no missing parents
+26/10/30 03:52:07 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 12.0 KiB, free 433.9 MiB)
+26/10/30 03:52:07 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 7.2 KiB, free 433.9 MiB)
+26/10/30 03:52:07 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 08fe90dd3619:44843 (size: 7.2 KiB, free: 434.3 MiB)
+26/10/30 03:52:07 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:52:07 INFO DAGScheduler: Submitting 8 missing tasks from ResultStage 4 (PythonRDD[17] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/10/30 03:52:07 INFO TaskSchedulerImpl: Adding task set 4.0 with 8 tasks resource profile 0
+26/10/30 03:52:07 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 9) (172.19.0.4, executor 0, partition 0, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:07 INFO TaskSetManager: Starting task 1.0 in stage 4.0 (TID 10) (172.19.0.4, executor 0, partition 1, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:07 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 172.19.0.4:42665 (size: 7.2 KiB, free: 1048.7 MiB)
+26/10/30 03:52:07 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 1 to 172.19.0.4:54170
+26/10/30 03:52:10 INFO TaskSetManager: Starting task 2.0 in stage 4.0 (TID 11) (172.19.0.3, executor 1, partition 2, ANY, 7608 bytes) 
+26/10/30 03:52:10 INFO TaskSetManager: Starting task 3.0 in stage 4.0 (TID 12) (172.19.0.3, executor 1, partition 3, ANY, 7608 bytes) 
+26/10/30 03:52:13 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 172.19.0.3:37967 (size: 7.2 KiB, free: 1048.7 MiB)
+26/10/30 03:52:13 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 1 to 172.19.0.3:45316
+26/10/30 03:52:15 WARN HeartbeatReceiver: Removing executor 0 with no recent heartbeats: 8360 ms exceeds timeout 8000 ms
+26/10/30 03:52:15 INFO StandaloneSchedulerBackend: Requesting to kill executor(s) 0
+26/10/30 03:52:15 INFO StandaloneSchedulerBackend: Actual list of executor(s) to be killed is 0
+26/10/30 03:52:15 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035104-0003/2 on worker-20261030035050-172.19.0.4-35753 (172.19.0.4:35753) with 2 core(s)
+26/10/30 03:52:15 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035104-0003/2 on hostPort 172.19.0.4:35753 with 2 core(s), 2.0 GiB RAM
+26/10/30 03:52:15 ERROR TaskSchedulerImpl: Lost executor 0 on 172.19.0.4: Executor heartbeat timed out after 8360 ms
+26/10/30 03:52:15 WARN TaskSetManager: Lost task 1.0 in stage 4.0 (TID 10) (172.19.0.4 executor 0): ExecutorLostFailure (executor 0 exited caused by one of the running tasks) Reason: Executor heartbeat timed out after 8360 ms
+26/10/30 03:52:15 WARN TaskSetManager: Lost task 0.0 in stage 4.0 (TID 9) (172.19.0.4 executor 0): ExecutorLostFailure (executor 0 exited caused by one of the running tasks) Reason: Executor heartbeat timed out after 8360 ms
+26/10/30 03:52:15 INFO DAGScheduler: Executor lost: 0 (epoch 2)
+26/10/30 03:52:15 INFO BlockManagerMasterEndpoint: Trying to remove executor 0 from BlockManagerMaster.
+26/10/30 03:52:15 INFO BlockManagerMasterEndpoint: Removing block manager BlockManagerId(0, 172.19.0.4, 42665, None)
+26/10/30 03:52:15 INFO BlockManagerMaster: Removed 0 successfully in removeExecutor
+26/10/30 03:52:15 INFO DAGScheduler: Shuffle files lost for executor: 0 (epoch 2)
+26/10/30 03:52:17 INFO TaskSetManager: Starting task 0.1 in stage 4.0 (TID 13) (172.19.0.3, executor 1, partition 0, ANY, 7608 bytes) 
+26/10/30 03:52:17 WARN TaskSetManager: Lost task 3.0 in stage 4.0 (TID 12) (172.19.0.3 executor 1): FetchFailed(BlockManagerId(0, 172.19.0.4, 42665, None), shuffleId=1, mapIndex=0, mapId=5, reduceId=3, message=
+org.apache.spark.shuffle.FetchFailedException
+	at org.apache.spark.errors.SparkCoreErrors$.fetchFailedError(SparkCoreErrors.scala:437)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.throwFetchFailedException(ShuffleBlockFetcherIterator.scala:1233)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:971)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:86)
+	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+	at scala.collection.Iterator$$anon$11.nextCur(Iterator.scala:486)
+	at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:492)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.util.CompletionIterator.hasNext(CompletionIterator.scala:31)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+Caused by: org.apache.spark.ExecutorDeadException: [INTERNAL_ERROR_NETWORK] The relative remote executor(Id: 0), which maintains the block data to fetch is dead.
+	at org.apache.spark.network.netty.NettyBlockTransferService$$anon$2.createAndStart(NettyBlockTransferService.scala:141)
+	at org.apache.spark.network.netty.NettyBlockTransferService.fetchBlocks(NettyBlockTransferService.scala:153)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.sendRequest(ShuffleBlockFetcherIterator.scala:374)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.send$1(ShuffleBlockFetcherIterator.scala:1203)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.fetchUpToMaxBytes(ShuffleBlockFetcherIterator.scala:1195)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.initialize(ShuffleBlockFetcherIterator.scala:715)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.<init>(ShuffleBlockFetcherIterator.scala:194)
+	at org.apache.spark.shuffle.BlockStoreShuffleReader.read(BlockStoreShuffleReader.scala:73)
+	at org.apache.spark.rdd.ShuffledRDD.compute(ShuffledRDD.scala:106)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:67)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+)
+26/10/30 03:52:17 INFO DAGScheduler: Marking ResultStage 4 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) as failed due to a fetch failure from ShuffleMapStage 3 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265)
+26/10/30 03:52:17 INFO TaskSetManager: task 3.0 in stage 4.0 (TID 12) failed, but the task will not be re-executed (either because the task failed with a shuffle data fetch failure, so the previous stage needs to be re-run, or because a different copy of the task has already succeeded).
+26/10/30 03:52:17 INFO DAGScheduler: ResultStage 4 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) failed in 10.642 s due to org.apache.spark.shuffle.FetchFailedException
+	at org.apache.spark.errors.SparkCoreErrors$.fetchFailedError(SparkCoreErrors.scala:437)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.throwFetchFailedException(ShuffleBlockFetcherIterator.scala:1233)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:971)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:86)
+	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+	at scala.collection.Iterator$$anon$11.nextCur(Iterator.scala:486)
+	at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:492)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.util.CompletionIterator.hasNext(CompletionIterator.scala:31)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+Caused by: org.apache.spark.ExecutorDeadException: [INTERNAL_ERROR_NETWORK] The relative remote executor(Id: 0), which maintains the block data to fetch is dead.
+	at org.apache.spark.network.netty.NettyBlockTransferService$$anon$2.createAndStart(NettyBlockTransferService.scala:141)
+	at org.apache.spark.network.netty.NettyBlockTransferService.fetchBlocks(NettyBlockTransferService.scala:153)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.sendRequest(ShuffleBlockFetcherIterator.scala:374)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.send$1(ShuffleBlockFetcherIterator.scala:1203)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.fetchUpToMaxBytes(ShuffleBlockFetcherIterator.scala:1195)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.initialize(ShuffleBlockFetcherIterator.scala:715)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.<init>(ShuffleBlockFetcherIterator.scala:194)
+	at org.apache.spark.shuffle.BlockStoreShuffleReader.read(BlockStoreShuffleReader.scala:73)
+	at org.apache.spark.rdd.ShuffledRDD.compute(ShuffledRDD.scala:106)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:67)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/10/30 03:52:17 INFO DAGScheduler: Resubmitting ShuffleMapStage 3 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) and ResultStage 4 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) due to fetch failure
+26/10/30 03:52:18 INFO DAGScheduler: Resubmitting failed stages
+26/10/30 03:52:18 INFO DAGScheduler: Submitting ShuffleMapStage 3 (PairwiseRDD[14] at reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265), which has no missing parents
+26/10/30 03:52:18 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 30.1 KiB, free 433.8 MiB)
+26/10/30 03:52:18 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 15.1 KiB, free 433.8 MiB)
+26/10/30 03:52:18 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on 08fe90dd3619:44843 (size: 15.1 KiB, free: 434.3 MiB)
+26/10/30 03:52:18 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:52:18 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 3 (PairwiseRDD[14] at reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) (first 15 tasks are for partitions Vector(0, 2))
+26/10/30 03:52:18 INFO TaskSchedulerImpl: Adding task set 3.1 with 2 tasks resource profile 0
+26/10/30 03:52:20 INFO TaskSetManager: Starting task 0.0 in stage 3.1 (TID 14) (172.19.0.3, executor 1, partition 0, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:52:20 WARN TaskSetManager: Lost task 2.0 in stage 4.0 (TID 11) (172.19.0.3 executor 1): FetchFailed(BlockManagerId(0, 172.19.0.4, 42665, None), shuffleId=1, mapIndex=0, mapId=5, reduceId=2, message=
+org.apache.spark.shuffle.FetchFailedException
+	at org.apache.spark.errors.SparkCoreErrors$.fetchFailedError(SparkCoreErrors.scala:437)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.throwFetchFailedException(ShuffleBlockFetcherIterator.scala:1233)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:971)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:86)
+	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+	at scala.collection.Iterator$$anon$11.nextCur(Iterator.scala:486)
+	at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:492)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.util.CompletionIterator.hasNext(CompletionIterator.scala:31)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+Caused by: org.apache.spark.ExecutorDeadException: [INTERNAL_ERROR_NETWORK] The relative remote executor(Id: 0), which maintains the block data to fetch is dead.
+	at org.apache.spark.network.netty.NettyBlockTransferService$$anon$2.createAndStart(NettyBlockTransferService.scala:141)
+	at org.apache.spark.network.netty.NettyBlockTransferService.fetchBlocks(NettyBlockTransferService.scala:153)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.sendRequest(ShuffleBlockFetcherIterator.scala:374)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.send$1(ShuffleBlockFetcherIterator.scala:1203)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.fetchUpToMaxBytes(ShuffleBlockFetcherIterator.scala:1195)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.initialize(ShuffleBlockFetcherIterator.scala:715)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.<init>(ShuffleBlockFetcherIterator.scala:194)
+	at org.apache.spark.shuffle.BlockStoreShuffleReader.read(BlockStoreShuffleReader.scala:73)
+	at org.apache.spark.rdd.ShuffledRDD.compute(ShuffledRDD.scala:106)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:67)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+)
+26/10/30 03:52:20 INFO TaskSetManager: task 2.0 in stage 4.0 (TID 11) failed, but the task will not be re-executed (either because the task failed with a shuffle data fetch failure, so the previous stage needs to be re-run, or because a different copy of the task has already succeeded).
+26/10/30 03:52:20 INFO DAGScheduler: Resubmitting ShuffleMapStage 3 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) and ResultStage 4 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) due to fetch failure
+26/10/30 03:52:20 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on 172.19.0.3:37967 (size: 15.1 KiB, free: 1048.7 MiB)
+26/10/30 03:52:20 INFO DAGScheduler: Resubmitting failed stages
+26/10/30 03:52:22 INFO TaskSetManager: Starting task 1.0 in stage 3.1 (TID 15) (172.19.0.3, executor 1, partition 2, PROCESS_LOCAL, 8386 bytes) 
+26/10/30 03:52:22 WARN TaskSetManager: Lost task 0.1 in stage 4.0 (TID 13) (172.19.0.3 executor 1): FetchFailed(BlockManagerId(0, 172.19.0.4, 42665, None), shuffleId=1, mapIndex=0, mapId=5, reduceId=0, message=
+org.apache.spark.shuffle.FetchFailedException
+	at org.apache.spark.errors.SparkCoreErrors$.fetchFailedError(SparkCoreErrors.scala:437)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.throwFetchFailedException(ShuffleBlockFetcherIterator.scala:1233)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:971)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.next(ShuffleBlockFetcherIterator.scala:86)
+	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+	at scala.collection.Iterator$$anon$11.nextCur(Iterator.scala:486)
+	at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:492)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.util.CompletionIterator.hasNext(CompletionIterator.scala:31)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+Caused by: org.apache.spark.ExecutorDeadException: [INTERNAL_ERROR_NETWORK] The relative remote executor(Id: 0), which maintains the block data to fetch is dead.
+	at org.apache.spark.network.netty.NettyBlockTransferService$$anon$2.createAndStart(NettyBlockTransferService.scala:141)
+	at org.apache.spark.network.netty.NettyBlockTransferService.fetchBlocks(NettyBlockTransferService.scala:153)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.sendRequest(ShuffleBlockFetcherIterator.scala:374)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.send$1(ShuffleBlockFetcherIterator.scala:1203)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.fetchUpToMaxBytes(ShuffleBlockFetcherIterator.scala:1195)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.initialize(ShuffleBlockFetcherIterator.scala:715)
+	at org.apache.spark.storage.ShuffleBlockFetcherIterator.<init>(ShuffleBlockFetcherIterator.scala:194)
+	at org.apache.spark.shuffle.BlockStoreShuffleReader.read(BlockStoreShuffleReader.scala:73)
+	at org.apache.spark.rdd.ShuffledRDD.compute(ShuffledRDD.scala:106)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.api.python.PythonRDD.compute(PythonRDD.scala:67)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+)
+26/10/30 03:52:22 INFO TaskSetManager: task 0.1 in stage 4.0 (TID 13) failed, but the task will not be re-executed (either because the task failed with a shuffle data fetch failure, so the previous stage needs to be re-run, or because a different copy of the task has already succeeded).
+26/10/30 03:52:22 INFO TaskSchedulerImpl: Removed TaskSet 4.0, whose tasks have all completed, from pool 
+26/10/30 03:52:22 INFO DAGScheduler: Resubmitting ShuffleMapStage 3 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) and ResultStage 4 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) due to fetch failure
+26/10/30 03:52:22 INFO DAGScheduler: Resubmitting failed stages
+26/10/30 03:52:28 INFO TaskSetManager: Finished task 1.0 in stage 3.1 (TID 15) in 6518 ms on 172.19.0.3 (executor 1) (1/2)
+26/10/30 03:52:30 INFO TaskSetManager: Finished task 0.0 in stage 3.1 (TID 14) in 10298 ms on 172.19.0.3 (executor 1) (2/2)
+26/10/30 03:52:30 INFO TaskSchedulerImpl: Removed TaskSet 3.1, whose tasks have all completed, from pool 
+26/10/30 03:52:30 INFO DAGScheduler: ShuffleMapStage 3 (reduceByKey at /opt/bitnami/spark/jobs/verify_guarantees.py:265) finished in 12.531 s
+26/10/30 03:52:30 INFO DAGScheduler: looking for newly runnable stages
+26/10/30 03:52:30 INFO DAGScheduler: running: Set()
+26/10/30 03:52:30 INFO DAGScheduler: waiting: Set(ResultStage 4)
+26/10/30 03:52:30 INFO DAGScheduler: failed: Set()
+26/10/30 03:52:30 INFO DAGScheduler: Submitting ResultStage 4 (PythonRDD[17] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287), which has no missing parents
+26/10/30 03:52:30 INFO OutputCommitCoordinator: Reusing state from previous attempt of stage 4.
+26/10/30 03:52:30 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 12.0 KiB, free 433.8 MiB)
+26/10/30 03:52:30 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 7.2 KiB, free 433.8 MiB)
+26/10/30 03:52:30 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on 08fe90dd3619:44843 (size: 7.2 KiB, free: 434.3 MiB)
+26/10/30 03:52:30 INFO SparkContext: Created broadcast 7 from broadcast at DAGScheduler.scala:1585
+26/10/30 03:52:30 INFO DAGScheduler: Submitting 8 missing tasks from ResultStage 4 (PythonRDD[17] at collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/10/30 03:52:30 INFO TaskSchedulerImpl: Adding task set 4.1 with 8 tasks resource profile 0
+26/10/30 03:52:30 INFO TaskSetManager: Starting task 0.0 in stage 4.1 (TID 16) (172.19.0.3, executor 1, partition 0, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:30 INFO TaskSetManager: Starting task 1.0 in stage 4.1 (TID 17) (172.19.0.3, executor 1, partition 1, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:30 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on 172.19.0.3:37967 (size: 7.2 KiB, free: 1048.7 MiB)
+26/10/30 03:52:30 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 1 to 172.19.0.3:45316
+26/10/30 03:52:36 INFO TaskSetManager: Starting task 2.0 in stage 4.1 (TID 18) (172.19.0.3, executor 1, partition 2, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:36 INFO TaskSetManager: Finished task 0.0 in stage 4.1 (TID 16) in 5386 ms on 172.19.0.3 (executor 1) (1/8)
+26/10/30 03:52:36 INFO TaskSetManager: Starting task 3.0 in stage 4.1 (TID 19) (172.19.0.3, executor 1, partition 3, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:36 INFO TaskSetManager: Finished task 1.0 in stage 4.1 (TID 17) in 5395 ms on 172.19.0.3 (executor 1) (2/8)
+26/10/30 03:52:41 INFO TaskSetManager: Starting task 4.0 in stage 4.1 (TID 20) (172.19.0.3, executor 1, partition 4, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:41 INFO TaskSetManager: Finished task 2.0 in stage 4.1 (TID 18) in 5390 ms on 172.19.0.3 (executor 1) (3/8)
+26/10/30 03:52:41 INFO TaskSetManager: Starting task 5.0 in stage 4.1 (TID 21) (172.19.0.3, executor 1, partition 5, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:41 INFO TaskSetManager: Finished task 3.0 in stage 4.1 (TID 19) in 5416 ms on 172.19.0.3 (executor 1) (4/8)
+26/10/30 03:52:41 INFO TaskSetManager: Starting task 6.0 in stage 4.1 (TID 22) (172.19.0.3, executor 1, partition 6, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:41 INFO TaskSetManager: Finished task 4.0 in stage 4.1 (TID 20) in 385 ms on 172.19.0.3 (executor 1) (5/8)
+26/10/30 03:52:41 INFO TaskSetManager: Starting task 7.0 in stage 4.1 (TID 23) (172.19.0.3, executor 1, partition 7, NODE_LOCAL, 7608 bytes) 
+26/10/30 03:52:41 INFO TaskSetManager: Finished task 5.0 in stage 4.1 (TID 21) in 368 ms on 172.19.0.3 (executor 1) (6/8)
+26/10/30 03:52:42 INFO TaskSetManager: Finished task 6.0 in stage 4.1 (TID 22) in 463 ms on 172.19.0.3 (executor 1) (7/8)
+26/10/30 03:52:42 INFO TaskSetManager: Finished task 7.0 in stage 4.1 (TID 23) in 437 ms on 172.19.0.3 (executor 1) (8/8)
+26/10/30 03:52:42 INFO TaskSchedulerImpl: Removed TaskSet 4.1, whose tasks have all completed, from pool 
+26/10/30 03:52:42 INFO DAGScheduler: ResultStage 4 (collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287) finished in 11.651 s
+26/10/30 03:52:42 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/10/30 03:52:42 INFO TaskSchedulerImpl: Killing all running tasks in stage 4: Stage finished
+26/10/30 03:52:42 INFO DAGScheduler: Job 2 finished: collect at /opt/bitnami/spark/jobs/verify_guarantees.py:287, took 56.816104 s
+
+=== РЕЗУЛЬТАТ ТЕСТА T3: PASS ===
+  expected_rows                     : 474913
+  actual_rows                       : 474913
+  shuffle_recovery_sec              : 56.96
+26/10/30 03:52:42 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/10/30 03:52:42 INFO SparkUI: Stopped Spark web UI at http://08fe90dd3619:4040
+26/10/30 03:52:42 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/10/30 03:52:42 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/10/30 03:52:42 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/10/30 03:52:42 INFO MemoryStore: MemoryStore cleared
+26/10/30 03:52:42 INFO BlockManager: BlockManager stopped
+26/10/30 03:52:42 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/10/30 03:52:42 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/10/30 03:52:42 INFO SparkContext: Successfully stopped SparkContext
+26/10/30 03:52:43 INFO ShutdownHookManager: Shutdown hook called
+26/10/30 03:52:43 INFO ShutdownHookManager: Deleting directory /tmp/spark-eb760b9a-0c81-4fd8-8678-21874e0dfa6b/pyspark-70feea26-dfbe-4bc1-89e0-a87ebf625d8f
+26/10/30 03:52:43 INFO ShutdownHookManager: Deleting directory /tmp/spark-eb760b9a-0c81-4fd8-8678-21874e0dfa6b
+26/10/30 03:52:43 INFO ShutdownHookManager: Deleting directory /tmp/spark-a4c40784-2336-4f57-a8e8-d6c19f5f563b
+26/10/30 03:52:43 INFO ShutdownHookManager: Deleting directory /tmp/localPyFiles-966ca2e6-a1d4-4b84-b30a-308b6fc15701

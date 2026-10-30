@@ -1,0 +1,59 @@
+ Container spark-master Running 
+ Container spark-master Waiting 
+ Container spark-master Healthy 
+ Container spark-driver-kill-test Creating 
+ Container spark-driver-kill-test Created 
+[38;5;6mspark [38;5;5m04:00:12.80 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m04:00:12.80 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m04:00:12.80 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m04:00:12.81 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m04:00:12.81 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m04:00:12.81 [0m[38;5;2mINFO [0m ==> 
+
+26/10/30 04:00:17 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/30 04:00:19 INFO SparkContext: Running Spark version 3.5.1
+26/10/30 04:00:19 INFO SparkContext: OS info Linux, 7.3.0-2-cachyos-bore-lto, amd64
+26/10/30 04:00:19 INFO SparkContext: Java version 17.0.12
+26/10/30 04:00:19 INFO ResourceUtils: ==============================================================
+26/10/30 04:00:19 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/10/30 04:00:19 INFO ResourceUtils: ==============================================================
+26/10/30 04:00:19 INFO SparkContext: Submitted application: SparkGuaranteeTest-T11_HOLD
+26/10/30 04:00:19 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/10/30 04:00:19 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/10/30 04:00:19 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/10/30 04:00:19 INFO SecurityManager: Changing view acls to: spark
+26/10/30 04:00:19 INFO SecurityManager: Changing modify acls to: spark
+26/10/30 04:00:19 INFO SecurityManager: Changing view acls groups to: 
+26/10/30 04:00:19 INFO SecurityManager: Changing modify acls groups to: 
+26/10/30 04:00:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/10/30 04:00:20 INFO Utils: Successfully started service 'sparkDriver' on port 39989.
+26/10/30 04:00:20 INFO SparkEnv: Registering MapOutputTracker
+26/10/30 04:00:20 INFO SparkEnv: Registering BlockManagerMaster
+26/10/30 04:00:21 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/10/30 04:00:21 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/10/30 04:00:21 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/10/30 04:00:21 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-9a903a26-fd7c-48e1-a9b0-53bc8186804d
+26/10/30 04:00:21 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/10/30 04:00:21 INFO SparkEnv: Registering OutputCommitCoordinator
+26/10/30 04:00:21 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/10/30 04:00:21 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/10/30 04:00:22 INFO SparkContext: Added file file:///opt/bitnami/spark/jobs/pipeline.py at spark://58a6897b66a7:39989/files/pipeline.py with timestamp 1793332819570
+26/10/30 04:00:22 INFO Utils: Copying /opt/bitnami/spark/jobs/pipeline.py to /tmp/spark-d64b8100-5161-4ce8-9fee-8ebd9ada87af/userFiles-0e355168-d781-40ac-9818-a5c1f653f218/pipeline.py
+26/10/30 04:00:22 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/10/30 04:00:22 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 71 ms (0 ms spent in bootstraps)
+26/10/30 04:00:22 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261030040022-0004
+26/10/30 04:00:22 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030040022-0004/0 on worker-20261030034641-172.19.0.3-43707 (172.19.0.3:43707) with 2 core(s)
+26/10/30 04:00:22 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030040022-0004/0 on hostPort 172.19.0.3:43707 with 2 core(s), 2.0 GiB RAM
+26/10/30 04:00:22 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030040022-0004/1 on worker-20261030035441-172.19.0.4-41111 (172.19.0.4:41111) with 2 core(s)
+26/10/30 04:00:22 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030040022-0004/1 on hostPort 172.19.0.4:41111 with 2 core(s), 2.0 GiB RAM
+26/10/30 04:00:22 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45167.
+26/10/30 04:00:22 INFO NettyBlockTransferService: Server created on 58a6897b66a7:45167
+26/10/30 04:00:22 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/10/30 04:00:22 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 58a6897b66a7, 45167, None)
+26/10/30 04:00:22 INFO BlockManagerMasterEndpoint: Registering block manager 58a6897b66a7:45167 with 434.4 MiB RAM, BlockManagerId(driver, 58a6897b66a7, 45167, None)
+26/10/30 04:00:22 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030040022-0004/0 is now RUNNING
+26/10/30 04:00:22 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 58a6897b66a7, 45167, None)
+26/10/30 04:00:22 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030040022-0004/1 is now RUNNING
+26/10/30 04:00:22 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 58a6897b66a7, 45167, None)
+26/10/30 04:00:24 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+
