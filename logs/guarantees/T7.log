@@ -1,84 +1,84 @@
  Container spark-master Running 
  Container spark-master Waiting 
  Container spark-master Healthy 
- Container spark-telemetry-spark-submit-run-219f64880d53 Creating 
- Container spark-telemetry-spark-submit-run-219f64880d53 Created 
-[38;5;6mspark [38;5;5m03:57:49.00 [0m[38;5;2mINFO [0m ==> 
-[38;5;6mspark [38;5;5m03:57:49.00 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
-[38;5;6mspark [38;5;5m03:57:49.01 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
-[38;5;6mspark [38;5;5m03:57:49.01 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
-[38;5;6mspark [38;5;5m03:57:49.01 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
-[38;5;6mspark [38;5;5m03:57:49.02 [0m[38;5;2mINFO [0m ==> 
+ Container spark-telemetry-spark-submit-run-236197d5943a Creating 
+ Container spark-telemetry-spark-submit-run-236197d5943a Created 
+[38;5;6mspark [38;5;5m08:57:10.39 [0m[38;5;2mINFO [0m ==> 
+[38;5;6mspark [38;5;5m08:57:10.39 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami spark container[0m
+[38;5;6mspark [38;5;5m08:57:10.39 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+[38;5;6mspark [38;5;5m08:57:10.40 [0m[38;5;2mINFO [0m ==> Submit issues and feature requests at [1mhttps://github.com/bitnami/containers/issues[0m
+[38;5;6mspark [38;5;5m08:57:10.40 [0m[38;5;2mINFO [0m ==> Upgrade to Tanzu Application Catalog for production environments to access custom-configured and pre-packaged software components. Gain enhanced features, including Software Bill of Materials (SBOM), CVE scan result reports, and VEX documents. To learn more, visit [1mhttps://bitnami.com/enterprise[0m
+[38;5;6mspark [38;5;5m08:57:10.40 [0m[38;5;2mINFO [0m ==> 
 
-26/10/30 03:57:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-26/10/30 03:57:56 INFO SparkContext: Running Spark version 3.5.1
-26/10/30 03:57:56 INFO SparkContext: OS info Linux, 7.3.0-2-cachyos-bore-lto, amd64
-26/10/30 03:57:56 INFO SparkContext: Java version 17.0.12
-26/10/30 03:57:56 INFO ResourceUtils: ==============================================================
-26/10/30 03:57:56 INFO ResourceUtils: No custom resources configured for spark.driver.
-26/10/30 03:57:56 INFO ResourceUtils: ==============================================================
-26/10/30 03:57:56 INFO SparkContext: Submitted application: SparkGuaranteeTest-T7
-26/10/30 03:57:56 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
-26/10/30 03:57:56 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
-26/10/30 03:57:56 INFO ResourceProfileManager: Added ResourceProfile id: 0
-26/10/30 03:57:56 INFO SecurityManager: Changing view acls to: spark
-26/10/30 03:57:56 INFO SecurityManager: Changing modify acls to: spark
-26/10/30 03:57:56 INFO SecurityManager: Changing view acls groups to: 
-26/10/30 03:57:56 INFO SecurityManager: Changing modify acls groups to: 
-26/10/30 03:57:57 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
-26/10/30 03:57:57 INFO Utils: Successfully started service 'sparkDriver' on port 34243.
-26/10/30 03:57:57 INFO SparkEnv: Registering MapOutputTracker
-26/10/30 03:57:57 INFO SparkEnv: Registering BlockManagerMaster
-26/10/30 03:57:57 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
-26/10/30 03:57:57 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
-26/10/30 03:57:57 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
-26/10/30 03:57:57 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-9f54918b-f87c-402c-a7a9-db202432b36b
-26/10/30 03:57:58 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
-26/10/30 03:57:58 INFO SparkEnv: Registering OutputCommitCoordinator
-26/10/30 03:57:58 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
-26/10/30 03:57:58 INFO Utils: Successfully started service 'SparkUI' on port 4040.
-26/10/30 03:57:59 INFO SparkContext: Added file file:///opt/bitnami/spark/jobs/pipeline.py at spark://1611152c3b8d:34243/files/pipeline.py with timestamp 1793332676540
-26/10/30 03:57:59 INFO Utils: Copying /opt/bitnami/spark/jobs/pipeline.py to /tmp/spark-bc825e86-0463-499a-825e-3e0fb39dc2de/userFiles-dc499950-780f-401c-8895-bfd0f207a82d/pipeline.py
-26/10/30 03:57:59 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
-26/10/30 03:57:59 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 88 ms (0 ms spent in bootstraps)
-26/10/30 03:57:59 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261030035759-0001
-26/10/30 03:57:59 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035759-0001/0 on worker-20261030034641-172.19.0.3-43707 (172.19.0.3:43707) with 2 core(s)
-26/10/30 03:57:59 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035759-0001/0 on hostPort 172.19.0.3:43707 with 2 core(s), 2.0 GiB RAM
-26/10/30 03:57:59 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261030035759-0001/1 on worker-20261030035441-172.19.0.4-41111 (172.19.0.4:41111) with 2 core(s)
-26/10/30 03:57:59 INFO StandaloneSchedulerBackend: Granted executor ID app-20261030035759-0001/1 on hostPort 172.19.0.4:41111 with 2 core(s), 2.0 GiB RAM
-26/10/30 03:57:59 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37047.
-26/10/30 03:57:59 INFO NettyBlockTransferService: Server created on 1611152c3b8d:37047
-26/10/30 03:57:59 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
-26/10/30 03:57:59 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 1611152c3b8d, 37047, None)
-26/10/30 03:57:59 INFO BlockManagerMasterEndpoint: Registering block manager 1611152c3b8d:37047 with 434.4 MiB RAM, BlockManagerId(driver, 1611152c3b8d, 37047, None)
-26/10/30 03:57:59 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 1611152c3b8d, 37047, None)
-26/10/30 03:57:59 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 1611152c3b8d, 37047, None)
-26/10/30 03:57:59 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035759-0001/1 is now RUNNING
-26/10/30 03:57:59 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261030035759-0001/0 is now RUNNING
-26/10/30 03:58:10 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.4:48574) with ID 1,  ResourceProfileId 0
-26/10/30 03:58:10 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.3:38734) with ID 0,  ResourceProfileId 0
-26/10/30 03:58:10 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
-26/10/30 03:58:10 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.4:35785 with 1048.8 MiB RAM, BlockManagerId(1, 172.19.0.4, 35785, None)
-26/10/30 03:58:11 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.3:42205 with 1048.8 MiB RAM, BlockManagerId(0, 172.19.0.3, 42205, None)
-26/10/30 03:58:11 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
-26/10/30 03:58:11 INFO SharedState: Warehouse path is 'file:/opt/bitnami/spark/spark-warehouse'.
+26/11/10 08:57:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/10 08:57:14 INFO SparkContext: Running Spark version 3.5.1
+26/11/10 08:57:14 INFO SparkContext: OS info Linux, 7.3.0-2-cachyos-bore-lto, amd64
+26/11/10 08:57:14 INFO SparkContext: Java version 17.0.12
+26/11/10 08:57:14 INFO ResourceUtils: ==============================================================
+26/11/10 08:57:14 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/10 08:57:14 INFO ResourceUtils: ==============================================================
+26/11/10 08:57:14 INFO SparkContext: Submitted application: SparkGuaranteeTest-T7
+26/11/10 08:57:14 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/10 08:57:14 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/10 08:57:14 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/10 08:57:14 INFO SecurityManager: Changing view acls to: spark
+26/11/10 08:57:14 INFO SecurityManager: Changing modify acls to: spark
+26/11/10 08:57:14 INFO SecurityManager: Changing view acls groups to: 
+26/11/10 08:57:14 INFO SecurityManager: Changing modify acls groups to: 
+26/11/10 08:57:14 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/11/10 08:57:14 INFO Utils: Successfully started service 'sparkDriver' on port 46349.
+26/11/10 08:57:14 INFO SparkEnv: Registering MapOutputTracker
+26/11/10 08:57:14 INFO SparkEnv: Registering BlockManagerMaster
+26/11/10 08:57:14 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/10 08:57:14 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/10 08:57:14 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/10 08:57:14 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-6108d319-1baa-4b6e-8e42-4d6f8feea62d
+26/11/10 08:57:14 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/10 08:57:15 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/10 08:57:15 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/10 08:57:15 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/10 08:57:15 INFO SparkContext: Added file file:///opt/bitnami/spark/jobs/pipeline.py at spark://84f892e28119:46349/files/pipeline.py with timestamp 1794301034229
+26/11/10 08:57:15 INFO Utils: Copying /opt/bitnami/spark/jobs/pipeline.py to /tmp/spark-2327aebf-5990-4dbd-a563-ad1aa59b698a/userFiles-eb1de493-9bba-4a46-8c24-af49b2afd933/pipeline.py
+26/11/10 08:57:15 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/11/10 08:57:15 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 48 ms (0 ms spent in bootstraps)
+26/11/10 08:57:15 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261110085715-0001
+26/11/10 08:57:15 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261110085715-0001/0 on worker-20261110085534-172.19.0.4-33299 (172.19.0.4:33299) with 2 core(s)
+26/11/10 08:57:15 INFO StandaloneSchedulerBackend: Granted executor ID app-20261110085715-0001/0 on hostPort 172.19.0.4:33299 with 2 core(s), 2.0 GiB RAM
+26/11/10 08:57:15 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261110085715-0001/1 on worker-20261110084939-172.19.0.3-36443 (172.19.0.3:36443) with 2 core(s)
+26/11/10 08:57:15 INFO StandaloneSchedulerBackend: Granted executor ID app-20261110085715-0001/1 on hostPort 172.19.0.3:36443 with 2 core(s), 2.0 GiB RAM
+26/11/10 08:57:15 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34539.
+26/11/10 08:57:15 INFO NettyBlockTransferService: Server created on 84f892e28119:34539
+26/11/10 08:57:15 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/10 08:57:16 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 84f892e28119, 34539, None)
+26/11/10 08:57:16 INFO BlockManagerMasterEndpoint: Registering block manager 84f892e28119:34539 with 434.4 MiB RAM, BlockManagerId(driver, 84f892e28119, 34539, None)
+26/11/10 08:57:16 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 84f892e28119, 34539, None)
+26/11/10 08:57:16 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 84f892e28119, 34539, None)
+26/11/10 08:57:16 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261110085715-0001/1 is now RUNNING
+26/11/10 08:57:16 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261110085715-0001/0 is now RUNNING
+26/11/10 08:57:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.3:42772) with ID 1,  ResourceProfileId 0
+26/11/10 08:57:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.4:45032) with ID 0,  ResourceProfileId 0
+26/11/10 08:57:20 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/11/10 08:57:20 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.3:45571 with 1048.8 MiB RAM, BlockManagerId(1, 172.19.0.3, 45571, None)
+26/11/10 08:57:20 INFO BlockManagerMasterEndpoint: Registering block manager 172.19.0.4:36561 with 1048.8 MiB RAM, BlockManagerId(0, 172.19.0.4, 36561, None)
+26/11/10 08:57:21 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/11/10 08:57:21 INFO SharedState: Warehouse path is 'file:/opt/bitnami/spark/spark-warehouse'.
 
 === РЕЗУЛЬТАТ ТЕСТА T7: PASS ===
   minRegisteredResourcesRatio       : 1.0
   spark_cores_max                   : 4
-  immediate_defaultParallelism_without_wait: 4
-26/10/30 03:58:14 INFO SparkContext: SparkContext is stopping with exitCode 0.
-26/10/30 03:58:14 INFO SparkUI: Stopped Spark web UI at http://1611152c3b8d:4040
-26/10/30 03:58:14 INFO StandaloneSchedulerBackend: Shutting down all executors
-26/10/30 03:58:14 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
-26/10/30 03:58:14 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
-26/10/30 03:58:14 INFO MemoryStore: MemoryStore cleared
-26/10/30 03:58:14 INFO BlockManager: BlockManager stopped
-26/10/30 03:58:14 INFO BlockManagerMaster: BlockManagerMaster stopped
-26/10/30 03:58:14 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
-26/10/30 03:58:14 INFO SparkContext: Successfully stopped SparkContext
-26/10/30 03:58:14 INFO ShutdownHookManager: Shutdown hook called
-26/10/30 03:58:14 INFO ShutdownHookManager: Deleting directory /tmp/localPyFiles-e684f39e-9917-40fe-a83a-cbec8b731fc1
-26/10/30 03:58:14 INFO ShutdownHookManager: Deleting directory /tmp/spark-bc825e86-0463-499a-825e-3e0fb39dc2de
-26/10/30 03:58:14 INFO ShutdownHookManager: Deleting directory /tmp/spark-bc825e86-0463-499a-825e-3e0fb39dc2de/pyspark-c34850b0-2a19-4fc6-b51e-ad58e388dbf7
-26/10/30 03:58:14 INFO ShutdownHookManager: Deleting directory /tmp/spark-a9a651e5-0641-4272-85b8-ca38a7b199ec
+  immediate_defaultParallelism      : 4
+26/11/10 08:57:22 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/11/10 08:57:22 INFO SparkUI: Stopped Spark web UI at http://84f892e28119:4040
+26/11/10 08:57:22 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/11/10 08:57:22 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/11/10 08:57:22 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/11/10 08:57:22 INFO MemoryStore: MemoryStore cleared
+26/11/10 08:57:22 INFO BlockManager: BlockManager stopped
+26/11/10 08:57:22 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/11/10 08:57:22 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/11/10 08:57:22 INFO SparkContext: Successfully stopped SparkContext
+26/11/10 08:57:22 INFO ShutdownHookManager: Shutdown hook called
+26/11/10 08:57:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-184c533a-f9e2-4c20-95aa-358735140c8e
+26/11/10 08:57:22 INFO ShutdownHookManager: Deleting directory /tmp/localPyFiles-fee0dc07-4aca-40fd-b258-373e12431529
+26/11/10 08:57:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-2327aebf-5990-4dbd-a563-ad1aa59b698a
+26/11/10 08:57:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-2327aebf-5990-4dbd-a563-ad1aa59b698a/pyspark-83c0aec6-48de-419d-975f-c490acfee33e
