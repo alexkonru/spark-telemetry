@@ -1,13 +1,3 @@
-#!/usr/bin/env python3
-"""Сравнение двух прогонов одного и того же джоба.
-
-Читает сводки `summary.json`, которые джоб оставляет в `out/cluster` и
-`out/local`, и печатает готовую markdown-таблицу для технического отчёта.
-
-Запуск:
-    python3 jobs/compare.py out/cluster out/local
-"""
-
 from __future__ import annotations
 
 import csv

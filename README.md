@@ -4,7 +4,7 @@
 
 ## 1. Постановка задачи
 
-Цель работы — развернуть воспроизводимый тестовый кластер Apache Spark из одного координатора и двух вычислительных узлов, выполнить на нём задачу фильтрации и агрегации массива данных на 5 000 000 строк, сравнить кластерный и локальный режимы работы и проверить ключевые гарантии Spark.
+Цель работы — развернуть воспроизводимый тестовый кластер Apache Spark из одного координатора и двух вычислительных узлов, выполнить на нём задачу фильтрации и агрегации массива данных на 5 000 000 строк, сравнить кластерный и локальный режимы работы и проверить ключевые гарантии отказоустойчивости Spark.
 
 Для нагрузки выбрана модельная задача пакетной обработки посекундной телеметрии носимых устройств (`Galaxy_Watch_4`, `Garmin_Forerunner`, `Smartphone_GPS`) по трём видам активности (`MTB_Cycling`, `XC_Skiing`, `Trail_Running`). В синтетический набор данных добавлены аппаратные дефекты датчиков:
 
@@ -12,7 +12,7 @@
 * выбросы пульса (`0.5 %`): `heart_rate` в диапазоне `225..255` уд/мин (`25 058` строк);
 * пропуски скорости `speed_kmh` (`0.3 %`, `14 996` строк) и точности GPS `gps_accuracy_m` (`0.2 %`, `10 060` строк).
 
-Конвейер проверяет качество данных, отфильтровывает невалидный пульс вне диапазона `50..220`, кеширует очищенный `DataFrame` в памяти, рассчитывает агрегаты по активностям и часам и сохраняет итоговые таблицы в Parquet и CSV.
+Конвейер проверяет качество данных, отфильтровывает невалидный пульс вне диапазона `50..220`, кеширует очищенный `DataFrame` в оперативной памяти, рассчитывает агрегаты по активностям и часам и сохраняет итоговые таблицы в Parquet и CSV.
 
 ## 2. Архитектура стенда и структура проекта
 
@@ -31,26 +31,26 @@ spark-telemetry/
 ├── jobs/
 │   ├── main.py          # Точка входа PySpark-приложения
 │   ├── pipeline.py      # Чтение, проверка качества, очистка, кеш, агрегация, запись
-│   └── compare.py       # Сравнение результатов cluster и local
+│   └── compare.py       # Сравнение результатов cluster и local по summary.json
 ├── data/                # Входной файл telemetry.csv (5 000 000 строк, 336.2 МБ)
 ├── out/                 # Результаты Parquet/CSV, summary.json, master_recovery
 ├── logs/                # Логи прогонов и сводка сравнения
 └── docs/                # Скриншоты Web UI мастера, воркеров и приложения
 ```
 
-## 3. Отображение пайплайна на модель MapReduce и DAG
+## 3. Конвейер обработки и отображение на фазы MapReduce
 
-Декларативные операции PySpark (`filter`, `select`, `groupBy`, `agg`, `orderBy`) компилируются оптимизатором Catalyst в направленный ациклический граф (DAG), реализующий фазы MapReduce:
+Декларативные операции PySpark (`filter`, `select`, `groupBy`, `agg`, `orderBy`) компилируются оптимизатором Catalyst в направленный ациклический граф (DAG), реализующий фазы MapReduce (план `df.explain("formatted")` читается снизу вверх):
 
-| Этап в `jobs/pipeline.py` | Фаза MapReduce | Физический оператор Spark (`explain`) | Действие на узлах кластера |
+| Этап в `jobs/pipeline.py` | Фаза MapReduce | Операторы физического плана | Что происходит на узлах кластера |
 | :--- | :--- | :--- | :--- |
-| `step_read`, `step_clean` | **Map** | `Scan csv` → `PushedFilters` → `Filter` → `InMemoryRelation` | Параллельное чтение сплитов CSV, проталкивание фильтра пульса `50..220` на уровень чтения и сохранение `4 749 535` строк в RAM воркеров без сетевого обмена |
-| `step_quality` | **Map → Shuffle → Reduce** | `HashAggregate (partial)` → `Exchange SinglePartition` → `HashAggregate (final)` | Локальный подсчёт аномалий и `NULL` на воркерах за один проход, пересылка счётчиков в одну партицию и суммирование |
-| `aggregate_by_activity` (до обмена) | **Map-side Combiner** | `InMemoryTableScan` → `ObjectHashAggregate (partial)` | Локальная свёртка партиций из RAM в компактные буферы состояний для 9 групп по ключу `(activity_type, device_id)` |
-| Между локальной и финальной агрегацией | **Shuffle** | `Exchange hashpartitioning(..., 16)` → `AQEShuffleRead coalesced` | Перераспределение буферов по 16 партициям и динамическое объединение мелких партиций планировщиком AQE |
-| `aggregate_by_activity` (после обмена) | **Reduce** | `ObjectHashAggregate (final)` → `Exchange rangepartitioning` → `Sort` | Слияние буферов в итоговые метрики (`avg`, `percentile_approx`, `stddev`, `min`, `max`), сортировка 9 строк и запись в Parquet/CSV |
+| `step_read`, `step_clean` | **Map** (чтение и фильтрация) | `Scan csv` → `PushedFilters` → `Filter` → `InMemoryRelation` | Параллельное чтение частей CSV с переносом проверки пульса `50..220` на этап чтения и сохранением `4 749 535` очищенных строк в ОЗУ узлов без сетевого обмена |
+| `step_quality` | **Map → Shuffle → Reduce** | `HashAggregate (partial)` → `Exchange SinglePartition` → `HashAggregate (final)` | Локальный подсчёт аномалий и `NULL` на воркерах за один проход, пересылка счётчиков в один раздел и суммирование |
+| `aggregate_by_activity` (до обмена) | **Combiner** (предварительная свёртка) | `InMemoryTableScan` → `ObjectHashAggregate (partial)` | Локальная свёртка очищенных данных из ОЗУ в компактные промежуточные итоги для `9` групп по ключу `(activity_type, device_id)` |
+| Между локальной и финальной агрегацией | **Shuffle** (сетевое перемешивание) | `Exchange hashpartitioning(..., 16)` → `AQEShuffleRead coalesced` | Перераспределение промежуточных итогов по 16 разделам и динамическое объединение мелких разделов адаптивным планировщиком AQE |
+| `aggregate_by_activity` (после обмена) | **Reduce** (финальная сборка) | `ObjectHashAggregate (final)` → `Exchange rangepartitioning` → `Sort` | Объединение итогов со всех узлов в окончательные метрики (`avg`, `percentile_approx`, `stddev`, `min`, `max`), сортировка `9` строк и запись в Parquet/CSV |
 
-Вызов `clean.persist()` удерживает очищенный датасет в оперативной памяти (`InMemoryRelation`), поэтому последующие агрегации читают данные через `InMemoryTableScan`, не сканируя `336.2 МБ` CSV с диска повторно. После сохранения результатов память освобождается вызовом `unpersist()`.
+Вызов `clean.persist()` удерживает очищенный датасет в оперативной памяти (`InMemoryRelation`), поэтому последующие агрегации читают данные напрямую из ОЗУ (`InMemoryTableScan`), не сканируя `336.2 МБ` CSV с диска повторно. После сохранения результатов память освобождается вызовом `unpersist()`.
 
 ## 4. Пошаговое развёртывание и запуск
 
@@ -62,7 +62,7 @@ chmod -R 777 data out
 python3 generate_data.py --rows 5000000 --seed 20260918
 ```
 
-Фиксированный `--seed 20260918` обеспечивает побайтовую воспроизводимость входного файла (`336.2 МБ`, `SHA-256: 4b7061f3a734ab476ff94e46a0de22f10c5e86ce4603c9a060571dc1340036ca`).
+Права `777` открывают запись в примонтированные каталоги для пользователя `spark` (`UID 1001`) внутри контейнеров. Фиксированный `--seed 20260918` обеспечивает побайтовую воспроизводимость входного файла (`336.2 МБ`, `SHA-256: 4b7061f3a734ab476ff94e46a0de22f10c5e86ce4603c9a060571dc1340036ca`).
 
 ### 4.2. Запуск кластера и проверка регистрации узлов
 
@@ -75,7 +75,7 @@ curl -s http://localhost:8080/json/ | python3 -m json.tool
 
 Web UI координатора доступен по адресу `http://localhost:8080`. В выводе REST API и логах мастера подтверждается регистрация 2 узлов в состоянии `ALIVE` (`4` ядра, `4096 МБ` памяти).
 
-### 4.3. Запуск задачи в кластере и в локальном режиме
+### 4.3. Запуск задачи в кластере, локально и сравнение результатов
 
 ```bash
 # Кластерный режим (spark://spark-master:7077)
@@ -94,7 +94,7 @@ docker compose --profile tools run --rm spark-submit \
     --label local \
     --explain
 
-# Сравнение итогов двух режимов
+# Сравнение итогов двух режимов по summary.json
 python3 jobs/compare.py out/cluster out/local
 ```
 
@@ -153,19 +153,36 @@ master | spark-master   | INFO Master: Registering worker 172.20.0.4:41195 with 
 
 ## 6. Ручная проверка отказоустойчивости кластера
 
-Основные гарантии Spark проверяются вручную в двух терминалах на той же задаче `jobs/main.py` без дополнительных скриптов:
+Ключевые гарантии Apache Spark проверены вручную в двух терминалах на основной задаче `jobs/main.py` во время **Шага 4 (очистка данных)**.
 
-1. **Отказ рабочего узла во время расчёта:**
-   * В терминале 1 запускается `docker compose --profile tools run --rm spark-submit`.
-   * После старта расчёта в терминале 2 останавливается второй воркер: `docker stop -t 0 spark-telemetry-spark-worker-2`.
-   * Драйвер фиксирует `Lost executor` / `ExecutorLostFailure`, переносит задачи на `worker-1` и пересчитывает потерянные партиции по графу происхождения данных без потери строк (`4,749,535` валидных записей, `9` групп).
-   * Возврат узла: `docker start spark-telemetry-spark-worker-2`.
+### 6.1. Команды проверок
 
-2. **Перезапуск координатора Master (`FILESYSTEM` recovery):**
-   * Во время выполнения `spark-submit` в терминале 2 выполняется `docker restart spark-master`.
-   * В логе мастера (`docker compose logs --tail=40 spark-master`) фиксируется переход `RECOVERY -> ALIVE`, активный расчёт завершается без прерывания.
+```bash
+# Проверка 1. Отказ рабочего узла (Терминал 2 во время ШАГ 4)
+docker stop -t 0 spark-telemetry-spark-worker-2
+curl -s http://localhost:8080/json/ | python3 -c "import json,sys; d=json.load(sys.stdin); print('aliveworkers:', d['aliveworkers'], 'cores:', d['cores'])"
+# После завершения расчёта — возврат узла в кластер:
+docker start spark-telemetry-spark-worker-2
 
-3. **Освобождение ресурсов при гибели драйвера:**
-   * Запуск с именем контейнера: `docker compose --profile tools run --rm --name spark-driver-test spark-submit`.
-   * Во время счёта выполняется `docker kill spark-driver-test`.
-   * Воркеры завершают исполнители (`Killing process!` в `docker compose logs spark-worker`), а в `http://localhost:8080/json/` счётчик `coresused` возвращается с `4` в `0`.
+# Проверка 2. Перезапуск координатора Master (Терминал 2 во время ШАГ 4)
+docker restart spark-master
+docker compose logs --tail=60 spark-master | grep -iE "recover|alive"
+
+# Проверка 3. Аварийное завершение драйвера
+# Терминал 1:
+docker compose --profile tools run --rm --name spark-driver-test spark-submit
+# Терминал 2 (во время ШАГ 4):
+curl -s http://localhost:8080/json/ | python3 -c "import json,sys; d=json.load(sys.stdin); print('до остановки coresused:', d['coresused'])"
+docker kill spark-driver-test
+sleep 3
+curl -s http://localhost:8080/json/ | python3 -c "import json,sys; d=json.load(sys.stdin); print('после остановки coresused:', d['coresused'])"
+docker compose logs --tail=30 spark-worker | grep "Killing process"
+```
+
+### 6.2. Фактические результаты проверок
+
+| Проверка | Проверяемая гарантия | Подтверждение из логов и REST API |
+| :--- | :--- | :--- |
+| **1. Отказ `spark-worker-2`** | Пересчёт потерянных разделов по графу происхождения данных при падении узла | В REST API зафиксировано `aliveworkers: 1, cores: 2`; в логе драйвера — `Lost executor 0 on 172.20.0.5: worker lost`; задачи пересчитаны на оставшемся узле без потерь (`4,749,535` строк, `9` групп, `62.54 с`). После `docker start` кластер вернулся к `2` узлам и `4` ядрам |
+| **2. Рестарт `spark-master`** | Восстановление Master (`FILESYSTEM recovery`) без прерывания активного расчёта | В логе `spark-master` зафиксированы `New state: RECOVERING`, восстановление `app-20261126182847-0000` и обоих воркеров, затем `Recovery complete - resuming operations!`; драйвер переподключился после `Disconnected from Spark cluster!` и завершил расчёт без потерь (`4,749,535` строк, `9` групп, `58.85 с`) |
+| **3. Гибель драйвера** | Автоматическая очистка JVM-исполнителей при обрыве клиента (`client`-режим) | В REST API мастера зафиксировано освобождение ресурсов (`coresused: 4 → 0` через 3 с), в логах обоих воркеров — принудительное завершение исполнителей (`ExecutorRunner: Killing process!`) |

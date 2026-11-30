@@ -1,17 +1,3 @@
-#!/usr/bin/env python3
-"""Точка входа джоба обработки телеметрии.
-
-Запускается один и тот же файл в двух режимах:
-
-    # кластер
-    spark-submit --master spark://spark-master:7077 jobs/main.py \
-        --out /opt/bitnami/spark/out/cluster --label cluster --explain
-
-    # локально
-    spark-submit --master 'local[*]' jobs/main.py \
-        --out /opt/bitnami/spark/out/local --label local --explain
-"""
-
 from __future__ import annotations
 
 import argparse
